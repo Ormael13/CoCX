@@ -64,7 +64,7 @@ public class BattlefieldOuter extends BaseContent
 			//Iridesian
 			name: "iridesian",
 			when: function ():Boolean {
-				return (player.level >= 45 || flags[kFLAGS.HARDCORE_MODE] == 1)
+				return ((player.level >= 45 && flags[kFLAGS.HARDCORE_MODE] > 0) || flags[kFLAGS.HARDCORE_MODE] == 0)
 			},
 			call:SceneLib.iridesianFollower.firstMeetingIridesian
 		},*/ {

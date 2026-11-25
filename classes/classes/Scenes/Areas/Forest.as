@@ -619,7 +619,7 @@ use namespace CoC;
 					return (flags[kFLAGS.ETNA_FOLLOWER] < 1 || EtnaFollower.EtnaInfidelity == 2)
 						   && flags[kFLAGS.ETNA_TALKED_ABOUT_HER] == 2
 						   && !player.hasStatusEffect(StatusEffects.EtnaOff)
-						   && (player.level >= 20 || flags[kFLAGS.HARDCORE_MODE] == 1);
+						   && ((player.level >= 20 && flags[kFLAGS.HARDCORE_MODE] > 0) || flags[kFLAGS.HARDCORE_MODE] == 0);
 				},
 				call  : SceneLib.etnaScene.repeatYandereEnc
 			}, {
@@ -632,7 +632,7 @@ use namespace CoC;
 					return flags[kFLAGS.ELECTRA_FOLLOWER] < 2
 						   && flags[kFLAGS.ELECTRA_AFFECTION] >= 2
 						   && !player.hasStatusEffect(StatusEffects.ElectraOff)
-						   && (player.level >= 20 || flags[kFLAGS.HARDCORE_MODE] == 1);
+						   && ((player.level >= 20 && flags[kFLAGS.HARDCORE_MODE] > 0) || flags[kFLAGS.HARDCORE_MODE] == 0);
 				},
 				chance: forestChance,
 				call  : function ():void {
@@ -806,7 +806,7 @@ use namespace CoC;
 				unique: true,
 				call: aikoScene.encounterAiko,
 				when: function ():Boolean {
-					return ((player.level > 35 || flags[kFLAGS.HARDCORE_MODE] == 1)
+					return (((player.level > 35 && flags[kFLAGS.HARDCORE_MODE] > 0) || flags[kFLAGS.HARDCORE_MODE] == 0)
 						&& flags[kFLAGS.AIKO_TIMES_MET] < 4
 						&& flags[kFLAGS.AIKO_BALL_RETURNED] != 2);
 				}

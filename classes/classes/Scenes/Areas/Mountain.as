@@ -841,7 +841,7 @@ public class Mountain extends BaseContent
 					return;
 				}
 				//Rare Minotaur Lord
-				if (rand(5) == 0 && (player.level >= 10 || flags[kFLAGS.HARDCORE_MODE] == 1)) {
+				if (rand(5) == 0 && ((player.level >= 10 && flags[kFLAGS.HARDCORE_MODE] > 0) || flags[kFLAGS.HARDCORE_MODE] == 0)) {
 					if (player.isRaceCached(Races.CERBERUS)) {
 						minotaurScene.minotaurEncounterAsCerberus(true);
 						return;

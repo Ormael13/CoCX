@@ -137,10 +137,10 @@ public class GameSettings extends BaseContent {
 				outputText("Hardcore Modifier: <b>[font-olive]Disabled[/font]</b>");
 			}
 			else if (flags[kFLAGS.HARDCORE_MODE] == 1) {
-				outputText("Hardcore Modifier: <b>[font-red]Enabled[/font]</b> (Bad End would delete save. No level limits for unlocking new areas.)");
+				outputText("Hardcore Modifier: <b>[font-red]Enabled[/font]</b> (Bad End would delete save. Level limits for unlocking new areas.)");
 			}
 			else if (flags[kFLAGS.HARDCORE_MODE] == 2) {
-				outputText("Hardcore Modifier: <b>[font-red]Enabled[/font]</b> (Bad End would delete save. No level limits for unlocking new areas.)");
+				outputText("Hardcore Modifier: <b>[font-red]Enabled[/font]</b> (Bad End would delete save. Level limits for unlocking new areas.)");
 			}
 			outputText("\n\n");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] == 0) {
