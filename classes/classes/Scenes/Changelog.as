@@ -373,7 +373,7 @@ public class Changelog extends BaseContent
 			outputText("-New black spell: Fellblast. It can be learned by using black book after picking Hex Knowledge perk. Effect: Deal shadowflame damage multiplied by x2 for each ongoing Hex/Magic Debuff active on the target.\n");
 			outputText("-New black spell: Seeds of Demise. It can be learned by using black book after picking Hex Knowledge perk. Effect: Plant a latent curse in the victim after 3 rounds the curse flare causing half of all damage taken by the target since this hex was applied to be applied again.\n");
 			outputText("-Removed workaround for demon taurs in favor of hasMaterial detection. (Stadler)\n");
-			outputText("-\n");
+			outputText("-New melee weapon (by Liadri): Asterius Rage - gained by seperating Asterius Rage into two single axes. Cost 10,000 gems. Base atk is 200. It's massive sized mid grade legendary weapon belonging to axe type weapon.\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
@@ -898,7 +898,8 @@ public class Changelog extends BaseContent
 			outputText("-Ascension: Transcendental Genetic Memory perk can attain 2 more ranks for even more slots to perm metamorph options.\n");
 			outputText("-Added 1 additional rank to Ascension: Additional Organ Mutation and 2 additional ranks to Ascension: Transcendental Genetic Memory perks.\n");
 			outputText("-I heard you all like prime numbers level cap so here is another new prime number lvl cap: 233 (worry no new prime number cap until 2026 at least)\n");
-			outputText("-Hardcore I mode setting would add limitations on level to find new areas or finding enemies in areas if they had their own level checks (and Lake will be no longer a safe area until lvl 3 after first 7 ingame days). Additionaly would no longer limit saving to different save slots nor would it force to choose one slot used to keep save in it.\n");
+			outputText("-Hardcore I mode setting would add limitations on level to find new areas or finding enemies in areas if they had their own level checks (and Lake will be no longer a safe area until lvl 3 after first 7 ingame days), extra level difference modifier will be applied to enemeis based on their levels (so lvl 0 enemy will add +0 and enemy lvl 300 would give +300. ");
+			outputText("Additionaly would no longer limit saving to different save slots nor would it force to choose one slot used to keep save in it.\n");
 			outputText("-Wake up option will now reset core and trained stats to state they been on character creation (0 core and 15 trained) and take away all XP gathered in addition to other effects it had before.\n");
 			outputText("-Autosave option will no longer require PC to go to sleep (insert your favorite joke about: sleep is for the ...) and having at least saved once manually. Instead will still need to save once manually but then will always trigger with all other once a day events (which all happens between 11pm and 12 pm).\n");
 			outputText("-Due to general evaluation of difficulty changed it been reseted to Easy setting and to return to what it was before it require to adjust all the toggles in Settings > Gameplay (1) menu.\n");

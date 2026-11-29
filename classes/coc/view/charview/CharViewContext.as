@@ -64,7 +64,7 @@ public class CharViewContext extends ExecContext {
 				if (player.weapon == game.weapons.ARMAGED) return 'massive_sword_holy';
 				if (player.weapon == game.weapons.CHAOSEA) return 'massive_sword_unholy';
 				if (player.weapon == game.weapons.WG_GAXE || player.weapon == game.weapons.GGRAVEA) return 'axe_holy';
-				if (player.weapon == game.weapons.DE_GAXE || player.weapon == game.weapons.ASTERIUS) return 'axe_unholy';
+				if (player.weapon == game.weapons.DE_GAXE || player.weapon == game.weapons.ASTERIUS || player.weapon == game.weapons.ASTERIUS1) return 'axe_unholy';
 				// if (player.weapon == ???) return 'hammer_holy';
 				if (player.weapon == game.weapons.VGRAVEH) return 'hammer_unholy';
 				if (player.weapon == game.weapons.POCDEST) return 'tetsu_holy';
@@ -120,7 +120,7 @@ public class CharViewContext extends ExecContext {
 				if (player.weaponOff == game.weapons.ARMAGED) return 'massive_sword_holy_oh';
 				if (player.weaponOff == game.weapons.CHAOSEA) return 'massive_sword_unholy_oh';
 				if (player.weaponOff == game.weapons.WG_GAXE || player.weaponOff == game.weapons.GGRAVEA) return 'axe_holy_oh';
-				if (player.weaponOff == game.weapons.DE_GAXE || player.weaponOff == game.weapons.ASTERIUS) return 'axe_unholy_oh';
+				if (player.weaponOff == game.weapons.DE_GAXE || player.weaponOff == game.weapons.ASTERIUS || player.weaponOff == game.weapons.ASTERIUS1) return 'axe_unholy_oh';
 				// if (player.weaponOff == ???) return 'hammer_holy_oh';
 				if (player.weaponOff == game.weapons.VGRAVEH) return 'hammer_unholy_oh';
 				if (player.weaponOff == game.weapons.POCDEST) return 'tetsu_holy_oh';

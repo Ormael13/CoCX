@@ -10959,8 +10959,7 @@ public class Combat extends BaseContent {
 			if (player.sens >= maxSens) playerLevelAdjustment += (maxSens * 0.04);
 			else playerLevelAdjustment += Math.round((player.sens - 12) / 25);
 		}
-		if (flags[kFLAGS.HARDCORE_MODE] == 1) playerLevelAdjustment += 300;
-		if (flags[kFLAGS.HARDCORE_MODE] == 2) playerLevelAdjustment += 300;
+		if (flags[kFLAGS.HARDCORE_MODE] > 0) playerLevelAdjustment += (monster.level * flags[kFLAGS.HARDCORE_MODE]);
         return playerLevelAdjustment;
     }
 
@@ -21981,4 +21980,4 @@ private function touSpeStrScale(stat:int):Number {
 		ui.favImpl(bd, skillId);
 	}
 }
-}
+}

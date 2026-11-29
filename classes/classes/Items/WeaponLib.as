@@ -41,7 +41,6 @@ public final class WeaponLib extends ItemConstants
 				EXCALIB,
 				DEXCALI,
 				PARACEL,
-				ASTERIUS,
 				ELYSIUM,
 				ANCIENTO,
 				PASHA__,
@@ -58,6 +57,8 @@ public final class WeaponLib extends ItemConstants
 				HELRAIS,
 				C_BLADE,
 				DE_GAXE,
+				ASTERIUS,
+				ASTERIUS1,
 				DSSPEAR,
 				B_WIDOW,
 				DOCDEST,
@@ -151,6 +152,7 @@ public final class WeaponLib extends ItemConstants
 				.withBuff('spellpower',+1.5)
 				.withEffect(IELib.LustDamage, 10, 1/8) as Weapon;
 		public const ASTERIUS:AsteriusRage = new AsteriusRage();
+		public const ASTERIUS1:AsteriusResentment = new AsteriusResentment();
 		public const AWL_   :Weapon = new Weapon(
 				"Awl    ","Awl","awl","an awl","pierce",3,240,
 				"A typical awl used to pierce magic hides when making magic armors or... to pierce organic object ;)",
@@ -1288,7 +1290,8 @@ public final class WeaponLib extends ItemConstants
 			[OTETSU, DOTETSU],
 			[MACSPEA, TMACSPEA],
 			[ENESPEA, TENESPEA],
-			[ENESWOR, TENESWOR]
+			[ENESWOR, TENESWOR],
+			[ASTERIUS1, ASTERIUS]
 		]
 	}
 }
