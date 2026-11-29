@@ -646,7 +646,10 @@ use namespace CoC;
 				name: "kitsune",
 				label : "Kitsune",
 				kind  : 'monster',
-				call: kitsuneScene.enterTheTrickster
+				call: kitsuneScene.enterTheTrickster,
+				when: function():Boolean {
+					return flags[kFLAGS.KITSUNE_MANSION] < 1;
+				}
 			}, {
 				name: "celess-nightmare",
 				label : "Nightmare",

@@ -274,9 +274,12 @@ public class KitsuneScene extends BaseContent
 			}
 			flags[kFLAGS.MANSION_VISITED]++;
 			outputText("\n\n");
-
 			outputText("The three ladies close in around you, running their hands over your body and giggling lightly.  You find yourself practically floating among their many tails, drunk on the promise of pleasure as they lead you through the foyer.  They sit you down in front of a long table with a spectacularly opulent spread, and before long you are having your fill of delicacies the likes of which you never dared to dream about.\n\n");
 			outputText("Your cup never remains empty for long, as one of the sisters is always quick to arrive with a fresh decanter.  The strong alcohol burns your throat as it goes down, and it does not take much before your head is swimming.  You have grown so tipsy by now that you don't even register as the girls usher you out of the dining room, only noticing your change of scenery as you feel yourself being pulled down into a warm pool of water.\n\n");
+			if (player.hasPerk(PerkLib.SoulSense) && flags[kFLAGS.MANSION_VISITED] > 2 && flags[kFLAGS.KITSUNE_MANSION] < 1) {
+				flags[kFLAGS.KITSUNE_MANSION] = 1;
+				outputText("(<b>\"Mansion\" added to Places menu.</b>)");
+			}
 			//next
 			doNext(createCallBackFunction2(mansionSceneRouter,willing));
 		}

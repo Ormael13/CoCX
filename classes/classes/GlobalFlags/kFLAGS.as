@@ -2668,7 +2668,7 @@ public static const AIKO_BOSS_COMPLETE:int                                   		=
 public static const AIKO_BOSS_OUTRO:int                                   			= 2659;
 public static const YAMATA_MASOCHIST:int                                   			= 2660;
 public static const ARIA_02661:int                                                  = 2661;	//Not Yet Used Flag
-public static const YPMP_WRATH_GEN:int                                              = 2662;	//Not Yet Used Flag
+public static const YPMP_WRATH_GEN:int                                              = 2662;
 public static const BLOOD_PUPPY_SUMMONS:int                                         = 2663;
 public static const IN_COMBAT_PLAYER_BLOOD_PUPPIES_ATTACKED:int                     = 2664;
 public static const DISPLACER_BEAST_WINS:int                                   		= 2665;
@@ -2781,7 +2781,7 @@ public static const IN_COMBAT_PLAYER_USED_SHARK_BITE:int                        
 public static const IN_COMBAT_BETTER_GRAPPLE:int                                    = 2773;
 public static const IN_COMBAT_PLAYER_USED_SECONDARY_HUMAN_HEART:int                 = 2774;
 public static const CERBERUS_PACK_PITY_SYSTEM:int                                   = 2775;
-public static const UNKNOWN_FLAG_NUMBER_02776:int                                   = 2776;
+public static const KITSUNE_MANSION:int                                   			= 2776;
 public static const UNKNOWN_FLAG_NUMBER_02777:int                                   = 2777;
 public static const UNKNOWN_FLAG_NUMBER_02778:int                                   = 2778;
 public static const UNKNOWN_FLAG_NUMBER_02779:int                                   = 2779;

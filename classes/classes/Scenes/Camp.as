@@ -5053,6 +5053,7 @@ public class Camp extends NPCAwareContent{
 		if (flags[kFLAGS.KITSUNE_SHRINE_UNLOCKED] > 0) places++;
 		if (flags[kFLAGS.HEXINDAO_UNLOCKED] > 0) places++;
 		if (flags[kFLAGS.DILAPIDATED_SHRINE_UNLOCKED] > 1) places++;
+		if (flags[kFLAGS.KITSUNE_MANSION] > 0) places++;
 		if (flags[kFLAGS.FOUND_TEMPLE_OF_THE_DIVINE] > 0) places++;
 		if (flags[kFLAGS.YU_SHOP] == 2) places++;
 		if (flags[kFLAGS.THE_TRENCH_ENTERED] > 0) places++;
@@ -5170,7 +5171,15 @@ public class Camp extends NPCAwareContent{
 				.hint("You can mine here to get stones, gems and maybe even some rare ores. <b>(Daylight)</b>")
 				.disableIf(player.statusEffectv2(StatusEffects.ResourceNode1) < 5, "You need to explore the Mountains more to unlock this place.", null, "???")
 				.disableIf(!player.hasStatusEffect(StatusEffects.ResourceNode1), "Search the mountains.", null, "???");
-		// Row 6 - separator between places and dungeons
+		// Row 6 - places/NPCs 21-25
+		bd.add("Mansion", SceneLib.kitsuneScene.enterTheTrickster)
+				.hint("Visit Kitsune Mansion.")
+				.disableIf(flags[kFLAGS.KITSUNE_MANSION] <= 0, "Only for those that can track everchanging location of tricksters trio mansion.",null, "???");
+		bd.add("");
+		bd.add("");
+		bd.add("");
+		bd.add("");
+		// Row 6.5 - separator between places and dungeons
 		if (debug) {
 			bd.add("Ingnam", SceneLib.ingnam.returnToIngnam)
 					.hint("Return to Ingnam for debugging purposes. Night-time event weirdness might occur. You have been warned!");
@@ -5346,6 +5355,8 @@ public class Camp extends NPCAwareContent{
 		}
 		if (player.hasStatusEffect(StatusEffects.MeetXuviel) && player.statusEffectv1(StatusEffects.MeetXuviel) >= 4) addButton(2, "Demon lair", SceneLib.demonicLair.demonLairMainMenu).hint("Visit Xuviel’s lair.");
 		else addButtonDisabled(2, "???", "Only for Xuviel’s 9th Wife.");
+		if (flags[kFLAGS.KITSUNE_MANSION] > 0) addButton(3, "Mansion", SceneLib.kitsuneScene.enterTheTrickster).hint("Visit Kitsune Mansion.");
+		else addButtonDisabled(3, "???", "Only for those that can track everchanging location of tricksters trio mansion.");
 
 		addButton(9, "Previous", placesToPage2);
 		addButton(14, "Back", playerMenu);
