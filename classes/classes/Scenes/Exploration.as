@@ -1855,6 +1855,5 @@ public class Exploration extends BaseContent implements SaveableState
 			fatigue(5);
 			endEncounter();
 		}
-
 	}
-}
+}

@@ -374,7 +374,7 @@ public class Changelog extends BaseContent
 			outputText("-New black spell: Seeds of Demise. It can be learned by using black book after picking Hex Knowledge perk. Effect: Plant a latent curse in the victim after 3 rounds the curse flare causing half of all damage taken by the target since this hex was applied to be applied again.\n");
 			outputText("-Removed workaround for demon taurs in favor of hasMaterial detection. (Stadler)\n");
 			outputText("-New melee weapon (by Liadri): Asterius Rage - gained by seperating Asterius Rage into two single axes. Cost 10,000 gems. Base atk is 200. It's massive sized mid grade legendary weapon belonging to axe type weapon.\n");
-			outputText("-For ages there was illusion that PC CAN find reliable mansion with three (bit fluffy) sisters. Well time to break that ilussion and make it reality as long you freeloader there (yup that actual achievment name too) and could soul sense people ;)\n");
+			outputText("-For ages there was illusion that PC CAN reliable find mansion with three (bit fluffy) sisters. Well time to break that ilussion and make it reality as long you freeloader there (yup that actual achievment name too) and could soul sense people ;)\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
