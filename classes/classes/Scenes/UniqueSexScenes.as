@@ -1129,7 +1129,7 @@ public class UniqueSexScenes extends BaseContent
 				doNext(SceneLib.camp.campUniqueScenes.transformationIntoHollow, true);
 			}
 			else if (player.hasStatusEffect(StatusEffects.DarkSign)) {
-				if (player.perkv1(PerkLib.ExanimationII) >= 414 && player.perkv2(PerkLib.ExanimationII) >= 4 && player.perkv1(PerkLib.ExanimationIII) == 2) doNext(SceneLib.camp.campUniqueScenes.transformationIntoMortarchHollow, true);
+				if (player.perkv1(PerkLib.ExanimationII) >= 414 && player.perkv2(PerkLib.ExanimationII) >= 6 && player.perkv1(PerkLib.ExanimationIII) == 2) doNext(SceneLib.camp.campUniqueScenes.transformationIntoMortarchHollow, true);
 				else if (player.perkv1(PerkLib.ExanimationII) >= 212 && player.perkv2(PerkLib.ExanimationII) >= 2 && player.perkv1(PerkLib.ExanimationIII) == 1) doNext(SceneLib.camp.campUniqueScenes.transformationIntoAtarxisHollow, true);
 				else if (player.perkv1(PerkLib.ExanimationII) >= 60 && player.perkv2(PerkLib.ExanimationII) >= 1 && !player.hasPerk(PerkLib.ExanimationIII)) doNext(SceneLib.camp.campUniqueScenes.transformationIntoVacantHollow, true);
 			}

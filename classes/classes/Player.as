@@ -8512,7 +8512,12 @@ use namespace CoC;
 					addPerkValue(PerkLib.ExanimationII, 1, 5);
 					if (perkv1(PerkLib.ExanimationII) > hollowFeedSoulPointsCap()) setPerkValue(PerkLib.ExanimationII, 1, hollowFeedSoulPointsCap());
 					if (!hasPerk(PerkLib.ExanimationIII) && perkv2(PerkLib.ExanimationII) < 1) addPerkValue(PerkLib.ExanimationII, 2, 1);
-					if (perkv1(PerkLib.ExanimationIII) == 1 && perkv2(PerkLib.ExanimationII) < 2 && game.monster is Hollow) addPerkValue(PerkLib.ExanimationII, 2, 1);
+					if (perkv1(PerkLib.ExanimationIII) >= 1 && game.monster is Hollow) {
+						var howM:Number = 2;
+						if (perkv1(PerkLib.ExanimationIII) > 1) howM += 4;
+						if (perkv1(PerkLib.ExanimationIII) > 2) howM += 10;
+						if (perkv2(PerkLib.ExanimationII) < howM) addPerkValue(PerkLib.ExanimationII, 2, 1);
+					}
 				}
 			}
 			if (hasPerk(PerkLib.ExanimationIV) && perkv1(PerkLib.ExanimationIV) < maxBonus) {
