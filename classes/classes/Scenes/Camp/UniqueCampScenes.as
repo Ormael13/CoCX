@@ -230,8 +230,54 @@ public function transformationIntoAtarxisHollow(postFeeding:Boolean = false):voi
 }
 public function transformationIntoMortarchHollow(postFeeding:Boolean = false):void {
 	clearOutput();
+	outputText("Something breaks within you, somewhere deep in the multiplicity of wills you call a soul. A flood of energy tears its way out; the pleasure is maddening, yet it carries a will of its own. A legion of minds and voices claw at you within the shadowed cocoon. The chorus falters. And within it, a single voice rises—\n\n");
+	outputText("yours.\n\nThe shroud folds inward, the other souls silenced beneath a will stronger than theirs. ");
+	outputText("For the first time since your hollowing, the hunger feels leashed. Your form reshapes itself to fit this new control and awareness. Horns curling like a crown, a mask reforged to fit your face and yours alone - fissures glowing like embers across its surface. Your body mirrors your inner self - monstrous, bestial, twisted, yet purposeful. A singular being rather than a collage.\n\n");
+	outputText("Plunged once more into that inky-black world. You see the light flowing across the sky like rivers through a forest canopy. The chorus fractures, then falls silent beneath your command. Yet White remains. She no longer skulks among the shadows. She shapes herself as you do, every shift in your monstrous body mirrored in her form. Where you twist with hunger, she twists with delight. When you cease mimicking breath, so does she—her chest still, her smile very much alive.\n\n");
+	outputText("She circles you, letting you drink in her form as it grows in detail, echoing your ascension. Horns crown her brow; a fragment of mask gleams like ivory. Fissures glowing faintly across her pallid skin. Feline limbs carry her with predatory grace. A dense meaty tail bristling with bone-spikes lashing behind. Her lanky curves fill out in ways both alluring and wrong. Blurring the lines between beauty and something far more dangerous.\n\n");
+	outputText("\"<i>Look at us,</i>\" she whispers, her fingers trailing the edge of your mask. \"<i>Not beasts anymore. But remember… you’re not the only one who learned to rule. I witnessed you. I grew with you. And I will not bow.</i>\"\n\n");
+	outputText("A passenger invading your mind and daring to claim equality presumes too much, and you let her know it. She cuts you a sharp glance, lips curling into a toothy smirk. Then she fades, and the touch of marble seeps back into your skin as reality returns.\n\n");
+	player.setPerkValue(PerkLib.ExanimationII, 1, 0);
+	player.setPerkValue(PerkLib.ExanimationII, 2, 0);
+	player.addPerkValue(PerkLib.ExanimationIII, 1, 1);
+	player.createPerk(PerkLib.ExanimationV, 0, 0, 0, 0);
+	player.createPerk(PerkLib.GiantSize, 0, 0, 0, 0);
+	player.removePerk(PerkLib.TitanicSize);
+	if (player.skin.hasSoulforceScaring()) {
+		var affinitygained:Number = 0;
+		if (player.hasPerk(PerkLib.FireAffinity)) {
+			if (rand(2) == 0) affinitygained = 2;
+			else affinitygained = 3;
+		}
+		if (player.hasPerk(PerkLib.LightningAffinity)) {
+			if (rand(2) == 0) affinitygained = 1;
+			else affinitygained = 3;
+		}
+		if (player.hasPerk(PerkLib.ColdAffinity)) {
+			if (rand(2) == 0) affinitygained = 1;
+			else affinitygained = 2;
+		}
+		if (affinitygained == 1) {
+			player.createPerk(PerkLib.FireAffinity, 0, 0, 0, 0);
+			outputText("<b>(Gained Fire Affinities)</b>\n\n");
+		}
+		if (affinitygained == 2) {
+			player.createPerk(PerkLib.LightningAffinity, 0, 0, 0, 0);
+			outputText("<b>(Gained Lightning Affinities)</b>\n\n");
+		}
+		if (affinitygained == 3) {
+			player.createPerk(PerkLib.ColdAffinity, 0, 0, 0, 0);
+			outputText("<b>(Gained Cold Affinities)</b>\n\n");
+		}
+	}
+	if (postFeeding) explorer.stopExploring();
+	doNext(camp.returnToCampUseOneHour);
+}
+public function transformationIntoMoriHollow(postFeeding:Boolean = false):void {
+	clearOutput();
 	outputText("\"<i></i>\"\n\n");
 	outputText("\"<i></i>\"\n\n");
+	player.removePerk(PerkLib.GiantSize);
 	if (postFeeding) explorer.stopExploring();
 	doNext(camp.returnToCampUseOneHour);
 }

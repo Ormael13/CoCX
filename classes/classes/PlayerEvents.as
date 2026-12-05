@@ -114,6 +114,8 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 				if (player.hasPerk(PerkLib.ExanimationII)) multiplier += 0.3;
 				if (player.hasPerk(PerkLib.ExanimationIII)) multiplier += 0.3;
 				if (player.hasPerk(PerkLib.ExanimationIV)) multiplier += 0.3;
+				if (player.hasPerk(PerkLib.ExanimationV)) multiplier -= 0.9;
+				if (player.hasPerk(PerkLib.ExanimationVI)) multiplier += 0.2;
 				if (player.perkv1(IMutationsLib.WendigoMetabolismIM) >= 2) multiplier += (0.15 * (player.perkv1(IMutationsLib.WendigoMetabolismIM) - 1));
 				if (player.hasPerk(PerkLib.ManticoreCumAddict)) multiplier *= 2;
 				if (player.hasPerk(PerkLib.HydraRegeneration)) multiplier *= 2;
@@ -2538,6 +2540,8 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 			//Titanic Size
 			needNext = player.gainOrLosePerk(PerkLib.TitanicSize,(player.tallness >= 80 && (player.isRaceCached(Races.SCYLLA, 2) || player.isAnyRaceCached(Races.HYDRA, Races.FROSTWYRM, Races.SANDWORM) || player.isRaceSpecificTier(Races.HOLLOW, 4))), "Whoa, you've grown so big its a sheer miracle you don't damage the landscape while moving. That said, your size now contributes to your strength as well.",
 					(player.tallness < 80) ? "You sadly are no longer able to benefit from your size as much as you did before. Probably because you have shrunk to a smaller size." : "You sadly are no longer able to benefit from your size as much as you did before. Probably because you have transformed again.") || needNext;
+			//Gigantic Size
+			// || player.isRaceSpecificTier(Races.HOLLOW, 5)
 			//Giant Might && Titan Might
 			if (player.isRaceCached(Races.ONI) || player.isRaceCached(Races.ORCA) || player.isRaceCached(Races.ABYSSAL_SHARK) || player.isRaceCached(Races.USHIONNA) || player.isRaceCached(Races.FROG, 2)) {
 				if (!player.hasPerk(PerkLib.GiantMight)) {

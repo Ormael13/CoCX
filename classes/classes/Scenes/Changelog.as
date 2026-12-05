@@ -375,7 +375,8 @@ public class Changelog extends BaseContent
 			outputText("-Removed workaround for demon taurs in favor of hasMaterial detection. (Stadler)\n");
 			outputText("-New melee weapon (by Liadri): Asterius Rage - gained by seperating Asterius Rage into two single axes. Cost 10,000 gems. Base atk is 200. It's massive sized mid grade legendary weapon belonging to axe type weapon.\n");
 			outputText("-For ages there was illusion that PC CAN reliable find mansion with three (bit fluffy) sisters. Well time to break that ilussion and make it reality as long you freeloader there (yup that actual achievment name too) and could soul sense people ;)\n");
-			outputText("-\n");
+			outputText("-New event perk: Exanimation V. Gained by reaching Mortarch tier of Hollow race. Effects: Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. ");
+			outputText("Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");

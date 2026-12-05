@@ -274,6 +274,8 @@ public class TestMenu extends BaseContent
 		outputText("\n\n<b>You specification was restored to default ^^</b>\n\n");
 		if (player.hasPerk(PerkLib.ExanimationIII)) player.removePerk(PerkLib.ExanimationIII);
 		if (player.hasPerk(PerkLib.ExanimationIV)) player.removePerk(PerkLib.ExanimationIV);
+		if (player.hasPerk(PerkLib.ExanimationV)) player.removePerk(PerkLib.ExanimationV);
+		if (player.hasPerk(PerkLib.ExanimationVI)) player.removePerk(PerkLib.ExanimationVI);
 		if (player.hasPerk(PerkLib.GiantSize)) player.removePerk(PerkLib.GiantSize);
 		if (player.hasPerk(PerkLib.TitanicSize)) player.removePerk(PerkLib.TitanicSize);
 		if (player.hasPerk(PerkLib.AcidAffinity)) player.removePerk(PerkLib.AcidAffinity);

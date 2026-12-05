@@ -4791,7 +4791,7 @@ public class PerkLib
 		public static const ExanimationIV:PerkType = mk("Exanimation IV", "Exanimation IV",
 				"You've consumed enough souls and energy that your mind swims within a legion of restless spirits. They subsist on you as much as you feed on them. Your soulforce flares throughout your body like an immense flare. Gives racial status of Atarxis. Enables perks the use of Hollow Skill: 'Ferro Pellis'. (Hunger gauge deplete 30%(120%) faster, +100%(+500%) Soulforce skills, +100%(+500%) Hollow skills)");
 		public static const ExanimationV:PerkType = mk("Exanimation V", "Exanimation V",
-				"");
+				"Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)");
 		public static const ExanimationVI:PerkType = mk("Exanimation VI", "Exanimation VI",
 				"");
 		public static const EzekielBlessing:PerkType = mk("Ezekiel Blessing", "Ezekiel Blessing",
