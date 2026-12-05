@@ -4787,11 +4787,11 @@ public class PerkLib
 		public static const ExanimationII:PerkType = mk("Exanimation II", "Exanimation II",
 				"You've lost the tether between your body and soul now are a Hollow. Gives racial status Hollow. Enables the use of Hollow special 'Acid Spit' and passive 'Touch of the Damned'. (Hunger gauge deplete 30%(60%) faster, +10%(+25%) Soulforce skills, +10%(+25%) Hollow skills)");
 		public static const ExanimationIII:PerkType = mk("Exanimation III", "Exanimation III",
-				"You've consumed enough souls and energy that there are even souls within you that subsist on the residual your soulforce. You have crossed the point of no return. Gives racial status of Vacant. Enables perks the use of Hollow Skills: 'Cero' and 'Pacisci'. (Hunger gauge deplete 30%(90%) faster, +375%(+400%) Soulforce skills, +375%(+400%) Hollow skills)");
+				"You've consumed enough souls and energy that there are even souls within you that subsist on the residual your soulforce. You have crossed the point of no return. Gives racial status of Vacant. Enables the use of Hollow specials 'Cero' and 'Pacisci'. (Hunger gauge deplete 30%(90%) faster, +375%(+400%) Soulforce skills, +375%(+400%) Hollow skills)");
 		public static const ExanimationIV:PerkType = mk("Exanimation IV", "Exanimation IV",
-				"You've consumed enough souls and energy that your mind swims within a legion of restless spirits. They subsist on you as much as you feed on them. Your soulforce flares throughout your body like an immense flare. Gives racial status of Atarxis. Enables perks the use of Hollow Skill: 'Ferro Pellis'. (Hunger gauge deplete 30%(120%) faster, +100%(+500%) Soulforce skills, +100%(+500%) Hollow skills)");
+				"You've consumed enough souls and energy that your mind swims within a legion of restless spirits. They subsist on you as much as you feed on them. Your soulforce flares throughout your body like an immense flare. Gives racial status of Atarxis. Enables the use of Hollow special 'Ferro Pellis'. (Hunger gauge deplete 30%(120%) faster, +100%(+500%) Soulforce skills, +100%(+500%) Hollow skills)");
 		public static const ExanimationV:PerkType = mk("Exanimation V", "Exanimation V",
-				"Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)");
+				"Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. Gives racial status of Mortarch. Enables the use of Hollow special 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)");
 		public static const ExanimationVI:PerkType = mk("Exanimation VI", "Exanimation VI",
 				"");
 		public static const EzekielBlessing:PerkType = mk("Ezekiel Blessing", "Ezekiel Blessing",
@@ -5016,7 +5016,7 @@ public class PerkLib
 		public static const SpiritualHunger:PerkType = mk("Spiritual Hunger", "Spiritual Hunger",
 				"You will no longer gain nourishment from anything with the exception of Breast milk (Marble's bottled milk is allowed), semen, girlcum, Souldrain or Souleat foes, eating lethicite, eating soul residue, eating hollows and eating mask fragments. "+
 				"(When dropping below 50% of max satiety would cause drain of 20% of max soulforce per hour (if lacking soulforce would drain health 15% of max HP per hour). When dropping below 30% of max satiety would cause drain of 20% of max health per hour. "+
-				"At 70% and above satiety, the pc will get a 20% boost to all stats (excluding sensitivity), 80%(100%) boost to Soulforce skills and Hollow skills.)");
+				"At 70% and above satiety, the pc will get a 20% boost to all stats (excluding sensitivity), 80%(100%) boost to Soulforce skills and Hollow skills. If you are Atarxis - Mori, gain a stacking bonus of 40(400)% to Soulforce skills and Hollow skills and up to 200(2,000)%, resets daily.)");
 		public static const StrengthOfStone:PerkType = mk("Strenght of stone", "Strength of stone", //first is purposeful typo to revert back to original perk id
 				"Add half of the gargoyle toughness as a bonus to strength.");
 		public static const Supercharged:PerkType = mk("Supercharged", "Supercharged",

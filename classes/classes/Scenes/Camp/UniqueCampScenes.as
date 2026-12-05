@@ -240,6 +240,7 @@ public function transformationIntoMortarchHollow(postFeeding:Boolean = false):vo
 	player.setPerkValue(PerkLib.ExanimationII, 1, 0);
 	player.setPerkValue(PerkLib.ExanimationII, 2, 0);
 	player.addPerkValue(PerkLib.ExanimationIII, 1, 1);
+	if (player.perkv1(PerkLib.ExanimationIV) > 0) player.setPerkValue(PerkLib.ExanimationIV, 1, 0);
 	player.createPerk(PerkLib.ExanimationV, 0, 0, 0, 0);
 	player.createPerk(PerkLib.GiantSize, 0, 0, 0, 0);
 	player.removePerk(PerkLib.TitanicSize);
@@ -277,6 +278,7 @@ public function transformationIntoMoriHollow(postFeeding:Boolean = false):void {
 	clearOutput();
 	outputText("\"<i></i>\"\n\n");
 	outputText("\"<i></i>\"\n\n");
+	if (player.perkv1(PerkLib.ExanimationIV) > 0) player.setPerkValue(PerkLib.ExanimationIV, 1, 0);
 	player.removePerk(PerkLib.GiantSize);
 	if (postFeeding) explorer.stopExploring();
 	doNext(camp.returnToCampUseOneHour);

@@ -21541,7 +21541,10 @@ public function hollowSkillsAndSoulskillsBoost():Number {
 	var hollowed:Number = 1.15;
 	if (player.hasPerk(PerkLib.ExanimationII)) hollowed += 0.1;
 	if (player.hasPerk(PerkLib.ExanimationIII)) hollowed += 3.75;
-	if (player.hasPerk(PerkLib.ExanimationIV)) hollowed += 1;
+	if (player.hasPerk(PerkLib.ExanimationIV)) {
+		hollowed += 1;
+		if (player.perkv1(PerkLib.ExanimationIV) > 0) hollowed += (0.4 * player.perkv1(PerkLib.ExanimationIV));
+	}
 	if (player.hasPerk(PerkLib.ExanimationV)) hollowed += 1;
 	if (player.hunger >= Math.round(player.maxHunger() * 0.7)) {
 		if (player.hasPerk(PerkLib.SpiritualHunger)) hollowed += 0.8;

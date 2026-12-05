@@ -1858,6 +1858,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 						SophieFollowerScene.HarpyEggReady = true;
 					}
 				}
+				if (player.hasPerk(PerkLib.ExanimationIV) && player.perkv1(PerkLib.ExanimationIV) > 0) player.setPerkValue(PerkLib.ExanimationIV,1,0);
 			}
 			//Hollowfication
 			if (player.hasStatusEffect(StatusEffects.ChainOfFate)) {

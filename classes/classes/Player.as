@@ -8466,13 +8466,15 @@ use namespace CoC;
 		public function hollowFeedSoulPointsCap():Number {
 			var capsp:Number = 60;
 			if (perkv1(PerkLib.ExanimationIII) > 0) capsp += 152;
-			if (perkv1(PerkLib.ExanimationIII) > 1) capsp += 152;//202
-			if (perkv1(PerkLib.ExanimationIII) > 2) capsp += 212;//414
-			if (perkv1(PerkLib.ExanimationIII) > 2) capsp += 52;//466
+			if (perkv1(PerkLib.ExanimationIII) > 1) capsp += 202;
+			if (perkv1(PerkLib.ExanimationIII) > 2) capsp += 52;//252
 			return capsp;
 		}
 		public function hollowFeed(subtype:Number):void {
 			var amnt:Number = 0;
+			var maxBonus:Number = 5;
+			if (hasPerk(PerkLib.ExanimationV)) maxBonus += 15;
+			if (hasPerk(PerkLib.ExanimationVI)) maxBonus += 30;
 			if (subtype == 0 || subtype == 1) {
 				pc.SoulforceChange(Math.round(maxSoulforce() * 0.1));
 				amnt += Math.round(maxHunger() * 0.15);
@@ -8512,6 +8514,12 @@ use namespace CoC;
 					if (!hasPerk(PerkLib.ExanimationIII) && perkv2(PerkLib.ExanimationII) < 1) addPerkValue(PerkLib.ExanimationII, 2, 1);
 					if (perkv1(PerkLib.ExanimationIII) == 1 && perkv2(PerkLib.ExanimationII) < 2 && game.monster is Hollow) addPerkValue(PerkLib.ExanimationII, 2, 1);
 				}
+			}
+			if (hasPerk(PerkLib.ExanimationIV) && perkv1(PerkLib.ExanimationIV) < maxBonus) {
+				var addedB:Number = 1;
+				if (hasPerk(PerkLib.ExanimationV)) addedB += 3;
+				if (hasPerk(PerkLib.ExanimationVI)) addedB += 6;
+				addPerkValue(PerkLib.ExanimationIV, 1, addedB);
 			}
 			var oldHunger:Number = hunger;
 			hunger += amnt;
