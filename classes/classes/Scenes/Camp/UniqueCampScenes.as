@@ -288,6 +288,7 @@ public function transformationIntoMoriHollow(postFeeding:Boolean = false):void {
 	player.setPerkValue(PerkLib.ExanimationII, 1, 0);
 	player.setPerkValue(PerkLib.ExanimationII, 2, 0);
 	if (player.perkv1(PerkLib.ExanimationIV) > 0) player.setPerkValue(PerkLib.ExanimationIV, 1, 0);
+	player.createPerk(PerkLib.ExanimationVI, 0, 0, 0, 0);
 	player.removePerk(PerkLib.GiantSize);
 	if (postFeeding) explorer.stopExploring();
 	doNext(camp.returnToCampUseOneHour);
