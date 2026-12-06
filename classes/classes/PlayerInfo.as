@@ -106,7 +106,7 @@ public class PlayerInfo extends BaseContent {
 		bodyStats += "<b>Demonification Corruption Threshold:</b> below " + (101 - player.demonificationCorruptionThreshold()) + "% Soul Cohesion\n";
 		if (player.hasPerk(PerkLib.ExanimationII)) {
 			bodyStats += "<b>Soul Points:</b> ";
-			if (player.perkv1(PerkLib.ExanimationIII) == 3) bodyStats += "" + player.perkv1(PerkLib.ExanimationII) + " / 466";
+			if (player.perkv1(PerkLib.ExanimationIII) == 3) bodyStats += "" + player.perkv1(PerkLib.ExanimationII) + " / 666";
 			else if (player.perkv1(PerkLib.ExanimationIII) == 2) bodyStats += "" + player.perkv1(PerkLib.ExanimationII) + " / 414";
 			else if (player.perkv1(PerkLib.ExanimationIII) == 1) bodyStats += "" + player.perkv1(PerkLib.ExanimationII) + " / 212";
 			else bodyStats += "" + player.perkv1(PerkLib.ExanimationII) + " / 60";

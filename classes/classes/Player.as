@@ -8467,7 +8467,7 @@ use namespace CoC;
 			var capsp:Number = 60;
 			if (perkv1(PerkLib.ExanimationIII) > 0) capsp += 152;
 			if (perkv1(PerkLib.ExanimationIII) > 1) capsp += 202;
-			if (perkv1(PerkLib.ExanimationIII) > 2) capsp += 52;//252
+			if (perkv1(PerkLib.ExanimationIII) > 2) capsp += 252;
 			return capsp;
 		}
 		public function hollowFeed(subtype:Number):void {

@@ -260,14 +260,17 @@ public function transformationIntoMortarchHollow(postFeeding:Boolean = false):vo
 		}
 		if (affinitygained == 1) {
 			player.createPerk(PerkLib.FireAffinity, 0, 0, 0, 0);
+			player.addPerkValue(PerkLib.SoulResonance, 2, 3);
 			outputText("<b>(Gained Fire Affinities)</b>\n\n");
 		}
 		if (affinitygained == 2) {
 			player.createPerk(PerkLib.LightningAffinity, 0, 0, 0, 0);
+			player.addPerkValue(PerkLib.SoulResonance, 2, 1);
 			outputText("<b>(Gained Lightning Affinities)</b>\n\n");
 		}
 		if (affinitygained == 3) {
 			player.createPerk(PerkLib.ColdAffinity, 0, 0, 0, 0);
+			player.addPerkValue(PerkLib.SoulResonance, 2, 2);
 			outputText("<b>(Gained Cold Affinities)</b>\n\n");
 		}
 	}

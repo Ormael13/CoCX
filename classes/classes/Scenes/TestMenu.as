@@ -119,6 +119,7 @@ public class TestMenu extends BaseContent
 		bd.add("Test17", MightyOrNot13, "Testing Banshee TF");
 		bd.add("HCF", MightyOrNot14, "Correcting Hollow PC souleater kill counts.");
 		bd.add("Test18", MightyOrNot15, "Adjusting Spooder Triplets Eggs incubation timer.");
+		bd.add("Test19", MightyOrNot9a, "Fixing tier 4 to tier 5 hollow evolution.");
 		submenu(bd, playerMenu, 0, false);
 	}
 
@@ -224,6 +225,14 @@ public class TestMenu extends BaseContent
 	
 	public function MightyOrNot10():void {
 		EventParser.gameOver(true);
+		doNext(SoulforceCheats);
+	}
+	
+	public function MightyOrNot9a():void {
+		player.addPerkValue(PerkLib.ExanimationIII, 1, -1);
+		player.removePerk(PerkLib.ExanimationV);
+		player.createPerk(PerkLib.TitanicSize, 0, 0, 0, 0);
+		player.removePerk(PerkLib.GiantSize);
 		doNext(SoulforceCheats);
 	}
 	
@@ -3014,4 +3023,4 @@ public class TestMenu extends BaseContent
 		SceneLib.lily.lilyEncounter();
 	}
 	}
-}
+}
