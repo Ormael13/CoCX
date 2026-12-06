@@ -1872,7 +1872,8 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 				}
 			}
 			if (player.hasStatusEffect(StatusEffects.DarkSign)) {
-				if (player.perkv1(PerkLib.ExanimationII) >= 414 && player.perkv2(PerkLib.ExanimationII) >= 6 && player.perkv1(PerkLib.ExanimationIII) == 2) SceneLib.camp.campUniqueScenes.transformationIntoMortarchHollow();
+				if (player.perkv1(PerkLib.ExanimationII) >= 666 && player.perkv2(PerkLib.ExanimationII) >= 12 && player.perkv1(PerkLib.ExanimationIII) == 3) SceneLib.camp.campUniqueScenes.transformationIntoMoriHollow();
+				else if (player.perkv1(PerkLib.ExanimationII) >= 414 && player.perkv2(PerkLib.ExanimationII) >= 6 && player.perkv1(PerkLib.ExanimationIII) == 2) SceneLib.camp.campUniqueScenes.transformationIntoMortarchHollow();
 				else if (player.perkv1(PerkLib.ExanimationII) >= 212 && player.perkv2(PerkLib.ExanimationII) >= 2 && player.perkv1(PerkLib.ExanimationIII) == 1) SceneLib.camp.campUniqueScenes.transformationIntoAtarxisHollow();
 				else if (player.perkv1(PerkLib.ExanimationII) >= 60 && player.perkv2(PerkLib.ExanimationII) >= 1 && !player.hasPerk(PerkLib.ExanimationIII)) SceneLib.camp.campUniqueScenes.transformationIntoVacantHollow();
 			}
@@ -2545,7 +2546,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 			//Gigantic Size
 			// || player.isRaceSpecificTier(Races.HOLLOW, 5)
 			//Giant Might && Titan Might
-			if (player.isRaceCached(Races.ONI) || player.isRaceCached(Races.ORCA) || player.isRaceCached(Races.ABYSSAL_SHARK) || player.isRaceCached(Races.USHIONNA) || player.isRaceCached(Races.FROG, 2)) {
+			if (player.isRaceCached(Races.ONI) || player.isRaceCached(Races.ORCA) || player.isRaceCached(Races.ABYSSAL_SHARK) || player.isRaceCached(Races.USHIONNA) || player.isRaceCached(Races.FROG, 2) || player.isRaceSpecificTier(Races.HOLLOW, 5)) {
 				if (!player.hasPerk(PerkLib.GiantMight)) {
 					outputText("\nWhoa, you just feel so damn powerful like you could move hills like your size has no relative correlation with your current strength. That must be the so called fabled strength of the giants.\n\n<b>(Gained Giant Might perk!)</b>\n");
 					player.createPerk(PerkLib.GiantMight, 0, 0, 0, 0);
@@ -2558,7 +2559,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 					needNext = true;
 				}
 			}
-			if (player.isRaceCached(Races.CYCLOP) || player.isRaceCached(Races.SEA_DRAGON)) {
+			if (player.isRaceCached(Races.CYCLOP) || player.isRaceCached(Races.SEA_DRAGON) || player.isRaceSpecificTier(Races.HOLLOW, 6)) {
 				if (!player.hasPerk(PerkLib.TitanicMight)) {
 					outputText("\nWhoa, you just feel so damn powerful like you could move mountains like your size has no relative correlation with your current strength. That must be the so called fabled strength of the titans.\n\n<b>(Gained Titan Might perk!)</b>\n");
 					player.createPerk(PerkLib.TitanicMight, 0, 0, 0, 0);

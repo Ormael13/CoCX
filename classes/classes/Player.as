@@ -8515,7 +8515,7 @@ use namespace CoC;
 					if (perkv1(PerkLib.ExanimationIII) >= 1 && game.monster is Hollow) {
 						var howM:Number = 2;
 						if (perkv1(PerkLib.ExanimationIII) > 1) howM += 4;
-						if (perkv1(PerkLib.ExanimationIII) > 2) howM += 10;
+						if (perkv1(PerkLib.ExanimationIII) > 2) howM += 6;
 						if (perkv2(PerkLib.ExanimationII) < howM) addPerkValue(PerkLib.ExanimationII, 2, 1);
 					}
 				}

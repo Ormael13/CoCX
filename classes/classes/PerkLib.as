@@ -4793,7 +4793,7 @@ public class PerkLib
 		public static const ExanimationV:PerkType = mk("Exanimation V", "Exanimation V",
 				"Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. Gives racial status of Mortarch. Enables the use of Hollow special 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)");
 		public static const ExanimationVI:PerkType = mk("Exanimation VI", "Exanimation VI",
-				"");
+				"You have crossed over into the realm of myth. Roaming the lands of Mareth, nourishing yourself upon the strong and weak alike. A near endless amount of spiritual energy streams from your soul, if you choose to even show it all. Gives racial status of Mori. Enables the use of Hollow special ‘Sonído Pistola’. (Hunger gauge deplete 50% faster, +100%(+700%) Soulforce skills, +100%(+700%) Hollow skills)");
 		public static const EzekielBlessing:PerkType = mk("Ezekiel Blessing", "Ezekiel Blessing",
 				"You've received the blessing of Ezekiel, enhancing your body and mind. +10 to all stats.").withBuffs({'sens':10}, false);
 		public static const Feeder:PerkType = mk("Feeder", "Feeder",

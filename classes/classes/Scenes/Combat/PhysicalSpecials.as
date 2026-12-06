@@ -2879,6 +2879,30 @@ public class PhysicalSpecials extends BaseCombatContent {
 		combat.EruptingRiposte();
 		enemyAI();
 	}
+	
+	public function sonidoPelea():void {
+		flags[kFLAGS.LAST_ATTACK_TYPE] = 2;
+		clearOutput();
+		fatigue(40, USEFATG_MAGIC_NOBM);
+		outputText("You flood the muscles in your [legs] with soulforce. Unleashing the rapid movements to avoid attack and deliver a sharp riposte. ");
+		player.createStatusEffect(StatusEffects.Pacisci,4,0,0,0);
+		var pc:Number = 5;
+		if (player.hasPerk(PerkLib.NaturalInstincts)) pc -= 1;
+		player.createStatusEffect(StatusEffects.CooldownPacisci,pc,0,0,0);
+		enemyAI();
+	}
+	
+	public function sonidoPistola():void {
+		flags[kFLAGS.LAST_ATTACK_TYPE] = 2;
+		clearOutput();
+		fatigue(40, USEFATG_MAGIC_NOBM);
+		outputText("You flood the muscles in your [legs] with soulforce. Unleashing the rapid movements to avoid attack and deliver a sharp riposte with your [weaponrangename]. ");
+		player.createStatusEffect(StatusEffects.Pacisci,4,0,0,0);
+		var pc:Number = 5;
+		if (player.hasPerk(PerkLib.NaturalInstincts)) pc -= 1;
+		player.createStatusEffect(StatusEffects.CooldownPacisci,pc,0,0,0);
+		enemyAI();
+	}
 
 	public function inkSpray():void {
 		flags[kFLAGS.LAST_ATTACK_TYPE] = 2;

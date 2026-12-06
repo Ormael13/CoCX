@@ -377,7 +377,8 @@ public class Changelog extends BaseContent
 			outputText("-For ages there was illusion that PC CAN reliable find mansion with three (bit fluffy) sisters. Well time to break that ilussion and make it reality as long you freeloader there (yup that actual achievment name too) and could soul sense people ;)\n");
 			outputText("-New event perk: Exanimation V. Gained by reaching Mortarch tier of Hollow race. Effects: Drinking deep of the souls on Mareth has left you stronger than you could ever dream. The souls that would hound you are now cowed by overbearing will. Soulforce surges through your body, blazing like an immense flare. ");
 			outputText("Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)\n");
-			outputText("-\n");
+			outputText("-New event perk: Exanimation VI. Gained by reaching Mori tier of Hollow race. Effects: You have crossed over into the realm of myth. Roaming the lands of Mareth, nourishing yourself upon the strong and weak alike. A near endless amount of spiritual energy streams from your soul, if you choose to even show it all. ");
+			outputText("Gives racial status of Mori. Enables the use of Hollow special ‘Sonído Pistola’. (Hunger gauge deplete 50% faster, +100%(+700%) Soulforce skills, +100%(+700%) Hollow skills)\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
@@ -408,6 +409,24 @@ public class Changelog extends BaseContent
 			outputText("-\n");// (Liadri) (aimozg) (Canadian Snas) (Jtecx) (Lord Shadeogorath) (Furrin Gok) (khovel) (Chibizs) (DigitalKitsune) (Svalkash) (Agentfunfun)
 			outputText("-\n");// (NUZ/Shirane) (Stadler) (jfmherokiller) (EragonX) (Xetaxheb) (Demojay) (GatoGrande) (Edward Darksong) (Imperfect Spell)
 			outputText("-\n");// (PhillipDaisySeventh) (Cangsz) (MaRG)(formely know as Mister GRaM) (DallagenXYZ) (klorpa) (Akaku-Keninari)
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
 			outputText("-\n");
 			outputText("-Fixed bugs: Dracula/lina PC unable to find get ghoul if they not learned this as normal Vampire, unable to buy manual for 1st atk: f. swords, Arigean Princess PC not been fully immune to TF-ing like other perm races, Weresharks not having their stats changing according to moon phase or boosted during use of Crinos Shape, Phoenix TF adding mutagen penatly instead of stat curse, ");
 			outputText("Endless Rage draining 10x too much wrath per turn, Berzerker/Lustzerker still req. to be activated after they been activated as part of Asura Form activation, dormant state of wereraces 'blessings' increasing race score and not lowering it, Hinezumi Buring Blood IM accessible by Bunny race, returning from teleportation circle at 4th floor of river dungeon sending PC to 3rd floor ");
@@ -485,20 +504,8 @@ public class Changelog extends BaseContent
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
-			outputText("-\n");
-			outputText("-\n");
-			outputText("-\n");
-			outputText("-\n");
-			outputText("-\n");
-			outputText("-\n");
 			outputText("-Added in current version race effects to Metamorph perk: \n");Goo, Siren, Avian-morph, Bear/(Red?) Panda, Fire Snail, Melkie, Centipede(what about Centaur race? need rework still or nah? or just adding to Metamorph menu but how i mean with what bodyparts?)
 			outputText("-New tier 7 speed lvl-up perk: Prestige Job: Soul Archer Req. Soul Overlord, Job: Hunter perks and 200+ spe Effect: +40 to max spe and wis (scalable with NG tiers), +150 to max Fatigue, +1000 to max Soulforce\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
 			outputText("\n");
 			outputText("\n");
 			outputText("\n");
@@ -523,12 +530,6 @@ public class Changelog extends BaseContent
 			outputText("\n");cel na 0.8(/9): może jakas lokacja w places umieszczona takie mini miasto zanim sie odkryje wlasciwa lokacje lub miasto ale dostepne tylko czesciowo zanim sie nie znajdzie wlasciwej lokacji i z niej eksploracji odkryje miasta we właściwy sposob ^^
 			outputText("\n");cel na 0.8(/9): pododawać 1-3 grey spells
 			outputText("\n");cel na 0.8(/9): dodać Grey spells: ?were-beast spell?
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
-			outputText("\n");
 			outputText("\n");
 			outputText("\n");
 			outputText("\n");

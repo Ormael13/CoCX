@@ -276,8 +276,17 @@ public function transformationIntoMortarchHollow(postFeeding:Boolean = false):vo
 }
 public function transformationIntoMoriHollow(postFeeding:Boolean = false):void {
 	clearOutput();
-	outputText("\"<i></i>\"\n\n");
-	outputText("\"<i></i>\"\n\n");
+	outputText("You have consumed enough soulforce to propel an apprentice daoist to the station of Soul King and beyond. The rush of progress is intoxicating, almost unbearable. A shroud of soulforce cocoons your form, burning away bestial imperfections.\n\n");
+	outputText("The fable becomes flesh.\n\n");
+	outputText("The shroud clears. The monstrous bulk contracts, straightens. Your reflection is humanoid once more – human, even. The body is whole, the eyes sharp, the voice undeniably yours. You could pass for mortal, even beautiful. Yet the mask endures, hidden in plain sight: a shard of bone set like a jewel upon your brow, a jawline too flawless, crownlike horns worn like ornament.\n\n");
+	outputText("The hunger never left. It has taught you patience. You smile, and though the world sees civility, your soul seethes with envy, despair, and rage. You could take, drain, devour—but you do not. Not yet. Human in shape, beautiful in deception. Breath returns, a lie so perfect it feels true.\n\n");
+	outputText("White steps beside you. No longer a flickering vision, no longer a shade. She is whole. Flesh pale and smooth as carved stone, supple yet cruel. Her mask fragment clings to her jaw like jewelry, bone-rings circle her fingers, and a crown of ivory adorns her brow. She brushes against you as though she were a lover. Her fingers intertwine briefly with yours. Cold. Alive.\n\n");
+	outputText("\"<i>Now the world will look at us and see people,</i>\" she murmurs, her voice smooth and rich as soft butter. \"<i>Almost believable.</i>\"\n\n");
+	outputText("She keeps saying we and us as though you have already agreed. You remind her she has done nothing but feed on your labor.\n\n");
+	outputText("\"<i>I struggled before I was bound in you. And I helped, in my own way. Someone had to keep you sane. But if that’s how you feel, then tell me—</i>\" She leans close, lips almost brushing your ear.\n\n");
+	outputText("\"<i>Which of us gets to keep this body?</i>\" She says with a smile like a knife. \"<i>I hope it’s me.</i>\"\n\n");
+	player.setPerkValue(PerkLib.ExanimationII, 1, 0);
+	player.setPerkValue(PerkLib.ExanimationII, 2, 0);
 	if (player.perkv1(PerkLib.ExanimationIV) > 0) player.setPerkValue(PerkLib.ExanimationIV, 1, 0);
 	player.removePerk(PerkLib.GiantSize);
 	if (postFeeding) explorer.stopExploring();
