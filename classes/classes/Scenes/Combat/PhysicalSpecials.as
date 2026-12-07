@@ -537,6 +537,20 @@ public class PhysicalSpecials extends BaseCombatContent {
 					if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
 					favbd(bd, "Tazer");
 				}
+				if (player.hasPerk(PerkLib.ExanimationV) && !player.hasPerk(PerkLib.ElementalBody)) {
+					bd = buttons.add("Sonído Pelea", sonidoPelea, "Creates a barrier that lasts 4 turns that repels all Magical and Soulforce attacks. \nWould go into cooldown after use for: 5 rounds\n");
+					if (player.hasStatusEffect(StatusEffects.CooldownSonidoPelea)) {
+						bd.disable("<b>You need more time before you can use Sonído Pelea again.</b>\n\n");
+					} else if (player.hasStatusEffect(StatusEffects.SonidoPelea)) bd.disable("<b>You already used Sonído Pelea.</b>\n\n");
+					favbd(bd, "Sonído Pelea");
+				}/*
+				if (player.hasPerk(PerkLib.ExanimationVI) && !player.hasPerk(PerkLib.ElementalBody)) {
+					bd = buttons.add("Sonído Pistola", sonidoPistola, "Creates a barrier that lasts 4 turns that repels all Magical and Soulforce attacks. \nWould go into cooldown after use for: 5 rounds\n");
+					if (player.hasStatusEffect(StatusEffects.CooldownSonidoPistola)) {
+						bd.disable("<b>You need more time before you can use Sonído Pistola again.</b>\n\n");
+					} else if (player.hasStatusEffect(StatusEffects.SonidoPistola)) bd.disable("<b>You already used Sonído Pistola.</b>\n\n");
+					favbd(bd, "Sonído Pistola");
+				}*/
 			}
 			if (player.hasPerk(PerkLib.PowerShot)) {
 				bd = buttons.add("Power Shoot", powerShoot).hint("Do a single way more powerful wrath-enhanced range strike.");
@@ -2885,10 +2899,10 @@ public class PhysicalSpecials extends BaseCombatContent {
 		clearOutput();
 		fatigue(40, USEFATG_MAGIC_NOBM);
 		outputText("You flood the muscles in your [legs] with soulforce. Unleashing the rapid movements to avoid attack and deliver a sharp riposte. ");
-		player.createStatusEffect(StatusEffects.Pacisci,4,0,0,0);
+		player.createStatusEffect(StatusEffects.SonidoPelea,3,0,0,0);
 		var pc:Number = 5;
 		if (player.hasPerk(PerkLib.NaturalInstincts)) pc -= 1;
-		player.createStatusEffect(StatusEffects.CooldownPacisci,pc,0,0,0);
+		player.createStatusEffect(StatusEffects.CooldownSonidoPelea,pc,0,0,0);
 		enemyAI();
 	}
 	
@@ -2897,10 +2911,10 @@ public class PhysicalSpecials extends BaseCombatContent {
 		clearOutput();
 		fatigue(40, USEFATG_MAGIC_NOBM);
 		outputText("You flood the muscles in your [legs] with soulforce. Unleashing the rapid movements to avoid attack and deliver a sharp riposte with your [weaponrangename]. ");
-		player.createStatusEffect(StatusEffects.Pacisci,4,0,0,0);
+		player.createStatusEffect(StatusEffects.SonidoPistola,3,0,0,0);
 		var pc:Number = 5;
 		if (player.hasPerk(PerkLib.NaturalInstincts)) pc -= 1;
-		player.createStatusEffect(StatusEffects.CooldownPacisci,pc,0,0,0);
+		player.createStatusEffect(StatusEffects.CooldownSonidoPistola,pc,0,0,0);
 		enemyAI();
 	}
 
@@ -7629,7 +7643,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 
 	public function shieldBash():void {
 		clearOutput();
-		if (!player.hasStatusEffect(StatusEffects.CounterAction)) {
+		if (!player.hasStatusEffect(StatusEffects.CounterActionMelee)) {
 			pc.WrathChange(-shieldbashcostly());
 			if (player.checkVitalStrike()) pc.HPChange(shieldbashcostly() * 4, false, false);
 		}
@@ -7680,8 +7694,8 @@ public class PhysicalSpecials extends BaseCombatContent {
 		outputText("\n\n");
 		combat.heroBaneProc(damage);
 		combat.EruptingRiposte();
-		if (player.hasStatusEffect(StatusEffects.CounterAction)) {
-			player.removeStatusEffect(StatusEffects.CounterAction);
+		if (player.hasStatusEffect(StatusEffects.CounterActionMelee)) {
+			player.removeStatusEffect(StatusEffects.CounterActionMelee);
 			doNext(playerMenu);
 		}
 		else enemyAI();

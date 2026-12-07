@@ -4676,6 +4676,9 @@ public class Creature extends Utils
 			if (perkv1(IMutationsLib.ElvishPeripheralNervSysIM) >= 3) evadeChance += 15;
 			else if (perkv1(IMutationsLib.ElvishPeripheralNervSysIM) >= 2) evadeChance += 10;
 
+			if (hasStatusEffect(StatusEffects.SonidoPelea)) evadeChance += 45;
+			if (hasStatusEffect(StatusEffects.SonidoPistola)) evadeChance += 45;
+
 			if (isFlying()) {
 				if (hasPerk(PerkLib.GreaterAerialCombat)) evadeChance += 20;
 				else if (hasPerk(PerkLib.AdvancedAerialCombat)) evadeChance += 10;

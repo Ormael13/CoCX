@@ -1840,8 +1840,8 @@ public class Combat extends BaseContent {
         }
         if (flags[kFLAGS.MULTIATTACK_STYLE_MAIN] >= 0) {
 			flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] = Math.min(maxCurrentAttacksMain(), (flags[kFLAGS.MULTIATTACK_STYLE_MAIN] || 0) + 1);
-            if (player.statusEffectv1(StatusEffects.CounterAction) > 0)
-                flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] += player.statusEffectv1(StatusEffects.CounterAction);
+            if (player.statusEffectv1(StatusEffects.CounterActionMelee) > 0)
+                flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] += player.statusEffectv1(StatusEffects.CounterActionMelee);
             if (player.weapon.isLarge() || player.weapon.isMassive() || player.isLargeGauntletWeapon()) {
                 if (player.hasStatusEffect(StatusEffects.Berzerking) || player.hasStatusEffect(StatusEffects.Lustzerking)) {
                     if (player.hasPerk(PerkLib.FuelForTheFire)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] += 1;
@@ -1860,7 +1860,7 @@ public class Combat extends BaseContent {
 				}
 			}
             if (player.hasStatusEffect(StatusEffects.BladeDance)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] *= 2;
-            if (flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] > 1 && player.hasPerk(PerkLib.SteelStorm) && !player.hasStatusEffect(StatusEffects.CounterAction) && (dualWeapon || player.weapon.isHybrid())) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] *= 2;
+            if (flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] > 1 && player.hasPerk(PerkLib.SteelStorm) && !player.hasStatusEffect(StatusEffects.CounterActionMelee) && (dualWeapon || player.weapon.isHybrid())) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] *= 2;
             if (monster.hasStatusEffect(StatusEffects.LookoutUsed)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_MAIN_HAND] *= 2;
         }
         else {
@@ -1880,8 +1880,8 @@ public class Combat extends BaseContent {
 		if (!player.weaponOff.isNothing) {
 			if (flags[kFLAGS.MULTIATTACK_STYLE_OFF] >= 0) {
 				flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] = Math.min(maxCurrentAttacksOff(), (flags[kFLAGS.MULTIATTACK_STYLE_OFF] || 0) + 1);
-				if (player.statusEffectv1(StatusEffects.CounterAction) > 0)
-					flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] += player.statusEffectv1(StatusEffects.CounterAction);
+				if (player.statusEffectv1(StatusEffects.CounterActionMelee) > 0)
+					flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] += player.statusEffectv1(StatusEffects.CounterActionMelee);
 				if (player.weaponOff.isLarge() || player.weaponOff.isMassive()) {
 					if (player.hasStatusEffect(StatusEffects.Berzerking) || player.hasStatusEffect(StatusEffects.Lustzerking)) {
 						if (player.hasPerk(PerkLib.FuelForTheFire)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] += 1;
@@ -1900,7 +1900,7 @@ public class Combat extends BaseContent {
 					}
 				}
 				if (player.hasStatusEffect(StatusEffects.BladeDance)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] *= 2;
-				if (flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] > 1 && player.hasPerk(PerkLib.SteelStorm) && !player.hasStatusEffect(StatusEffects.CounterAction) && (dualWeapon || player.weaponOff.isHybrid())) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] *= 2;
+				if (flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] > 1 && player.hasPerk(PerkLib.SteelStorm) && !player.hasStatusEffect(StatusEffects.CounterActionMelee) && (dualWeapon || player.weaponOff.isHybrid())) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] *= 2;
 				if (monster.hasStatusEffect(StatusEffects.LookoutUsed)) flags[kFLAGS.MULTIPLE_ATTACKS_STYLE_OFF_HAND] *= 2;
 			}
 			else {
@@ -8507,8 +8507,8 @@ public class Combat extends BaseContent {
             attack1(false);
             return;
         }
-        if (player.statusEffectv1(StatusEffects.CounterAction) > 0) {
-            player.removeStatusEffect(StatusEffects.CounterAction);
+        if (player.statusEffectv1(StatusEffects.CounterActionMelee) > 0) {
+            player.removeStatusEffect(StatusEffects.CounterActionMelee);
             doNext(playerMenu);
         }
         //outputText("HIT : " + hitCounter + " times\n");
@@ -8996,8 +8996,8 @@ public class Combat extends BaseContent {
             attack2(false);
             return;
         }
-        if (player.statusEffectv1(StatusEffects.CounterAction) > 0) {
-            player.removeStatusEffect(StatusEffects.CounterAction);
+        if (player.statusEffectv1(StatusEffects.CounterActionMelee) > 0) {
+            player.removeStatusEffect(StatusEffects.CounterActionMelee);
             doNext(playerMenu);
         }
         //outputText("HIT : " + hitCounter + " times\n");
@@ -14947,6 +14947,22 @@ public class Combat extends BaseContent {
                 player.removeStatusEffect(StatusEffects.CooldownCero);
             } else {
                 player.addStatusValue(StatusEffects.CooldownCero, 1, -1);
+            }
+        }
+		//Sonído Pelea
+		if (player.hasStatusEffect(StatusEffects.CooldownSonidoPelea)) {
+            if (player.statusEffectv1(StatusEffects.CooldownSonidoPelea) <= 0) {
+                player.removeStatusEffect(StatusEffects.CooldownSonidoPelea);
+            } else {
+                player.addStatusValue(StatusEffects.CooldownSonidoPelea, 1, -1);
+            }
+        }
+		//Sonído Pistola
+		if (player.hasStatusEffect(StatusEffects.CooldownSonidoPistola)) {
+            if (player.statusEffectv1(StatusEffects.CooldownSonidoPistola) <= 0) {
+                player.removeStatusEffect(StatusEffects.CooldownSonidoPistola);
+            } else {
+                player.addStatusValue(StatusEffects.CooldownSonidoPistola, 1, -1);
             }
         }
 		//Dragon breath specials

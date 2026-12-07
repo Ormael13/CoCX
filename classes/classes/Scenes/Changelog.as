@@ -379,7 +379,7 @@ public class Changelog extends BaseContent
 			outputText("Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)\n");
 			outputText("-New event perk: Exanimation VI. Gained by reaching Mori tier of Hollow race. Effects: You have crossed over into the realm of myth. Roaming the lands of Mareth, nourishing yourself upon the strong and weak alike. A near endless amount of spiritual energy streams from your soul, if you choose to even show it all. ");
 			outputText("Gives racial status of Mori. Enables the use of Hollow special ‘Sonído Pistola’. (Hunger gauge deplete 50% faster, +100%(+700%) Soulforce skills, +100%(+700%) Hollow skills)\n");
-			outputText("-\n");
+			outputText("-New P. Special: Sonído Pelea. Usable by having Exanimation V perk. Cost 40 fatigue and for 3 round increasy by 45% dodge chance and a guaranteed standard melee attack counter on successful dodge. 5 round cooldown.\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");

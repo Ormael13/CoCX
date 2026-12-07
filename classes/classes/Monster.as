@@ -2161,6 +2161,14 @@ import flash.utils.getQualifiedClassName;
 			switch(evasionResult){
 				case EVASION_EVADE:
 					outputPlayerDodged(3);
+					if (game.player.hasStatusEffect(StatusEffects.SonidoPelea)) {
+						player.createStatusEffect(StatusEffects.CounterActionMelee,1,0,0,0);
+						SceneLib.combat.basemeleeattacks();
+					}
+					if (game.player.hasStatusEffect(StatusEffects.SonidoPistola)) {
+						player.createStatusEffect(StatusEffects.CounterActionRange,1,0,0,0);
+						SceneLib.combat.basemeleeattacks();
+					}
 					if (player.zerkSereneMind()) pc.WrathChange(Math.round(player.maxWrath()*0.01));
 					return true;
 					// break;
@@ -2197,11 +2205,11 @@ import flash.utils.getQualifiedClassName;
 				else outputText("'s attack ");
 				outputText("with your [weapon].\n");
 					if (game.player.hasPerk(PerkLib.TwinRiposte) && game.player.weapon.isDualWielded()) {
-					player.createStatusEffect(StatusEffects.CounterAction,1,0,0,0);
+					player.createStatusEffect(StatusEffects.CounterActionMelee,1,0,0,0);
 					SceneLib.combat.basemeleeattacks();
 				}
 				if (game.player.hasPerk(PerkLib.Backlash) && game.player.isFistOrFistWeapon()) {
-					player.createStatusEffect(StatusEffects.CounterAction,1,0,0,0);
+					player.createStatusEffect(StatusEffects.CounterActionMelee,1,0,0,0);
 					outputText("As you block the blow you exploit the opening in your opponent’s guard to deliver a vicious kick.");
 					SceneLib.combat.basemeleeattacks();
 				}
@@ -2221,7 +2229,7 @@ import flash.utils.getQualifiedClassName;
 			if (combatBlock(true)) {
 				outputText("You block [themonster]'s " + weaponVerb + " with your [shield]! ");
 				if (game.player.hasPerk(PerkLib.ShieldCombat)) {
-					player.createStatusEffect(StatusEffects.CounterAction,1,0,0,0);
+					player.createStatusEffect(StatusEffects.CounterActionMelee,1,0,0,0);
 					SceneLib.combat.pspecials.shieldBash();
 				}
 				SceneLib.combat.ShieldsStatusProcs();
