@@ -543,14 +543,14 @@ public class PhysicalSpecials extends BaseCombatContent {
 						bd.disable("<b>You need more time before you can use Sonído Pelea again.</b>\n\n");
 					} else if (player.hasStatusEffect(StatusEffects.SonidoPelea)) bd.disable("<b>You already used Sonído Pelea.</b>\n\n");
 					favbd(bd, "Sonído Pelea");
-				}/*
+				}
 				if (player.hasPerk(PerkLib.ExanimationVI) && !player.hasPerk(PerkLib.ElementalBody)) {
 					bd = buttons.add("Sonído Pistola", sonidoPistola, "Creates a barrier that lasts 4 turns that repels all Magical and Soulforce attacks. \nWould go into cooldown after use for: 5 rounds\n");
 					if (player.hasStatusEffect(StatusEffects.CooldownSonidoPistola)) {
 						bd.disable("<b>You need more time before you can use Sonído Pistola again.</b>\n\n");
 					} else if (player.hasStatusEffect(StatusEffects.SonidoPistola)) bd.disable("<b>You already used Sonído Pistola.</b>\n\n");
 					favbd(bd, "Sonído Pistola");
-				}*/
+				}
 			}
 			if (player.hasPerk(PerkLib.PowerShot)) {
 				bd = buttons.add("Power Shoot", powerShoot).hint("Do a single way more powerful wrath-enhanced range strike.");

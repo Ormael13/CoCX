@@ -379,8 +379,8 @@ public class Changelog extends BaseContent
 			outputText("Gives racial status of Mortarch. Enables perks the use of Hollow Skills: 'Sonído Pelea'. (Hunger gauge deplete 30% faster, +100%(+600%) Soulforce skills, +100%(+600%) Hollow skills)\n");
 			outputText("-New event perk: Exanimation VI. Gained by reaching Mori tier of Hollow race. Effects: You have crossed over into the realm of myth. Roaming the lands of Mareth, nourishing yourself upon the strong and weak alike. A near endless amount of spiritual energy streams from your soul, if you choose to even show it all. ");
 			outputText("Gives racial status of Mori. Enables the use of Hollow special ‘Sonído Pistola’. (Hunger gauge deplete 50% faster, +100%(+700%) Soulforce skills, +100%(+700%) Hollow skills)\n");
-			outputText("-New P. Special: Sonído Pelea. Usable by having Exanimation V perk. Cost 40 fatigue and for 3 round increasy by 45% dodge chance and a guaranteed standard melee attack counter on successful dodge. 5 round cooldown.\n");
-			outputText("-\n");
+			outputText("-New P. Special: Sonído Pelea. Usable by having Exanimation V perk. Cost 40 fatigue and for 3 round increasing dodge chance by 45% and a guaranteed standard melee attack counter on successful dodge. 5 round cooldown.\n");
+			outputText("-New P. Special: Sonído Pistola. Usable by having Exanimation VI perk. Cost 40 fatigue and for 3 round increasing dodge chance by 45% and a guaranteed standard range attack counter on successful dodge. 5 round cooldown.\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
@@ -504,8 +504,20 @@ public class Changelog extends BaseContent
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
+			outputText("-\n");
 			outputText("-Added in current version race effects to Metamorph perk: \n");Goo, Siren, Avian-morph, Bear/(Red?) Panda, Fire Snail, Melkie, Centipede(what about Centaur race? need rework still or nah? or just adding to Metamorph menu but how i mean with what bodyparts?)
 			outputText("-New tier 7 speed lvl-up perk: Prestige Job: Soul Archer Req. Soul Overlord, Job: Hunter perks and 200+ spe Effect: +40 to max spe and wis (scalable with NG tiers), +150 to max Fatigue, +1000 to max Soulforce\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
 			outputText("\n");
 			outputText("\n");
 			outputText("\n");
@@ -530,6 +542,12 @@ public class Changelog extends BaseContent
 			outputText("\n");cel na 0.8(/9): może jakas lokacja w places umieszczona takie mini miasto zanim sie odkryje wlasciwa lokacje lub miasto ale dostepne tylko czesciowo zanim sie nie znajdzie wlasciwej lokacji i z niej eksploracji odkryje miasta we właściwy sposob ^^
 			outputText("\n");cel na 0.8(/9): pododawać 1-3 grey spells
 			outputText("\n");cel na 0.8(/9): dodać Grey spells: ?were-beast spell?
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
+			outputText("\n");
 			outputText("\n");
 			outputText("\n");
 			outputText("\n");

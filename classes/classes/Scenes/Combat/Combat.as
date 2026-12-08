@@ -3943,6 +3943,10 @@ public class Combat extends BaseContent {
                 outputText(".\n\n");
             }
         }
+        if (player.statusEffectv1(StatusEffects.CounterActionRange) > 0) {
+            player.removeStatusEffect(StatusEffects.CounterActionRange);
+            doNext(playerMenu);
+        }
         if (flags[kFLAGS.MULTIPLE_ARROWS_STYLE] == 1) { //Lethice waits till after your last arrow to put up her shield, how nice
             if (monster is Lethice && (monster as Lethice).fightPhase == 3) {
                 outputText("\n\n<i>\"Ouch. Such a cowardly weapon,\"</i> Lethice growls. With a snap of her fingers, a pearlescent dome surrounds her. <i>\"How will you beat me without your pathetic " + ammoWord + "s?\"</i>\n\n");
@@ -5062,6 +5066,10 @@ public class Combat extends BaseContent {
             if (monster.plural) outputText("s");
             outputText(".\n\n");
         }
+        if (player.statusEffectv1(StatusEffects.CounterActionRange) > 0) {
+            player.removeStatusEffect(StatusEffects.CounterActionRange);
+            doNext(playerMenu);
+        }
         if (flags[kFLAGS.MULTIPLE_ARROWS_STYLE] == 1 || player.ammo == 0) {
             if (monster is Lethice && (monster as Lethice).fightPhase == 3) {
                 outputText("\n\n<i>\"Ouch. A coward's weapon, to be sure,\"</i> Lethice growls. With a snap of her fingers, a pearlescent dome surrounds her. <i>\"How will you beat me without your pathetic weapon?\"</i>\n\n");
@@ -5534,6 +5542,10 @@ public class Combat extends BaseContent {
             }
         } else {
             outputText("The " + ammoWord + " goes wide, disappearing behind your foe" + (monster.plural ? "s" : "") + ".\n\n");
+        }
+        if (player.statusEffectv1(StatusEffects.CounterActionRange) > 0) {
+            player.removeStatusEffect(StatusEffects.CounterActionRange);
+            doNext(playerMenu);
         }
         if (!monsterDefeatCheck() && flags[kFLAGS.MULTIPLE_ARROWS_STYLE] > 1) {
             if (player.ammo > 0) {
@@ -22000,4 +22012,4 @@ private function touSpeStrScale(stat:int):Number {
 		ui.favImpl(bd, skillId);
 	}
 }
-}
+}

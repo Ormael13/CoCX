@@ -2167,7 +2167,7 @@ import flash.utils.getQualifiedClassName;
 					}
 					if (game.player.hasStatusEffect(StatusEffects.SonidoPistola)) {
 						player.createStatusEffect(StatusEffects.CounterActionRange,1,0,0,0);
-						SceneLib.combat.basemeleeattacks();
+						SceneLib.combat.fireBow();
 					}
 					if (player.zerkSereneMind()) pc.WrathChange(Math.round(player.maxWrath()*0.01));
 					return true;
