@@ -6308,7 +6308,7 @@ public class PerkLib
                     .requireInt(150)
                     .requireLevel(54)
 					.requireCustomFunction(function (player:Player):Boolean {
-                        return player.getHighestMastery() >= 30;//masteryDaggerLevel >= 30 || player.masterySwordLevel >= 30 || player.masteryAxeLevel >= 30 || player.masteryMaceHammerLevel >= 30 || player.masteryDuelingSwordLevel >= 30 || player.masteryPolearmLevel >= 30 || player.masterySpearLevel >= 30 || player.masteryWhipLevel >= 30 || player.masteryExoticLevel >= 30;
+                        return player.combatMastery[2] >= 30 || player.combatMastery[3] >= 30 || player.combatMastery[4] >= 30 || player.combatMastery[5] >= 30 || player.combatMastery[6] >= 30 || player.combatMastery[7] >= 30 || player.combatMastery[8] >= 30 || player.combatMastery[9] >= 30 || player.combatMastery[10] >= 30;
                     }, "One melee weapon mastery (excluding gauntlets) reaching level 30.");
             FocusingGrip.requireLevel(54)
                     .requirePerks(PrestigeJobDreadnought, HoldWithBothHands);
