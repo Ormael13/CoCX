@@ -1918,11 +1918,11 @@ use namespace CoC;
 			return attack;
 		}
 		//Is DualWield
-	public function isDualWieldMelee():Boolean
-        {
-        	return weapon.isDual()
-	}
-	public function isDualWieldRanged():Boolean
+		public function isDualWieldMelee():Boolean
+		{
+			return weapon.isDual();
+		}
+		public function isDualWieldRanged():Boolean
         {
         	return weaponRangePerk == ItemConstants.WT_DUAL_FIREARMS || weaponRangePerk == ItemConstants.WT_DUAL_2H_FIREARMS;
         }
@@ -2020,6 +2020,10 @@ use namespace CoC;
 			if (hasPerk(PerkLib.Sharpshooter) && weaponRangePerk != "Bow") {
 				if (inte < 201) rangeattack *= (1 + (inte / 200));
 				else rangeattack *= 2;
+			}
+			if (hasPerk(PerkLib.MightyWeapon) && (isLowGradeWrathWeapon() || isMidGradeWrathWeapon())) {
+				if (isMidGradeWrathWeapon()) rangeattack += 12;
+				else rangeattack += 6;
 			}
 			if (isGargoyle() && Forgefather.material == "sandstone")
 			{

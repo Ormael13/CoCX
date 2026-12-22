@@ -1052,8 +1052,8 @@ public class PerkLib
 				"Against bleeding enemies axe base critical hits are raised by 15%.",
 				"You've chosen the 'Wolf Tooth' perk. Against bleeding enemies axe base critical hits are raised by 15%.");
 		public static const MightyWeapon:PerkType = mk("Mighty Weapon", "Mighty Weapon",
-				"Wrath weapon base attack is increased by 3/6/9/12.",
-				"You've chosen the 'Mighty Weapon' perk. Wrath weapon base attack is increased by 3/6/9/12.");
+				"Wrath weapon base attack is increased by 3/6/9/12 (melee) or by 6/12 (range low/mid grade).",
+				"You've chosen the 'Mighty Weapon' perk. Wrath weapon base attack is increased by 3/6/9/12 (melee) or by 6/12 (range low/mid grade).");
 		public static const Chivalry:PerkType = mk("Chivalry", "Chivalry",
 				"Regular swords (sword-type weapons) base attack is increased by 10.",
 				"You've chosen the 'Chivalry' perk. Regular swords (sword-type weapons) base attack is increased by 10.");
@@ -6111,9 +6111,6 @@ public class PerkLib
             WolfTooth.requireLevel(12)
                     .requireStr(100)
                     .requirePerk(JobWarrior);
-            MightyWeapon.requireLevel(12)
-                    .requireStr(100)
-                    .requirePerk(JobWarrior);
             IronFistsIV.requireNGPlus(3)
                     .requireLevel(12)
                     .requireStr(105)
@@ -9046,6 +9043,9 @@ public class PerkLib
 					.requirePerk(RacialParagon);
             QuadWield.requirePerk(DualWield)
 					.requireLevel(12);
+            MightyWeapon.requireLevel(12)
+                    .requireStr(100)
+                    .requirePerks(JobWarrior, JobRanger);
             Survivalist2.requireLevel(12)
                     .requireHungerEnabled()
                     .requirePerk(Survivalist);

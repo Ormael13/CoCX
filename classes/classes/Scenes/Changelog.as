@@ -156,7 +156,7 @@ public class Changelog extends BaseContent
 			outputText("-New tier 2 misc lvl-up perk: Skilled Herbalist. Req. Job: Healer perk, 45+ int/wis and Herbalism lvl 10+. Effect: When creating an herbalism consumable there is a 10% chance to create an additional item. Furthermore Herbalism level cap is increased to 40.\n");
 			outputText("-New tier 2 misc lvl-up perk: True Cure. Req. Job: Healer perk, 45+ int/wis and Herbalism lvl 5+. Effect: All Cures now also heals additional 10 points of stat drain on use.\n");
 			outputText("-New tier 2 strength lvl-up perk: Wolf Tooth. Req. Job: Warrior perk, 100+ str. Effect: Against bleeding enemies axe base critical hits are raised by 15%.\n");
-			outputText("-New tier 2 strength lvl-up perk: Mighty Weapon. Req. Job: Warrior perk, 100+ str. Effect: Wrath weapon base attack is increased by 3/6/9/12.\n");
+			outputText("-New tier 2 misc lvl-up perk: Mighty Weapon. Req. Job: Warrior or Job: Ranger perk, 100+ str. Effect: Wrath weapon base attack is increased by 3/6/9/12 (melee) or by 6/12 (range low/mid grade).\n");
 			outputText("-New tier 2 sensitivity lvl-up perk: Dense Protagonist. Req. Sensory overload adaptation, Desensitization perks and 65+ sensitivity. Effect: The more dense you're the higher psychic resistance you have. (100% - Effective Sensitivity is added to psionic resistance)\n");
 			outputText("-New tier 2 sensitivity lvl-up perk: Hypersensitivity I. Req. Job: Psychic perk and 60+ sens. Effect: Increase sens by 100, +1 extra fatigue per point of sensitivity.\n");
 			outputText("-New tier 2 sensitivity lvl-up perk: Hypersensitivity II. Req. Hypersensitivity I perk, lvl 14+, NG1+ and 80+ sens. Effect: Increase sens by 100, +1 extra fatigue per point of sensitivity.\n");
