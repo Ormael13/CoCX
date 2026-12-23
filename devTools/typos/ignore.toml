@@ -1,3 +1,10 @@
+# Match whole tokens before typos splits mixed case into smaller words.
+# The final entry is the actual method name quoted in a diagnostic.
+exact = [
+    "FoM", "FoC", "TwFoD", "TFoD", "EFoD", "SFoD", "Roleplay2nd",
+    "SOMEthing", "cockVsClitCockLenght",
+]
+
 # Lowercase spellings. Keep character dialects out of the project-wide list.
 # Names, game terms, and colloquialisms shared across the game.
 common = [

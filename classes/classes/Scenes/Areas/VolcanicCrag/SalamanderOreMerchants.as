@@ -83,7 +83,7 @@ public class SalamanderOreMerchants extends BaseContent implements SaveableState
 		var descString:String;
 		switch(item){
 			case useables.TIN_ORE:
-				descString = "The salamander merchant nod at your choice.\n\n\"<i>Tin, uh? Not a very useful metal by itself but mix it with copper and you will get some good oll bronze. Sure that will be <b>" + priceToShow.toString() + " gems</b> per chunk.</i>\"";
+				descString = "The salamander merchant nods at your choice.\n\n\"<i>Tin, uh? Not a very useful metal by itself but mix it with copper and you will get some good ol’ bronze. Sure that will be <b>" + priceToShow.toString() + " gems</b> per chunk.</i>\"";
 				break;
 			case useables.COP_ORE:
 				descString = "The salamander merchant nod at your choice.\n\n\"<i>Copper, uh? You can make some jewelry out of it or combine it with tin to get some bronze. Not the best metal but good for apprentice smith training. Sure that will be <b>" + priceToShow.toString() + " gems</b> per chunk.</i>\"";
@@ -146,7 +146,7 @@ public class SalamanderOreMerchants extends BaseContent implements SaveableState
 		clearOutput();
 		switch(type){
 			case 1:
-				outputText("The salamander picks up your gems and hands you a steel pickaxe.\n\n\"<i>Finaly decided to get on the mining job seriously too? Sure heres a quality pickaxe it'll at least be better than that piece of rusted metal you’ve been using until now.</i>\"");
+				outputText("The salamander picks up your gems and hands you a steel pickaxe.\n\n\"<i>Finally decided to take mining seriously too? Sure, here's a quality pickaxe. It'll at least be better than that piece of rusted metal you’ve been using until now.</i>\"");
 				player.createKeyItem("Steel Pickaxe", 0, 0, 0, 0);
 				player.gems -= 500;
 				break;
@@ -191,7 +191,7 @@ public class SalamanderOreMerchants extends BaseContent implements SaveableState
 	
 	private function pitchMiningProdigyBag():void {
 		clearOutput();
-		outputText("Salamander holds up a bag.  \"<i>While you may not find value in this as a simple bag,</i>\", Salamander opens, \"<i>you would find use of items that mining prodigy that owned this before you gatherted!  Maybe even gain profficency in mining faster or never failt to find ores!  I will offer the super-cheap price of 800 gems!</i>\"");
+		outputText("Salamander holds up a bag.  \"<i>While you may not find value in this as a simple bag,</i>\", Salamander opens, \"<i>you would find use of items that mining prodigy that owned this before you gathered!  Maybe even gain proficiency in mining faster or never fail to find ores!  I will offer the super-cheap price of 800 gems!</i>\"");
 		doYesNo(buyMiningProdigyBag, miscOffers);
 	}
 	private function buyMiningProdigyBag():void {

@@ -46,6 +46,15 @@ class SpellingTests(unittest.TestCase):
         line = 'mk("Strenght of stone", "Strength of stone"); // "teh"'
         self.assertEqual(check.prose('PerkLib.as', line), 'Strength of stone')
         self.assertEqual(check.prose('scene.as', 'images.showImage("teh");'), '')
+        self.assertEqual(check.prose('scene.as', 'favbd(bd, "Evrywhere And Nowhere");'), '')
+
+    def test_exact_exceptions_do_not_hide_standalone_typos(self):
+        changes = ('@@ -0,0 +1,2 @@\n+outputText("FoM, TwFoD, Roleplay2nd, SOMEthing");'
+                   '\n+outputText("predictions fo ascension");')
+        status, report = self.run_diff('scene.as', changes)
+        self.assertEqual(status, 1)
+        self.assertNotIn('scene.as:1:', report)
+        self.assertIn('scene.as:2: fo ->', report)
 
     def test_prose_extraction(self):
         line = r'''teh("First.\n\"Hi\" [teh] <b>next</b>", 'last'); // "teh"'''

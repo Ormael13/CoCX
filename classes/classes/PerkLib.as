@@ -1211,8 +1211,8 @@ public class PerkLib
 				"Seventeen monster unexpectedly have talent for Haiku poetry.",
 				"You've chosen the 'Haiku Poems Writer' perk. Seventeen monster unexpectedly have talent for Haiku poetry.");
 		public static const EighteenLevelsOfHell:PerkType = mk("Eighteen Levels of Hell", "Eighteen Levels of Hell",
-				"Finaly you can capture enough monsters to put as jailer on all eighteen Diyu levels.",
-				"You've chosen the 'Eighteen Levels of Hell' perk. Finaly you can capture enough monsters to put as jailer on all eighteen Diyu levels.");
+				"You can finally capture enough monsters to serve as jailers on all eighteen levels of Diyu.",
+				"You've chosen the 'Eighteen Levels of Hell' perk. You can finally capture enough monsters to serve as jailers on all eighteen levels of Diyu.");
 		public static const Angel19th:PerkType = mk("19th Angel", "19th Angel",
 				"Those nineteen monsters (or angels) can guard even hell.",
 				"You've chosen the '19th Angel' perk. Those nineteen monsters (or angels) can guard even hell.");

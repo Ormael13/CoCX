@@ -55,6 +55,9 @@ If he speaks in another file, add just the spellings used there to that
 file's entry. Each exception covers the whole file, including narration.
 Reserve `common` for names and terms shared throughout the game.
 
+Use `exact` for case-sensitive tokens that the checker would otherwise split.
+For example, allowing `FoM` still catches a standalone `fo` in a sentence.
+
 ## Develop the checker
 
 Run the regression suite and then check your changes against a real diff.

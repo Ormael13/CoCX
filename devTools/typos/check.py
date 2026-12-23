@@ -13,7 +13,7 @@ ROOT = HERE.parents[1]
 PATHS = ('classes/classes/*.as', 'classes/coc/*.as', 'content/*.xml', '*.md', ':!classes/com/*')
 # Match comments before quoted text and consume escaped quotes inside literals.
 TOKEN = re.compile(r"""//.*|"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'""")
-ID_ARGUMENT = re.compile(r'\b(?:showImage|mk|super)\(\s*$|\bname:\s*$')
+ID_ARGUMENT = re.compile(r'\b(?:showImage|mk|super)\(\s*$|\bname:\s*$|\bfavbd\(\s*\w+\s*,\s*$')
 
 
 def literals(line):
@@ -78,11 +78,12 @@ def source_lines(base):
 def check(base):
     rules = tomllib.loads((HERE / 'ignore.toml').read_text(encoding='utf-8'))
     common = set(rules['common'])
+    exact = re.compile(r'\b(?:' + '|'.join(map(re.escape, rules['exact'])) + r')\b')
     voices = rules['voices']
     locations = []
     data = bytearray()
     for path, number, hunk, line in source_lines(base):
-        text = prose(path, line)
+        text = exact.sub(' ', prose(path, line)).strip()
         if text:
             locations.append((path, number, hunk))
             data.extend((text + '\n').encode())

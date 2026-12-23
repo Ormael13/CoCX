@@ -64,7 +64,7 @@ private function browseSlaves():void {
 private function browseSlavesStella():void {
 	clearOutput();
 	outputText("As you approach one of the cages, you see a small goblin with three pairs of demonic horns, a tail and two pairs of small bat wings. Her body is covered with various demonic pleasure runes. The plaque next to her warns about her body having a draining effect on anyone getting in direct contact with her.\n\n");
-	outputText("Having caught your interest, you look to the price tage tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Sssstella, are you looking to buy thisss one?</i>\"\n\n");
+	outputText("Curious, you look at the price tag tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Sssstella, are you looking to buy thisss one?</i>\"\n\n");
 	menu();
 	addButtonIfTrue(6, "Yes", curry(browseSlavesYes, 1, 10000, "goblin", "Stella"), "You don't have 10,000 gems.", player.gems >= 10000);
 	addButton(8, "No", browseSlavesNo);
@@ -72,7 +72,7 @@ private function browseSlavesStella():void {
 private function browseSlavesIvan():void {
 	clearOutput();
 	outputText("You approach one of the cages, seeing a tall minotaur, gaunt and hobbled over, his ribs visible due to lack of enough food. His hands have calluses as if it was working with tools all in his life. The plaque next to him mentions him as a blacksmith that could even work the toughest to processed materials.\n\n");
-	outputText("Having caught your interest, you look to the price tage tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Ivan, are you looking to buy thisss one?</i>\"\n\n");
+	outputText("Curious, you look at the price tag tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Ivan, are you looking to buy thisss one?</i>\"\n\n");
 	menu();
 	addButtonIfTrue(6, "Yes", curry(browseSlavesYes, 2, 10000, "minotaur", "Ivan"), "You don't have 10,000 gems.", player.gems >= 10000);
 	addButton(8, "No", browseSlavesNo);
@@ -86,7 +86,7 @@ private function browseSlavesSythril():void {
 	outputText("Biceps bigger than your head connect to broad shoulders, in between scales you spot stretch marks that pulse with that same purple glow. Strong corded muscles flex all along his neck as his grin reveals sharp teeth. You meet his gaze  for the first time and get the feeling that perhaps the only thing preventing him from breaking out of the cage and ravaging you on the sight is the obedience entrained upon him.\n\n");
 	outputText("Yet before you can truly admire his stare, you are treated to a glorious sight as gemini pythons jump out at you – splattering pre at his scaled feet. Twin demonic dicks ooze volatile, purple precum that stains the floor. Your eyes rover upwards, tracing the impressive contours of massive calves that support this living pillar. They lead into huge meaty scaled thighs; both defined and bare scars that glow purple. ");
 	outputText("Those strong legs connect to a pillar-like waist that flows into two mountainous legs. His meaty scaled thighs coordinate with his massive calves that support the living monument of muscle, both defined contours and scars that mar this statuesque man. The plaque next to her mentions his frame is due to ingesting bro brew.\n\n");
-	outputText("Having caught your interest, you look to the price tage tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Sssssythril, are you looking to buy thisss one?</i>\"\n\n");
+	outputText("Curious, you look at the price tag tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Sssssythril, are you looking to buy thisss one?</i>\"\n\n");
 	menu();
 	addButtonIfTrue(6, "Yes", curry(browseSlavesYes, 3, 10000, "salamander", "Sythril"), "You don't have 10,000 gems.", player.gems >= 10000);
 	addButton(8, "No", browseSlavesNo);
@@ -94,7 +94,7 @@ private function browseSlavesSythril():void {
 private function browseSlavesElise():void {
 	clearOutput();
 	outputText("You approach one of the cages, seeing a woman a little on the tall side. Her face is dappled in many piercings from brow to ear and lips. Looking down, you can see that her navel is also sporting decently sized piercing. The plaque next to her mentions she's a werewolf with faint traces of vampire blood in her body.\n\n");
-	outputText("Having caught your interest, you look to the price tage tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Elissssse, are you looking to buy thisss one?</i>\"\n\n");
+	outputText("Curious, you look at the price tag tied to the cage. It reads 10,000 gems. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in Elissssse, are you looking to buy thisss one?</i>\"\n\n");
 	menu();
 	addButtonIfTrue(6, "Yes", curry(browseSlavesYes, 4, 10000, "werewolf", "Elise"), "You don't have 10,000 gems.", player.gems >= 10000);
 	addButton(8, "No", browseSlavesNo);
@@ -102,7 +102,7 @@ private function browseSlavesElise():void {
 private function browseSlaves5():void {
 	clearOutput();
 	outputText("You approach one of the cages, seeing {insert slave description}\n\n");
-	outputText("Having caught your interest, you look to the price tage tied to the cage. It reads {slave price}. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in {slave’s name {add S’s as needed}}, are you looking to buy thisss one?</i>\"\n\n");
+	outputText("Curious, you look at the price tag tied to the cage. It reads {slave price}. A bit pricy, but that’s what you expected from this place. Shaytan approaches from behind, \"<i>Ah, I sssee you are interesssted in {slave’s name {add S’s as needed}}, are you looking to buy thisss one?</i>\"\n\n");
 	menu();
 	addButtonDisabled(6, "Yes", "Soon (tm)");
 	addButton(8, "No", browseSlavesNo);

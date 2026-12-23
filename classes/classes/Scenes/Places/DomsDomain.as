@@ -518,7 +518,7 @@ public class DomsDomain extends BaseContent implements SaveableState, TimeAwareI
 
         menu();
         addButton(11, "Leave", camp.returnToCampUseOneHour);
-        addButton(6, "Restaraunt", FoodHall);
+        addButton(6, "Restaurant", FoodHall);
         addButton(12, "D.Dullahan", DaintyDullahanEnter);
     }
 
@@ -3426,7 +3426,7 @@ if (whosincharge == 1) {
         addButton(2, "Eyes",  function():void {  CoC.instance.transformations.EyesHuman.applyEffect(); });
         addButton(3, "Ears",  function():void {  CoC.instance.transformations.EarsHorse.applyEffect();});
         addButton(4, "Biped",  function():void {  CoC.instance.transformations.LowerBodyHoofedBipedal.applyEffect(); });
-        addButton(5, "Quadraped",  function():void {  CoC.instance.transformations.LowerBodyHoofed(4).applyEffect(); });
+        addButton(5, "Quadruped",  function():void {  CoC.instance.transformations.LowerBodyHoofed(4).applyEffect(); });
         addButton(6, "Hair",  function():void {  player.hairColor1 = randomChoice(UnicornRace.UnicornHairColors); });
         addButton(7, "PlainSkin",  function():void {  CoC.instance.transformations.SkinPlain.applyEffect(); });
         addButton(8, "UniHorn",  function():void {  CoC.instance.transformations.HornsUnicorn.applyEffect(); });

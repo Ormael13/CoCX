@@ -7895,7 +7895,7 @@ public class Combat extends BaseContent {
                 if (player.hasPerk(PerkLib.GrabbingGrandmaster)){
                     var extraHitStunChance:Number = 20;
                     if (rand(100) < extraHitStunChance){
-                        outputText("The concusion leaves your opponent dazed! ");
+                        outputText("The concussion leaves your opponent dazed! ");
                         if (player.perkv1(IMutationsLib.LivingWeaponIM) >= 4) monster.createStatusEffect(StatusEffects.Stunned,2,0,0,0);
 						else monster.createStatusEffect(StatusEffects.Stunned,1,0,0,0);
                     }

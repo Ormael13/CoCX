@@ -44,7 +44,7 @@ public function kirinEncounter():void {
 	else{
 		// massive is starting to get little repetitive, 
 		string += "Your fears are proven right when, as she notices you, she licks her lips and suddenly moves to the side, unplugging a torso-length, bluish horsecock from the butt of the satyr as he bleats in confusion, followed by downpour of neon-blue fluid from his abused hole and a growing ankle-deep puddle while his body still twitching from voltage overload.\n\n";
-		string += "\"<i>Don't hold it against me, I NEED to fuck, and your outlet looks a thousand times more comfortable for my plug then that of goatman over there…, nothing personnal.</i>\", her still-jutting cock casually belches loads enough to fill a pint as if to prove her point.\n\n";
+		string += "\"<i>Don't hold it against me, I NEED to fuck, and your outlet looks a thousand times more comfortable for my plug than that goatman’s over there… Nothing personal.</i>\", her still-jutting cock casually belches loads enough to fill a pint as if to prove her point.\n\n";
 		string += "Without further warning, she charges you down as the ambient sound of statics builds up around her.\n\n";
 		// PS: ,as she teleports behind you
 		// Encounter start
@@ -185,8 +185,8 @@ private function kirin_FriendlyDischarge():void{
 		}
 		else{
 			string += "kirin shocked in mix of terror and arousal as your load instantly filled and inflate the satyr and her balls alike to the size of a beachball, and drenching them both under piles of fluid with mere leakage of your load. However, that's merely a fraction of your orgasm as you really erupted,";
-			string += (pCannon?" blasting kirin feets away":" expelling you and kirin");
-			string += " with the sheer force of your orgasm alone, your firehose of a cock continues to flex pillar after pillars worth of plasma utterly drowned out Kirin's pathetic orgasm in comparison, and everyone and everything in vicinity and feets away.\n\n";
+			string += (pCannon?" blasting Kirin several feet away":" sending you and Kirin flying");
+			string += " with the sheer force of your orgasm alone. Your firehose of a cock continues to flex, sending out pillar after pillar of plasma, utterly drowning out Kirin's pathetic orgasm and drenching everyone and everything nearby.\n\n";
 			
 			string += milkString;
 			string += "By the time you finished, you look around and find yourself stood within an inches-deep pool of your creation and everything in sight so utterly drenched, it'd probably scare off gnolls and satyrs for days to come, unaware of what kind of monstrosity has passed by that could create this much.\n\nAfter spending some time looking around, you managed to dig out your latest victims buried under your prodigious production quickly enough, with both of them unconscious, understandably so, before returning to camp.\n\n";

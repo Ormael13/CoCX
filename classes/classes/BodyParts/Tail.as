@@ -545,7 +545,7 @@ public class Tail extends SaveableBodyPart {
 	public static const BAROMETZ: int = 66;
 	EnumValue.add(Types, BAROMETZ, "BAROMETZ", {
 		name:"barometz",
-		appearanceDesc: "The long trail of vine and leafs that compose your verdant tail hangs from your [butt].",
+		appearanceDesc: "The long trail of vines and leaves that composes your verdant tail hangs from your [butt].",
 		isLong: true
 	});
 	public static const HOLLOW: int = 67;

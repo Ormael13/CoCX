@@ -17223,7 +17223,7 @@ public final class Mutations extends MutationsHelper {
 			if (player.hasPerk(PerkLib.FireAffinity) && player.perkv3(PerkLib.FireAffinity) == 1) player.removePerk(PerkLib.FireAffinity);
 			if (player.hasPerk(PerkLib.DarknessAffinity) && player.perkv3(PerkLib.DarknessAffinity) == 1) player.removePerk(PerkLib.DarknessAffinity);
 		}
-		else outputText("No text for this case. enjoy your LIA-SUPRISE!!!");
+		else outputText("No text for this case. Enjoy your LIA-SURPRISE!!!");
 	}
 	public function alrauneEmberFlower(player:Player):void {
 		clearOutput();
@@ -17239,7 +17239,7 @@ public final class Mutations extends MutationsHelper {
 			if (player.hasPerk(PerkLib.ColdAffinity) && player.perkv3(PerkLib.ColdAffinity) == 1) player.removePerk(PerkLib.ColdAffinity);
 			if (player.hasPerk(PerkLib.DarknessAffinity) && player.perkv3(PerkLib.DarknessAffinity) == 1) player.removePerk(PerkLib.DarknessAffinity);
 		}
-		else outputText("No text for this case. enjoy your LIA-SUPRISE!!!");
+		else outputText("No text for this case. Enjoy your LIA-SURPRISE!!!");
 	}
 	public function alrauneBlackLily(player:Player):void {
 		clearOutput();
@@ -17258,7 +17258,7 @@ public final class Mutations extends MutationsHelper {
 			if (player.hasPerk(PerkLib.ColdAffinity) && player.perkv3(PerkLib.ColdAffinity) == 1) player.removePerk(PerkLib.ColdAffinity);
 			if (player.hasPerk(PerkLib.FireAffinity) && player.perkv3(PerkLib.FireAffinity) == 1) player.removePerk(PerkLib.FireAffinity);
 		}
-		else outputText("No text for this case. enjoy your LIA-SUPRISE!!!");
+		else outputText("No text for this case. Enjoy your LIA-SURPRISE!!!");
 	}
 
     public function bayrleaf(player:Player):void {

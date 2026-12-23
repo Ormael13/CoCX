@@ -1525,7 +1525,7 @@ public class TailTransformations extends MutationsHelper {
 
 				if (player.tailCount < tailCount) {
 					const newTails: int = tailCount - player.tailCount;
-					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with an gentle, green light. With a few stray leafs, ";
+					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with a gentle green light. Amid a few stray leaves, ";
 					if (player.tailCount == 1) {
 						desc += "your tail splits itself in " + Utils.num2Text(tailCount) + "!"
 					} else {
@@ -1538,7 +1538,7 @@ public class TailTransformations extends MutationsHelper {
 				} else if (player.tailCount > tailCount) {
 					const removedTails: int = tailCount - player.tailCount;
 
-					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with an gentle, green light. With a few stray leafs, ";
+					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with a gentle green light. Amid a few stray leaves, ";
 
 					if (tailCount == 1) {
 						desc += (player.tailCount == 2 ? "both" : "all") + " your tails"
