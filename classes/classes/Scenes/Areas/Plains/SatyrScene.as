@@ -434,7 +434,7 @@ public function satyrBirth(vag:Boolean, womb:int = 0):void {
 	outputText("\n\nIt doesn't take long until you see a small round head poking out of your ");
 	if(vag) outputText(player.vaginaDescript(womb));
 	else outputText("[asshole]");
-	outputText("; it's adorned with a pair of miniscule horns.  You groan in pain as its shoulders stretch you even wider, but the worst part of it is over and, within moments, you are delivered of your child.  ");
+	outputText("; it's adorned with a pair of minuscule horns.  You groan in pain as its shoulders stretch you even wider, but the worst part of it is over and, within moments, you are delivered of your child.  ");
 	if(vag) player.cuntChange(40,true,false,true, womb);
 	else player.buttChange(40,true,false,true);
 	outputText("Long minutes pass as your body recovers from the strain, bouncing back with unnatural vitality from the exhaustion and pain of giving birth, but finally you are ready to look at it.");

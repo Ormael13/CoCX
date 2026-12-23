@@ -13,7 +13,7 @@ public class FlyingSwordSkill extends AbstractGeneral {
     public function FlyingSwordSkill() {
         super(
             "Flying Sword",
-            "Attack the oppenent with your flying sword",
+            "Attack the opponent with your flying sword",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING],

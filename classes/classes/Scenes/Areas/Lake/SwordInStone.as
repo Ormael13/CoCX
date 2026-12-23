@@ -55,7 +55,7 @@ public class SwordInStone extends AbstractLakeContent
 			clearOutput();
 			if (flags[kFLAGS.FACTORY_SHUTDOWN] < 2) {
 				//Encounter it!
-				outputText("While walking along the lake, the glint of metal catches your eye.  You drop into a combat stance, readying your [weapon] for another fight.   Your eyes dart about, searching for the source of the light. You feel rather foolish when you locate the source of the reflection.  It came from a bow embeded in trunk of a tree.  You relax a bit, approaching the odd sight to get a better look.\n\n");
+				outputText("While walking along the lake, the glint of metal catches your eye.  You drop into a combat stance, readying your [weapon] for another fight.   Your eyes dart about, searching for the source of the light. You feel rather foolish when you locate the source of the reflection.  It came from a bow embedded in trunk of a tree.  You relax a bit, approaching the odd sight to get a better look.\n\n");
 				//Describe it!
 				outputText("The tree is thick enough to encapsulate the entire handle.  In another odd twist, there is not any sap leaking around the undamaged bark that surrounds the bow.  The handle itself appears made of bronze, with gold inlays along the outside of the handle.  Looking closer, you realize they portray a stylized figure battling a horde of demons.  The handle is wrapped tightly with rugged leather that still looks brand new in spite of how long this bow must have been here for the tree to grow so thoroughly around it.\n\n");
 				outputText("You suppose you could try to pull it free, do you?");
@@ -141,7 +141,7 @@ public class SwordInStone extends AbstractLakeContent
 			clearOutput();
 			if (flags[kFLAGS.FACTORY_SHUTDOWN] < 2) {
 				//Encounter it!
-				outputText("While walking along the lake, the glint of metal catches your eye.  You drop into a combat stance, readying your [weapon] for another fight.   Your eyes dart about, searching for the source of the light. You feel rather foolish when you locate the source of the reflection.  It came from a shield embeded halfway in trunk of a tree.  You relax a bit, approaching the odd sight to get a better look.\n\n");
+				outputText("While walking along the lake, the glint of metal catches your eye.  You drop into a combat stance, readying your [weapon] for another fight.   Your eyes dart about, searching for the source of the light. You feel rather foolish when you locate the source of the reflection.  It came from a shield embedded halfway in trunk of a tree.  You relax a bit, approaching the odd sight to get a better look.\n\n");
 				//Describe it!
 				outputText("The tree is thick enough to encapsulate half of the shield disc.  Nothing protrudes from the far side at all.  In another odd twist, there is not any sap leaking around the undamaged bark that surrounds the shield.  The outer layer itself appears made of bronze, with gold inlays along the edges.  Looking closer, you realize they portray a stylized figure battling a horde of demons.  The handle is wrapped tightly with rugged leather that still looks brand new in spite of how long this shield must have been here for the tree to grow so thoroughly around it.\n\n");
 				outputText("You suppose you could try to pull it free, do you?");

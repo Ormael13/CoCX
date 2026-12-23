@@ -715,7 +715,7 @@ public class SaveUpdater extends NPCAwareContent {
 		if (flags[kFLAGS.MOD_SAVE_VERSION] == 2) {
 			flags[kFLAGS.MOD_SAVE_VERSION] = 3;
 			outputText("Ups looks like you don't have achievements feature unlocked yet. So now you can get them.");
-			outputText("\n\nDrill is as always. So not all achievements would be automaticaly gained but who of people playing this won't play again and again and...you get my drift right?");
+			outputText("\n\nDrill is as always. So not all achievements would be automatically gained but who of people playing this won't play again and again and...you get my drift right?");
 			updateAchievements();
 			outputText("\n\nAchievements are saved in a special savefile so no matter what savefile you're on, any earned achievements will be added to that special savefile. And now got catch them all traine...burp I mean fellow players ^^");
 			doNext(camp.doCamp);
@@ -1102,7 +1102,7 @@ public class SaveUpdater extends NPCAwareContent {
 		if (flags[kFLAGS.MOD_SAVE_VERSION] == 23) {
 			flags[kFLAGS.MOD_SAVE_VERSION] = 24;
 			clearOutput();
-			outputText("Reseting dream about... mechanical oranges i guess. And Drugs seems be so strong to stay at ascension. No worry PC just get detox therapy (again). But wait is it more to that all? Maybe some revolution silently started by mages?");
+			outputText("Resetting dream about... mechanical oranges i guess. And Drugs seems be so strong to stay at ascension. No worry PC just get detox therapy (again). But wait is it more to that all? Maybe some revolution silently started by mages?");
 			flags[kFLAGS.AURORA_LVL] = 0;
 			if (player.hasPerk(PerkLib.Archmage)) {
 				player.removePerk(PerkLib.Archmage);
@@ -1240,7 +1240,7 @@ public class SaveUpdater extends NPCAwareContent {
 		if (flags[kFLAGS.MOD_SAVE_VERSION] == 28) {
 			flags[kFLAGS.MOD_SAVE_VERSION] = 29;
 			clearOutput();
-			outputText("Obligatory save update cuz we not have one of those for... long time ^^ PS. Making Chimera (Mostly) Great Again (After You get New Chimera Perks Naturaly)");
+			outputText("Obligatory save update cuz we not have one of those for... long time ^^ PS. Making Chimera (Mostly) Great Again (After You get New Chimera Perks Naturally)");
 			if (flags[kFLAGS.STAT_GAIN_MODE] == CoC.STAT_GAIN_CLASSIC) {
 				if (player.level > 6) player.statPoints += ((5 * player.level) + 60);
 				else player.statPoints += (10 * player.level);
@@ -2675,7 +2675,7 @@ public class SaveUpdater extends NPCAwareContent {
 			if (flags[kFLAGS.MOD_SAVE_VERSION] < 36.51) {
 				flags[kFLAGS.MOD_SAVE_VERSION] = 36.51;
 				if (player.hasMutation(IMutationsLib.DraconicBonesIM) || player.hasMutation(IMutationsLib.DraconicHeartIM) || player.hasMutation(IMutationsLib.DraconicLungIM)) {
-					outputText("\n\nDragon race now would share all three internal mutations with their other familiy members like yggdrasil dragon. Draconic mutations shall be used at later date for true dragon (perm) race.");
+					outputText("\n\nDragon race now would share all three internal mutations with their other family members like yggdrasil dragon. Draconic mutations shall be used at later date for true dragon (perm) race.");
 					if (player.hasMutation(IMutationsLib.DraconicBonesIM)) {
 						player.createPerk(IMutationsLib.DrakeBonesIM, player.perkv1(IMutationsLib.DraconicBonesIM), 0, 0, 0);
 						player.removePerk(IMutationsLib.DraconicBonesIM);

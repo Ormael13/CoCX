@@ -113,7 +113,7 @@ package classes.Scenes.Dungeons.RiverDungeon
 			var str:String = "You're currently fighting "+this.short+". It's looks like example of perfect human with large pair of wings and around it hoover two pairs of winged eyeballs with small mouth full of jagged teeth and one eyes having two";
 			if (hasStatusEffect(StatusEffects.TrueFormAngel)) str += " purple irises each. Around each of their bodies are three circles each with pair of eyes looking the same as the main eye and above angel head hoover halo.";
 			else str += " irises each, one red and the other blue. Angel eyes also mirrors this with right one been red and left blue one.";
-			str += " All five of them have their bodies covered in nearly not visible purple lines that glows ocassionaly.";
+			str += " All five of them have their bodies covered in nearly not visible purple lines that glows occasionally.";
 			if (hasStatusEffect(StatusEffects.TranscendentSoulField))
 			{
 				str += "\n\n<i>From time to time you can notice faint glimmers of puple protective field surrounding it.";

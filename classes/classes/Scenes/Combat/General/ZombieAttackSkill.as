@@ -11,7 +11,7 @@ public class ZombieAttackSkill extends AbstractGeneral {
     public function ZombieAttackSkill() {
         super(
             "Zombie Attack",
-            "Attack the oppenent with your zombies",
+            "Attack the opponent with your zombies",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_PHYSICAL],

@@ -241,7 +241,7 @@ public function benoitIntro():void {
 
 			outputText("\n\nYou ask her what she's making.");
 
-			outputText("\n\n\"<i>My lunch; an omlette,</i>\" she says.");
+			outputText("\n\n\"<i>My lunch; an omelette,</i>\" she says.");
 
 			outputText("\n\nYour eyes are drawn almost magnetically to her now flat-again stomach and the realization sinks in just where she got the eggs. You ask how she could have done such a thing.");
 
@@ -251,7 +251,7 @@ public function benoitIntro():void {
 		}
 		else
 		{
-			outputText("The flat-bellied basilisk is tucking away into a plate laden with a heavy omlette when you arrive.");
+			outputText("The flat-bellied basilisk is tucking away into a plate laden with a heavy omelette when you arrive.");
 			outputText("\n\n\"<i>Ah, [name]! What can I azzist you wiz?</i>\"");
 		}
 	}

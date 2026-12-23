@@ -982,7 +982,7 @@ public class CelessScene extends XXCNPC implements TimeAwareInterface {
 			outputText("unicorn with immaculate white fur. "+
 			"Her blue eyes are the most innocent you've seen on Mareth, if angels did exist, she would be one. Her hairs are platinum blonde.\n\n" +
 			"She wanders around in a white dress that covers her more than decent" +
-			(isAdult?"E":"D") + " cup breasts, though where she found it is a mystery even to you. Maybe it was a gift from her father, though she never returned "+ (silly()?"from her cigarrette run ":"") +"to reclaim her.\n\n");
+			(isAdult?"E":"D") + " cup breasts, though where she found it is a mystery even to you. Maybe it was a gift from her father, though she never returned "+ (silly()?"from her cigarette run ":"") +"to reclaim her.\n\n");
 		}
 		outputText(_name + " inherited a massive horsecock from her father. Easily "+
 		(isAdult?"25":"15") + " inches long, this beast can apparently, if the tales are true, pierce through anything. ");

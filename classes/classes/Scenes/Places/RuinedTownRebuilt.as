@@ -469,7 +469,7 @@ public function enterVillage():void {
 		outputText("On the outskirts of the training grounds, you see a familiar mousey monk leading a small group of your children in meditation.\n\n");
 	}
 	if (player.hasStatusEffect(StatusEffects.PureCampJojo) && flags[kFLAGS.JOJO_BIMBO_STATE] ==3) {
-		outputText("A familiar Mousey bimbo seems to have found her way here. While several of your kids seem to have taken an odd fascination with her, most seem to view her with pity. Joy doesn't seem to mind, but you feel a twinge of embarassment to go with your arousal.\n\n");
+		outputText("A familiar Mousey bimbo seems to have found her way here. While several of your kids seem to have taken an odd fascination with her, most seem to view her with pity. Joy doesn't seem to mind, but you feel a twinge of embarrassment to go with your arousal.\n\n");
 	}
 	if (player.hasStatusEffect(StatusEffects.PureCampJojo) && flags[kFLAGS.JOJO_BIMBO_STATE] ==5 ) {
 		outputText("On the outskirts of the training grounds, you see Joy, her face serious, leading your mouse-children through the stances of the Lotus. One of her disciples is caught staring at her chest for too long, and to your surprise, Joy leans back, tossing a rock in their general direction. They duck, and you hear her call out. <i>\"Quit your staring, young one! These are for your" + player.mf("Dad's ","Mom's ") + "enjoyment, not yours. Now, go join the Rats for an hour. A lap around the village ought to help you cool your head.</i>\"\n\n");
@@ -834,7 +834,7 @@ public function DoWoodRun():void {
 			break;
 		case 1:
 			wood = 15 * prosperityvar;
-			outputText("Your mouselets run afoul of a group of imps, forcing you to come to their defense. However, the imps flee quickly, and after the initial skirmesh, you and the kids can harvest in peace. However, as several imps escaped, you fill the wagons halfway and leave.\n\n");
+			outputText("Your mouselets run afoul of a group of imps, forcing you to come to their defense. However, the imps flee quickly, and after the initial skirmish, you and the kids can harvest in peace. However, as several imps escaped, you fill the wagons halfway and leave.\n\n");
 			outputText("You and your kids bring " + wood + " wood back from your expedition.\n\n");
 			camp.campUpgrades.incrementWoodSupply(wood);
 			break;

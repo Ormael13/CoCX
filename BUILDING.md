@@ -25,7 +25,7 @@ VSCode also provides a very nice Git interface, and even some specific GitHub fu
 
 ### FlashDevelop
 1. Fork and checkout the repository. If you have VSCode installed, you can just point it to your fork in the starting window, it will download everything itself.
-2. Download the **develompent** build of FlashDevelop from https://flashdevelop.org/downloads/builds/. Development builds allow installation of additional software (SDK) without extra manipulations.
+2. Download the **development** build of FlashDevelop from https://flashdevelop.org/downloads/builds/. Development builds allow installation of additional software (SDK) without extra manipulations.
     * Ignore the "You should install Adobe Flash Player before FlashDevelop" warning during installation.
 3. Tools -> Install Software (AppMan).
     * **FlexSDK (OLD)** - 4.6.0. It includes AirSDK of the right version - 3.1.

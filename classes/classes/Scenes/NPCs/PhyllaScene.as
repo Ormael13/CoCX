@@ -99,7 +99,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 					outputText("\n\n\"<i>I don't need semen to have children; I just need certain fluids.</i>\"  Again she blushes and half covers her face with a pillow.  She looks as if she's not going to continue until she looks down between your legs.  \"<i>You know the kind of fluids I'm talking about...  I mean, they're sweet and we shared them... they come from our... I mean, your...</i>\"  All she can muster is to point at where your vagina is located...");
 				}
 				outputText("\n\nYou give her a knowing look and she continues, her voice a little more confident than before.");
-				outputText("\n\n\"<i>Thank you.  Sometimes I just get embarassed to talk about things like that, I mean. I'm just happy to see you here.  What do you want to do?</i>\"");
+				outputText("\n\n\"<i>Thank you.  Sometimes I just get embarrassed to talk about things like that, I mean. I'm just happy to see you here.  What do you want to do?</i>\"");
 
 			}
 			//►[Follower > Phylla Intro (Repeat)]
@@ -160,7 +160,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 			//Driderimpregnation scene for Phylla
 			addButton(10, "Oviposit", eggDatBitch)
 				.disableIf(!player.canOvipositSpider(), "Req. a spider ovipositor!")
-				.disableIf((flags[kFLAGS.PHYLLA_DRIDER_BABIES_COUNT] > (50 * (1 + flags[kFLAGS.ANTHILL_EXPANSION]))), ""+(silly()?"You must contruct additional pylons.":"You must expand your colony more.")+"");
+				.disableIf((flags[kFLAGS.PHYLLA_DRIDER_BABIES_COUNT] > (50 * (1 + flags[kFLAGS.ANTHILL_EXPANSION]))), ""+(silly()?"You must construct additional pylons.":"You must expand your colony more.")+"");
 			addButton(14, "Back", introductionToPhyllaFollower);
 		}
 

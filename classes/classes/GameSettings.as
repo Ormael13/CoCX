@@ -317,7 +317,7 @@ public class GameSettings extends BaseContent {
 		addButton(3, "Hyper Happy", toggleFlag, kFLAGS.HYPER_HAPPY, settingsScreenGameSettings2);
 		addButton(4, "Eternal Holiday", toggleFlag, kFLAGS.ITS_EVERY_DAY, settingsScreenGameSettings2).hint("Toggles eternal holiday mode. All holiday events like Easter/X-mas and etc. can happen at any day of the year.");
 		addButton(5, "Wis scaling", toggleFlag, kFLAGS.WISDOM_SCALING, settingsScreenGameSettings2).hint("Toggles Wisdom scaling for all attacks using it. If enabled, wisdom scaling would be less random with big generally a bit higher values on average.");
-		addButton(6, "Int scaling", toggleFlag, kFLAGS.INTELLIGENCE_SCALING, settingsScreenGameSettings2).hint("Toggles Intelligance scaling for all attacks using it. If enabled, intelligence scaling would be less random with values being a bit higher on average.");
+		addButton(6, "Int scaling", toggleFlag, kFLAGS.INTELLIGENCE_SCALING, settingsScreenGameSettings2).hint("Toggles Intelligence scaling for all attacks using it. If enabled, intelligence scaling would be less random with values being a bit higher on average.");
 		addButton(7, "Str scaling", toggleFlag, kFLAGS.STRENGTH_SCALING, settingsScreenGameSettings2).hint("Toggles Strength scaling for all attacks using it. If enabled, strength scaling would be less random with values being a bit higher on average.");
 		addButton(8, "Spe scaling", toggleFlag, kFLAGS.SPEED_SCALING, settingsScreenGameSettings2).hint("Toggles Speed scaling for all attacks using it. If enabled, speed scaling would be less random with values being a bit higher on average.");
 		if (CoC_Settings.debugBuild) {
@@ -471,14 +471,14 @@ public class GameSettings extends BaseContent {
 
 	public function enableHardcoreModifierForReal():void {
 		clearOutput();
-		outputText("Hardcore I modifier is now pernamently enabled.");
+		outputText("Hardcore I modifier is now permanently enabled.");
 		flags[kFLAGS.HARDCORE_MODE] = 1;
 		setTheFuckingDifficultyForFuckingGood();
 		doNext(settingsScreenGameSettings);
 	}
 	public function disableHardcoreModifierForReal():void {
 		clearOutput();
-		outputText("Hardcore II modifier is now pernamently enabled.");
+		outputText("Hardcore II modifier is now permanently enabled.");
 		flags[kFLAGS.HARDCORE_MODE] = 2;
 		setTheFuckingDifficultyForFuckingGood();
 		doNext(settingsScreenGameSettings);
@@ -529,17 +529,17 @@ public class GameSettings extends BaseContent {
 		else if (flags[kFLAGS.PRIMARY_DIFFICULTY] == 5) outputText("\n Opponent(s) take 300x less HP/Lust dmg, deal more 6000% damage and gives ~1200% more EXP. If you want to spellcast or use magic specials, you have to pay attention to your accumulated wrath. Additionally, the negative effects of internal mutations begin immediately. (+1 diff modifier)");
 		menu();
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 0) addButton(0, "-0-", chooseDifficulty1, 0);
-		else addButtonDisabled(0, "-0-", "Currently choosen option.");
+		else addButtonDisabled(0, "-0-", "Currently chosen option.");
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 1) addButton(1, "-1-", chooseDifficulty1, 1);
-		else addButtonDisabled(1, "-1-", "Currently choosen option.");
+		else addButtonDisabled(1, "-1-", "Currently chosen option.");
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 2) addButton(2, "-2-", chooseDifficulty1, 2);
-		else addButtonDisabled(2, "-2-", "Currently choosen option.");
+		else addButtonDisabled(2, "-2-", "Currently chosen option.");
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 3) addButton(3, "-3-", chooseDifficulty1, 3);
-		else addButtonDisabled(3, "-3-", "Currently choosen option.");
+		else addButtonDisabled(3, "-3-", "Currently chosen option.");
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 4) addButton(4, "-4-", chooseDifficulty1, 4);
-		else addButtonDisabled(4, "-4-", "Currently choosen option.");
+		else addButtonDisabled(4, "-4-", "Currently chosen option.");
 		if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 5) addButton(5, "-5-", chooseDifficulty1, 5);
-		else addButtonDisabled(5, "-5-", "Currently choosen option.");
+		else addButtonDisabled(5, "-5-", "Currently chosen option.");
 		addButton(14, "Back", settingsScreenGameSettings);
 	}
 	public function chooseDifficulty1(difficulty:int = 0):void {
@@ -559,19 +559,19 @@ public class GameSettings extends BaseContent {
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] >= 6) outputText("\n 21000x (bosses) and 3000x (rest) multi for secondary stats for monsters. (+1 diff modifier)");
 		menu();
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 0) addButton(0, "1x", chooseDifficulty2, 0);
-		else addButtonDisabled(0, "1x", "Currently choosen option.");
+		else addButtonDisabled(0, "1x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 1) addButton(1, "5x", chooseDifficulty2, 1);
-		else addButtonDisabled(1, "5x", "Currently choosen option.");
+		else addButtonDisabled(1, "5x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 2) addButton(2, "10x", chooseDifficulty2, 2);
-		else addButtonDisabled(2, "10x", "Currently choosen option.");
+		else addButtonDisabled(2, "10x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 3) addButton(3, "25x", chooseDifficulty2, 3);
-		else addButtonDisabled(3, "25x", "Currently choosen option.");
+		else addButtonDisabled(3, "25x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 4) addButton(4, "100x", chooseDifficulty2, 4);
-		else addButtonDisabled(4, "100x", "Currently choosen option.");
+		else addButtonDisabled(4, "100x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 5) addButton(5, "500x", chooseDifficulty2, 5);
-		else addButtonDisabled(5, "500x", "Currently choosen option.");
+		else addButtonDisabled(5, "500x", "Currently chosen option.");
 		if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 6) addButton(5, "3000x", chooseDifficulty2, 6);
-		else addButtonDisabled(6, "3000x", "Currently choosen option.");
+		else addButtonDisabled(6, "3000x", "Currently chosen option.");
 		addButton(14, "Back", settingsScreenGameSettings);
 	}
 	public function chooseDifficulty2(difficulty:int = 0):void {
@@ -589,15 +589,15 @@ public class GameSettings extends BaseContent {
 		outputText("\n<b>Hell:</b> 5x/10x/20x HP for elite/champion/boss monsters. (+1 diff modifier)");
 		menu();
 		if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 0) addButton(0, "Normal", chooseDifficulty3, 0);
-		else addButtonDisabled(0, "Normal", "Currently choosen option.");
+		else addButtonDisabled(0, "Normal", "Currently chosen option.");
 		if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 1) addButton(1, "Fantasy", chooseDifficulty3, 1);
-		else addButtonDisabled(1, "Fantasy", "Currently choosen option.");
+		else addButtonDisabled(1, "Fantasy", "Currently chosen option.");
 		if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 2) addButton(2, "Torment", chooseDifficulty3, 2);
-		else addButtonDisabled(2, "Torment", "Currently choosen option.");
+		else addButtonDisabled(2, "Torment", "Currently chosen option.");
 		if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 3) addButton(3, "Infernium", chooseDifficulty3, 3);
-		else addButtonDisabled(3, "Infernium", "Currently choosen option.");
+		else addButtonDisabled(3, "Infernium", "Currently chosen option.");
 		if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 4) addButton(4, "Hell", chooseDifficulty3, 4);
-		else addButtonDisabled(4, "Hell", "Currently choosen option.");
+		else addButtonDisabled(4, "Hell", "Currently chosen option.");
 		addButton(14, "Back", settingsScreenGameSettings);
 	}
 	public function chooseDifficulty3(difficulty:int = 0):void {

@@ -244,7 +244,7 @@ public function alvinaThirdEncounterYes():void
 	outputText("At the other side of the laboratory stands Alvina. She's smiling under her hood.\n\n");
 	outputText("\"<i>I see you finally made it here [name], you did… An excellent job. I can only applaud your competence. </i>");
 	if (flags[kFLAGS.DEFEATED_ZETAZ] > 0) {
-		outputText("<i>Though you had no idea that I set you on this path on purpose all along, did you? You could have gone anywhere, or got defeated by a random fiend and lost yourself, but you gladly acted like a perfect pawn and did everything just as I had planned, shuting down the factory and</i>");
+		outputText("<i>Though you had no idea that I set you on this path on purpose all along, did you? You could have gone anywhere, or got defeated by a random fiend and lost yourself, but you gladly acted like a perfect pawn and did everything just as I had planned, shutting down the factory and</i>");
 		if (flags[kFLAGS.MET_MARAE_CORRUPTED] > 0) {
 			outputText("<i> corrupted Marae into a demon.</i>");
 		}
@@ -509,7 +509,7 @@ public function alvinaThirdEncounterTakeHer():void
 		spriteSelect(SpriteDb.s_archmage_alvina_shadowmantle2Concealed_16bit);
 		clearOutput();
 		outputText("Alvina smiles at the flower as you offer it to her. \n\n");
-		outputText("\"<i>Oh my! How kind. Most people around here would either ask a lady out for a date or litteraly request sex on the first day, I'm glad to see romance isn't completely dead in Mareth.</i>\"\n\n");
+		outputText("\"<i>Oh my! How kind. Most people around here would either ask a lady out for a date or literally request sex on the first day, I'm glad to see romance isn't completely dead in Mareth.</i>\"\n\n");
 		outputText("She straps the flower to her bag then looks back to you expectantly.\n\n");
 		outputText("\"Well, anything else you wanted to talk about?\"");
 		GaveAlvinaFlowers = true;
@@ -668,7 +668,7 @@ public function alvinaThirdEncounterTakeHer():void
 			outputText("\"<i>You idiot! I killed and manipulated hundreds of people for my goals, made pacts with fiends and did unethical experiments on folks in my pursuit for immortality and power. My quest gave birth to black magic and even the demon's. I was the one who advised Lethice into researching it in the first place yet YOU still can't see all the blood dripping from my clawed hands?! I'm far from a good person [name] but I transcended death and mortality so that I could set everything in this messed up world right! I am PERFECT and you COULD be too! Just become my apprentice and live forever at my side! You won't even need to feel, those feelings make you imperfect, they make you weak like all those sex crazed demons out there! My perfect [name] would never be like that!</i>\"\n\n");
 			outputText("Is this really what she wants? She can't possibly think that even now. ");
 			if (SecondDateSuccess) outputText("Not after she recoiled when you told her the beauty of impermanence and living like every day was your last. ");
-			outputText("What about her feelings? She pretends she can't feel but clearly she likes you and that's a feeling in itself; heck come to think of it, hasn't she been shadowing you this whole time for this very reason? Everytime you hit a wall in your search she was there to give you hints.\n\n");
+			outputText("What about her feelings? She pretends she can't feel but clearly she likes you and that's a feeling in itself; heck come to think of it, hasn't she been shadowing you this whole time for this very reason? Every time you hit a wall in your search she was there to give you hints.\n\n");
 			outputText("\"<i>That's because I needed you to take Lethice down! With that moron out of the picture I can finally proceed toward phase two of my plan for a perfect world. A world of immortal beings that need not to love nor hate! A world without death or pain!</i>\"\n\n");
 			outputText("Does she truly believe that? You can tell her whole argument is self contradictory and flawed. Who is she even trying to convince anymore? A world without emotion would be no better than dead. You know that, and most of all she knows that.\n\n");
 			outputText("She laughs but it sounds hollow… empty like all strength and will to argue has left her.\n\n");
@@ -683,7 +683,7 @@ public function alvinaThirdEncounterTakeHer():void
 			outputText("You tell her to stop it. Drop the act. Alvina is lying to herself trying to act tough right now but in reality you already know on what soil she bases her conviction. She can feel like you, think like you! She also has a soul like you.");
 			outputText(" You also saw her reactions to the flower and the teddy bear. Why is she still trying to pretend she's the villain in the story?!\n\n");
 			outputText("\"<i>You idiot! I'm a demon, clearly the very thing you've been fighting against this whole time. The only thing you know about me is the girl you met at the bar in Tel Adre' yet still claims to know me? You fool, don't you realize I've literally used you all this time to my benefits? I'm far from the good person [name] you depict me as. I transcended death and mortality so that I could set everything in this messed up world right! I am PERFECT and you COULD be too! Just become my apprentice and I will make sure that you live forever at my side! You won't even need to feel, those feelings make you imperfect, they make you weak like all those sex crazed demons out there! My perfect [name], would never be like that!</i>\"\n\n");
-			outputText("Is this really what she wants? She can't just pretend she has no feelings. Not after she recoiled when you told her the beauty of impermanence and living like every day was your last. What about her feelings? As much as she wanted to hide them clearly she felt something. She pretends she can't feel but clearly she likes you, and that's a feeling in itself; heck come to think of it, hasn't she been shadowing you this whole time for this very reason? Everytime you hit a wall in your search she was there to give you hints.\n\n");
+			outputText("Is this really what she wants? She can't just pretend she has no feelings. Not after she recoiled when you told her the beauty of impermanence and living like every day was your last. What about her feelings? As much as she wanted to hide them clearly she felt something. She pretends she can't feel but clearly she likes you, and that's a feeling in itself; heck come to think of it, hasn't she been shadowing you this whole time for this very reason? Every time you hit a wall in your search she was there to give you hints.\n\n");
 			outputText("\"<i>That's because I needed you to take Lethice down! With that moron out of the picture I can finally proceed toward phase two of my plan for a perfect world. A world of immortal beings that need not to love nor hate! A world without death or pain!</i>\"\n\n");
 			outputText("Does she truly believe that? You can tell her whole argument is self contradictory and flawed. Who is she even trying to convince anymore? A world without emotion would be no better than dead. You know that, and most of all she knows that. Every sentence she spills betrays her feelings for you, let alone that obvious possessiveness of hers.\n\n");
 			outputText("She laughs but it sounds hollow… empty like all strength and will to argue has left her.\n\n");
@@ -1322,7 +1322,7 @@ public function alvinaHenchmanOption():void {
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Alvina") addButton(5, "Team (1)", alvinaHenchmanOption2, 21).hint("Ask Alvina to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Alvina about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Alvina about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -1331,7 +1331,7 @@ public function alvinaHenchmanOption():void {
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Alvina") addButton(6, "Team (2)", alvinaHenchmanOption2, 22).hint("Ask Alvina to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Alvina about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Alvina about accompanying you as second party member.");
 		}
 	}
 	else {
@@ -1800,7 +1800,7 @@ public function postMarriageSleep():void {
 	public function alvinaPureCampDescript():void {
 		outputText("Alvina is writing down on a parchment at the side of the camp. She's likely writing down her thoughts, philosophy or perhaps trying to develop new spells to help your fight and contain the corruption across Mareth. The enthusiasm with which she does her research is commendable. She really seems to like what she does! "+
 			//(if multiple children) Once in a while one of your many children walks up to her to ask a question to which she patiently answers with a smile. Whether her answer is a half truth or the full truth is always carefully spoken.
-			"Through her sheer presence Alvina helps alleviate the ambiant corruption which is slowly burnt away from you and others near you.\n\n");
+			"Through her sheer presence Alvina helps alleviate the ambient corruption which is slowly burnt away from you and others near you.\n\n");
 	}
 
 	public function alvinaPureMainCampMenuAppearance():void
@@ -1838,7 +1838,7 @@ public function postMarriageSleep():void {
 		addButton(2, "Infernal Oil", alvinaPureInfernalOil)
 			//.disableIf(!player.hasPerk(PerkLib.Phylactery) || !player.hasPerk(PerkLib.Soulless), "Requires you to be soulless")
 			.disableIf(!player.hasItem(consumables.INFWINE) && !AlvinaInfernalOilAsked, "You need this item to ask her about it DUH...")
-			.disableIf(AlvinaInfernalOilCooldown > 0, "Alvina is stll busy making the potion");
+			.disableIf(AlvinaInfernalOilCooldown > 0, "Alvina is still busy making the potion");
 		addButton(3, "Sex", alvinaPureSexMenu);
 		addButton(14, "Back", camp.campLoversMenu);
 	}

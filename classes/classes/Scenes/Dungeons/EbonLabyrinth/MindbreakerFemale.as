@@ -62,7 +62,7 @@ use namespace CoC;
 			outputText("The mindbreaker attempts to embrace you and insert her tentacle into your head! ");
 			if(player.getEvasionRoll()) outputText("You barely manage to evade her embrace!");
 			else {
-				outputText("Your attempt to evade was unsuccesfull.");
+				outputText("Your attempt to evade was unsuccessful.");
 				if (!player.hasStatusEffect(StatusEffects.PlayerBoundPhysical)) player.createStatusEffect(StatusEffects.PlayerBoundPhysical, 0, 0, 0, 0);
 			}
 		}

@@ -12,7 +12,7 @@ package classes.Items.WeaponsRange
 		
 		public function TwinGrakaturd()
 		{
-			super("TwinGra", "TwinGrakaturd", "Twin Grakaturd", "a Twin Grakaturd", "shot", 25, 860, "A pair of weapon favored by gunners who like to charge in gun blazing and think after.\n\nGoblin Mech Compatibile", "Dual Firearms");
+			super("TwinGra", "TwinGrakaturd", "Twin Grakaturd", "a Twin Grakaturd", "shot", 25, 860, "A pair of weapon favored by gunners who like to charge in gun blazing and think after.\n\nGoblin Mech Compatible", "Dual Firearms");
 		}
 		
 		override public function canEquip(doOutput:Boolean, slot:int):Boolean {

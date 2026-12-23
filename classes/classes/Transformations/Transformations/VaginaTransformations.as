@@ -518,13 +518,13 @@ public class VaginaTransformations extends MutationsHelper {
 					var vagina:int = vaginaIndex(index, VaginaClass.NAGA);
 
 					if (player.vaginas.length > vagina) {
-						desc += "Something fundamental changes in your [vagina " +(vagina+1)+ "] as the insides begins to heat up. Out of curiosity you take a peek and are amazed that the interior of your cunt has deepened to ridiculus extent running all the way farther into your tail.  "+
+						desc += "Something fundamental changes in your [vagina " +(vagina+1)+ "] as the insides begins to heat up. Out of curiosity you take a peek and are amazed that the interior of your cunt has deepened to ridiculous extent running all the way farther into your tail.  "+
 								"Intrigued you literally shove your entire hand inside and gasp as your snatch instantly grips it and reflectively tries to pull it deeper in heck you could easily insert a good part of your own tail inside and still find space. It takes all of your willpower not to fist yourself to orgasm. "+
 								"<b>Your vagina is now like that of a naga and can take in lengthier insertions.</b>";
 					}
 					else {
 						desc += GrowVaginaGenericText();
-						desc += "The insides begins to heat up. Out of curiosity you take a peek and are amazed that the interior of your cunt has deepened to ridiculus extent running all the way farther into your tail. " +
+						desc += "The insides begins to heat up. Out of curiosity you take a peek and are amazed that the interior of your cunt has deepened to ridiculous extent running all the way farther into your tail. " +
 								"Intrigued you literally shove your entire hand inside and gasp as your snatch instantly grips it and reflectively tries to pull it deeper in heck you could easily insert a good part of your own tail inside and still find space. It takes all of your willpower not to fist yourself to orgasm. " +
 								"<b>Your vagina is now like that of a naga and can take in lengthier insertions.</b>";
 					}

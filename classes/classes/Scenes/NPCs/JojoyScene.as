@@ -10,7 +10,7 @@ public function joJoyCampMenu():void {
 		outputText("\"Well, nobody sane would drink that...Beverage...Willingly, if they knew what it was.\" Belisa chides. \"Just consider yourself lucky that someone like" +[name] +"was there to get it removed. \n\n");
 		outputText("\"Oh, I consider myself *very* lucky\" Joy teases. Belisa gently slaps the monk on the shoulder. \n\n");
 		outputText("\"That's what I get for being nice to you!\" Belisa fires back, but you can tell it's just friendly teasing. You step closer, and the two turn their heads, Belisa waving at you happily.\n\n");
-		outputText("\"Hello!\" Belisa says happily. \"We were just discussing-\" Joy lunges, cheeks bright red, to put her hands over the Drider's mouth, but Belisa laughs, ducking. \"Never mind!\" Joy 'chases' Belisa away, but you can tell both ladies are laughing, Joy, a bit embarassed, Belisa, amused to no end.  \n\n");
+		outputText("\"Hello!\" Belisa says happily. \"We were just discussing-\" Joy lunges, cheeks bright red, to put her hands over the Drider's mouth, but Belisa laughs, ducking. \"Never mind!\" Joy 'chases' Belisa away, but you can tell both ladies are laughing, Joy, a bit embarrassed, Belisa, amused to no end.  \n\n");
 		outputText("\"Joy comes back, breathing slightly heavily, her cheeks red. \"Hello, "+[name]+", what can I do for you?\" \n\n");
 		}
 		else if ((BelisaFollower.BelisaInCamp) == false) {
@@ -43,7 +43,7 @@ public function joJoyCampMenu():void {
 		case 2: if (flags[kFLAGS.NADIA_FOLLOWER] == 5) {
 		outputText("You find Joy and Nadia sitting side by side, meditating. Nadia's horn is glowing, and the grass around her seems to be growing faster. Joy opens her eyes, and claps her hands once. Nadia opens hers, looking around her in surprise.\n\n");
 		outputText("<i>\"Well done!\"</i> Joy exclaims. <i>\"Channeling your intentions through your horn might be basic to a born unicorn, but you've learned it quite quickly.\"</i> \n\n");
-		outputText("Nadia seems a little embarassed by the praise, but she gives Joy a thumbs-up. <i>\"I'm just hoping I can focus it on my herbs. If I can do that, growing them will be much easier.\"</i> \n\n");
+		outputText("Nadia seems a little embarrassed by the praise, but she gives Joy a thumbs-up. <i>\"I'm just hoping I can focus it on my herbs. If I can do that, growing them will be much easier.\"</i> \n\n");
 		outputText("<i>\"Well, you're on your way to accomplishing that. You just need some more focus, and meditation will help there.\"</i> Nadia thanks Joy for the help, and heads back to her part of camp. Joy stands, stretching her neck, before seeing you. <i>\"Oh, is there something you need?\"</i> She asks happily. <i>\"Your unicorn friend over there is delightful!\"</i> \n\n");	
 		}
 		else if (flags[kFLAGS.NADIA_FOLLOWER] != 5) {

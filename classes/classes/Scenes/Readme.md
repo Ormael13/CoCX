@@ -152,15 +152,15 @@ replaced with `itype == library.THATITM` where `library` is item library (see be
 1. `ItemType` is superclass for every item. It could be placed into player's inventory or chest.
 2. `CommonItem` contains handy methods `outputText`, `clearOutput` and a `game` property to use when performing item
    effects.
-3. `Useable` has new method `useItem(player,output,external)` that **MUST** be overriden in subclasses. It is called
+3. `Useable` has new method `useItem(player,output,external)` that **MUST** be overridden in subclasses. It is called
    whenever player uses this item, via inventory or *"Use Now"* button. To distinguish these cases, `external` property
    is added: it is `true` when item used not from player's inventory.
     1. `SimpleUseable` is `Useable` defined by constructor parameter `effect`, which is `function(player:Player):void`.
         Examples of such items are armor crafting ingredients and kitsune statue, which display text when used.
 4. `Consumable` is a `Useable` that has certain requirements, whether or not it could be used; and if it could (and it is
     not `external`, it removes 1 instance of itself from `player`'s inventory. The superclass method `useItem` is already
-    overrided and **MUST NOT** be overriden. Instead, `doEffect(player:Player,output:Boolean)` **MUST** be overriden;
-    `canUse(player:Player,output:Boolean)` **COULD** be overriden (default: `return true`).
+    overrided and **MUST NOT** be overriden. Instead, `doEffect(player:Player,output:Boolean)` **MUST** be overridden;
+    `canUse(player:Player,output:Boolean)` **COULD** be overridden (default: `return true`).
     1. `SimpleConsumable` is `Consumable` defined by constructor parameter `effect`, which is `function(player:Player):void`.
         \~95% of consumables are instances of `SimpleConsumables`; the rest has custom `canUse`.
 5. `Equipable` is a special kind of `Consumable` that is wielded/worn by player. Special effects could be done when

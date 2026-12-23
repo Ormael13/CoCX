@@ -122,7 +122,7 @@ public function auroraHenchmanOption():void
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Aurora") addButton(5, "Team (1)", auroraHenchmanOption2, 21).hint("Ask Aurora to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Aurora about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Aurora about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -131,7 +131,7 @@ public function auroraHenchmanOption():void
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Aurora") addButton(6, "Team (2)", auroraHenchmanOption2, 22).hint("Ask Aurora to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Aurora about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Aurora about accompanying you as second party member.");
 		}
 	}
 	else {

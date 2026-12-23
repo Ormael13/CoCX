@@ -138,7 +138,7 @@ use namespace CoC;
 					addButtonIfTrue(1, "T.T.Ouroboros", SapphireTripleTailOuroboros,
 						"Req. to be a gargoyle OR have a long (naga/lizard/draconic/salamander) tail.",
 						player.isGargoyle() || player.isNaga() || player.tailType == Tail.LIZARD || player.tailType == Tail.DRACONIC || player.tailType == Tail.SALAMANDER,
-						"How about you all uses your tails to get eachother off?");
+						"How about you all uses your tails to get each other off?");
 				else addButtonDisabled(2, "???", "Sapphire needs a friend. Maybe another gargoyle will suffice?");
 				addButton(2, "MutualMast.", SapphireMutualMasturbation).hint("Help both you and her soothe that itch.");
 				if (player.hasCock()) addButton(3, "FuckHer", SapphireFuckHer).hint("Let's plunder that stony cavern of hers.");

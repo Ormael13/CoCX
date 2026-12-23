@@ -205,10 +205,10 @@ public class PlayerInfo extends BaseContent {
 				if (player.statusEffectv2(StatusEffects.SummonedElementals) > 0) campStats += "<i>Epic Elementals:</i> " + player.statusEffectv2(StatusEffects.SummonedElementals) + "\n";
 				if (player.statusEffectv3(StatusEffects.SummonedElementals) > 0) campStats += "<i>Unique Elementals:</i> " + player.statusEffectv3(StatusEffects.SummonedElementals) + "\n";
 			}
-			if (flags[kFLAGS.PERMANENT_GOLEMS_BAG] > 0) campStats += "<i>Pernament Stone Golems:</i> " + flags[kFLAGS.PERMANENT_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentStoneGolemsBagSize() + "\n";
-			if (flags[kFLAGS.IMPROVED_PERMANENT_GOLEMS_BAG] > 0) campStats += "<i>Improved Pernament Stone Golems:</i> " + flags[kFLAGS.IMPROVED_PERMANENT_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentImprovedStoneGolemsBagSize() + "\n";
-			if (flags[kFLAGS.PERMANENT_STEEL_GOLEMS_BAG] > 0) campStats += "<i>Pernament Steel Golems:</i> " + flags[kFLAGS.PERMANENT_STEEL_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentSteelGolemsBagSize() + "\n";
-			if (flags[kFLAGS.IMPROVED_PERMANENT_STEEL_GOLEMS_BAG] > 0) campStats += "<i>Improved Pernament Steel Golems:</i> " + flags[kFLAGS.IMPROVED_PERMANENT_STEEL_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentImprovedSteelGolemsBagSize() + "\n";
+			if (flags[kFLAGS.PERMANENT_GOLEMS_BAG] > 0) campStats += "<i>Permanent Stone Golems:</i> " + flags[kFLAGS.PERMANENT_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentStoneGolemsBagSize() + "\n";
+			if (flags[kFLAGS.IMPROVED_PERMANENT_GOLEMS_BAG] > 0) campStats += "<i>Improved Permanent Stone Golems:</i> " + flags[kFLAGS.IMPROVED_PERMANENT_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentImprovedStoneGolemsBagSize() + "\n";
+			if (flags[kFLAGS.PERMANENT_STEEL_GOLEMS_BAG] > 0) campStats += "<i>Permanent Steel Golems:</i> " + flags[kFLAGS.PERMANENT_STEEL_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentSteelGolemsBagSize() + "\n";
+			if (flags[kFLAGS.IMPROVED_PERMANENT_STEEL_GOLEMS_BAG] > 0) campStats += "<i>Improved Permanent Steel Golems:</i> " + flags[kFLAGS.IMPROVED_PERMANENT_STEEL_GOLEMS_BAG] + " / " + SceneLib.campMakeWinions.maxPermanentImprovedSteelGolemsBagSize() + "\n";
 			if (player.hasPerk(PerkLib.JobHaruspex)) {
 				if (player.perkv2(PerkLib.JobHaruspex) > 0) campStats += "<i>Skeletal warriors:</i> " + player.perkv2(PerkLib.JobHaruspex) + " / " + SceneLib.campMakeWinions.maxSkeletonWarriors() + "\n";
 				if (player.perkv1(PerkLib.BoneyBow) > 0) campStats += "<i>Skeletal archers:</i> " + player.perkv1(PerkLib.BoneyBow) + " / " + SceneLib.campMakeWinions.maxSkeletonArchers() + "\n";
@@ -2197,7 +2197,7 @@ public class PlayerInfo extends BaseContent {
 		menu();
 		addButton(1, "Skip", perkSkip);
 		addButton(3, "New Menu",CoC.instance.perkMenu.newPerkMenu);
-		addButton(4,"Filter",changeFilter, 0).hint("Filter perks by reqired stats")
+		addButton(4,"Filter",changeFilter, 0).hint("Filter perks by required stats")
 		if (filterChoices[0]==1)
 		{
 			addButton(5,(filterChoices[1]==1)?"Str Y":"Str N", changeFilter, 1);
@@ -2285,7 +2285,7 @@ public class PlayerInfo extends BaseContent {
 		menu();
 		addButton(0, "Okay", perkSelect, selected);
 		addButton(1, "Skip", perkSkip);
-		addButton(4,"Filter",changeFilter, 0).hint("Filter perks by reqired stats")
+		addButton(4,"Filter",changeFilter, 0).hint("Filter perks by required stats")
 		if (filterChoices[0]==1)
 		{
 			addButton(5,(filterChoices[1]==1)?"Str Y":"Str N", changeFilter, 1);

@@ -60,7 +60,7 @@ import classes.TimeAwareInterface;
                     game.player.cor > 50 ? "\n\nYour demonic aura almost breaks the flow of energy inside the staff, decreasing its power!\n" :
                     game.player.cor > 0 ? "\n\nYour corrupted aura interrupts your connection with the staff, decreasing its power.\n" :
                     game.player.cor > -50 ? "\n\nYour aura slightly distorts the staff's energy flow, not allowing you to use its full power.\n" :
-                    "\n\nYour pure energy flows throgh the staff, empowering it!\n");
+                    "\n\nYour pure energy flows through the staff, empowering it!\n");
             else
                 return _description;
         }

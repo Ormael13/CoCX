@@ -37,7 +37,7 @@ public class BarometzScene extends BaseContent
 			outputText("Your protest are swiftly silenced as the horny tentacled centauress ravages your hole with her composite of dicks turning your insides into a mess. You swing forward and backward as the vegetaur thrusts wantonly into you, its many tentacles taking turns going in and out.\n\n");
 			outputText("\"<i>Ahhhn that’s it slut mmmh… I’m about to cum take it all in!</i>\"\n\n");
 			outputText("Before you can protest you feel the many cocks fucking your hole all thrusting in at the same time and expending as they unleash ropes of cum one after another inyo your ravaged hole. One even slide out just in time to shower your back with semen.\n\n");
-			outputText("A single kick sends you sprawling over forward as the Barometz run back into the undergrowth vanishing from sight after marking her territory. You pass out exausted from the ordeal only waking hours later before you proceed to clean up and redress heading back to camp to recover.\n\n");
+			outputText("A single kick sends you sprawling over forward as the Barometz run back into the undergrowth vanishing from sight after marking her territory. You pass out exhausted from the ordeal only waking hours later before you proceed to clean up and redress heading back to camp to recover.\n\n");
 			if (player.hasVagina()) player.sexReward("cum", "Vaginal");
 			else player.sexReward("cum", "Anal");
 			cleanupAfterCombat();

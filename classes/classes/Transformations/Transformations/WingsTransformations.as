@@ -216,7 +216,7 @@ public class WingsTransformations extends MutationsHelper {
 
 				TransformationUtils.applyTFIfNotPresent(transformations.WingsDraconicLarge, doOutput);
 
-				desc += "A not-unpleasant tingling sensation again fills your wings, almost but not quite drowning out the odd, tickly feeling as they swell larger and stronger than before. You spread them wide - they stretch now more than twice further than your arms do - and beat them experimentally, the powerful thrusts sending gusts of wind, and lifting you off your feet effortlesly. "+
+				desc += "A not-unpleasant tingling sensation again fills your wings, almost but not quite drowning out the odd, tickly feeling as they swell larger and stronger than before. You spread them wide - they stretch now more than twice further than your arms do - and beat them experimentally, the powerful thrusts sending gusts of wind, and lifting you off your feet effortlessly. "+
 						"<b>You now have fully-grown majestic dragon wings, capable of winging you through the air elegantly!</b>";
 				player.wings.type = Wings.DRACONIC_HUGE;
 

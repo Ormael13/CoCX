@@ -157,7 +157,7 @@ If you need to add a requirement that doesn't have fitting built-in function, us
 ```as
 .customRequirement(
         "skin", 
-        "fur or magical tatoo",
+        "fur or magical tattoo",
         function (body:BodyData):Boolean {
             return body.skinCoatType == Skin.FUR
                     || body.skinBasePattern == Skin.PATTERN_MAGICAL_TATTOO

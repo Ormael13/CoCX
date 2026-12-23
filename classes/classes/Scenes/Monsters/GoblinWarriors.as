@@ -22,7 +22,7 @@ public class GoblinWarriors extends Goblin
 			if(temp2 == 3) color = "white";
 			if(temp2 == 4) color = "black";
 			//Throw offensive potions at the player
-			if(color != "blue") outputText(capitalA + short + " uncorks a glass bottle full of " + color + " fluid and swings thier arms, flinging a wave of fluid at you.");
+			if(color != "blue") outputText(capitalA + short + " uncorks a glass bottle full of " + color + " fluid and swings their arms, flinging a wave of fluid at you.");
 			//Drink blue pots
 			else {
 				outputText(capitalA + short + " pulls out a blue vial and uncaps it, swiftly downing its contents.");

@@ -2693,8 +2693,8 @@ public final class Mutations extends MutationsHelper {
         }
         player.createPerk(PerkLib.HellfireCoat, 0, 0, 0, 0);
         outputText("\n<b>Gained Ability: Hellfire Coat</b> " + PerkLib.HellfireCoat.longDesc);
-        outputText("\n<b>Upgraded Ability: Bite -> Tripple Bite</b>");
-        outputText("\n<b>Upgraded Ability: Hellfire -> tripple effect</b>");
+        outputText("\n<b>Upgraded Ability: Bite -> Triple Bite</b>");
+        outputText("\n<b>Upgraded Ability: Hellfire -> triple effect</b>");
         outputText("\n<b>Gained Ability: Terrifying Howl</b>");
         player.updateRacialParagon(Races.CERBERUS);
         IMutationsLib.HellhoundFireBallsIM.trueMutation = true;
@@ -3268,7 +3268,7 @@ public final class Mutations extends MutationsHelper {
 			changes++;
 		}
 		if (changes < changeLimit && (player.breastRows[0].breastRating != 4 || player.bRows() > 1)) {
-			outputText("\n\nYou feel like a beautful flower in your gown. Dawn approaches and you place your hands on your chest as if expecting your nipples to bloom to greet the rising sun.");
+			outputText("\n\nYou feel like a beautiful flower in your gown. Dawn approaches and you place your hands on your chest as if expecting your nipples to bloom to greet the rising sun.");
 			if (player.bRows() > 1) {
 				outputText(" Some of your breasts shrink back into your body leaving you with just two.");
 				player.breastRows.length = 1;
@@ -16963,7 +16963,7 @@ public final class Mutations extends MutationsHelper {
         player.featherColor = "immaculate white";
         player.furColor = "immaculate white";
         player.scaleColor = "immaculate white";
-        outputText("Your hair also changes color to match this becoming immaculate white, wich is the color of purity come to think of it. Your fangs retract, your mouth becoming more human and you can't help but smile serenely at the idea of your body being purged of all that nasty stuff leaving space for the perfect you.");
+        outputText("Your hair also changes color to match this becoming immaculate white, which is the color of purity come to think of it. Your fangs retract, your mouth becoming more human and you can't help but smile serenely at the idea of your body being purged of all that nasty stuff leaving space for the perfect you.");
         if (player.tail.type == Tail.DEMONIC)
             outputText(" Finally your tail covers with fur and scales taking on a noble draconic appearance, gone is the last remnant of the demonic you. [pg]");
         //int change

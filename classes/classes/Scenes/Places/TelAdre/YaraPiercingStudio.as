@@ -242,7 +242,7 @@ public class YaraPiercingStudio extends TelAdreAbstractContent {
         outputText("\n\nThere's a number of materials listed here:");
         outputText("\n1. Lethite - Fake lethicite.  While beautiful, it's known to attract demons.");
         outputText("\n2. Fertite - A green gem sometimes fished up from the bottom of Mareth's great lake, it is said to enhance the fertility of both genders.");
-        outputText("\n3. Furrite - This beautiful purple gem is actually crystalized from materials used in hunting lures.  It is said to enhance the wearer's appeal to beast-people.");
+        outputText("\n3. Furrite - This beautiful purple gem is actually crystallized from materials used in hunting lures.  It is said to enhance the wearer's appeal to beast-people.");
         outputText("\n4. Crimstone - Crimstone is said to be formed from volcanic fires, and to keep the fires of one's desires burning brightly.");
         outputText("\n5. Icestone - Found from the Glacial Rift, this rare gem is said to counter the effects of Crimstone and quell ever-burning desires. This will annihilate some of crimstone magic. Due to its rarity, this costs 2000 gems instead.");
         outputText("\n\n<b>DISCLAIMER</b>: Yara's Piercing Studio is not responsible if the piercee's body absorbs any residual magic of these stones, and is not required to resolve any issues if the effects persist beyond removal.</b>");

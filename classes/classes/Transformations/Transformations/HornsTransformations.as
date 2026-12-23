@@ -585,7 +585,7 @@ public class HornsTransformations extends MutationsHelper {
 				var desc: String = "";
 
 				if (player.horns.type != Horns.ARCH_IMP) {
-					desc += "You suddenly fall to the floor, clutching at your forehead as a spliting headache hits your with the force of a minotaur charge. Your small demon horns burst forth to form large thick demonic horns before becoming extreamely hot, small runes engraving them into your horns, almost too small to see. You can sense your magic will be more powerful now. <b>You have Arch-Imp horns!</b>";
+					desc += "You suddenly fall to the floor, clutching at your forehead as a splitting headache hits your with the force of a minotaur charge. Your small demon horns burst forth to form large thick demonic horns before becoming extremely hot, small runes engraving them into your horns, almost too small to see. You can sense your magic will be more powerful now. <b>You have Arch-Imp horns!</b>";
 					if (player.horns.count < 4) player.horns.count = 4;
 				}
 				else {
@@ -731,7 +731,7 @@ public class HornsTransformations extends MutationsHelper {
 				var desc: String = "";
 
 				if (player.horns.type != Horns.STONE_RHINO) {
-					desc += "You begin to feel an annoying tingling sensation at the top of your head. Reaching up to inspect it you find the sharp nub of a horns protruding from the center of your forehead and growing. Once it's complete you estimate it to be about six inches long and looking like it's coverd with extral layer of stone. If it were sharper and a little longer it would make a useful natural weapon.";
+					desc += "You begin to feel an annoying tingling sensation at the top of your head. Reaching up to inspect it you find the sharp nub of a horns protruding from the center of your forehead and growing. Once it's complete you estimate it to be about six inches long and looking like it's covered with extral layer of stone. If it were sharper and a little longer it would make a useful natural weapon.";
 					player.horns.count = 1;
 				}
 				if (player.horns.type == Horns.STONE_RHINO) {

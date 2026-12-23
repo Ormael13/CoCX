@@ -317,7 +317,7 @@ use namespace CoC;
 		public function discoverTunnels():void {
 			SceneLib.exploration.counters.tunnels = 1;
 			clearOutput();
-			outputText("As you explore the caves you step into a path that does not seem to be naturaly made. Examining it properly reveals this area has been dug through by some collosal beast. Whatever monsters awaits you down there in the darkness of these tunnels is bound to be far more dangerous.\n\n");
+			outputText("As you explore the caves you step into a path that does not seem to be naturally made. Examining it properly reveals this area has been dug through by some colossal beast. Whatever monsters awaits you down there in the darkness of these tunnels is bound to be far more dangerous.\n\n");
 			outputText("<b>You have found the tunnels!</b>");
 			endEncounter(120);
 		}

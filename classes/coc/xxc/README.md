@@ -281,7 +281,7 @@ Supported:
 **NOT** supported:
 1. (might be added) Object literals.
 1. (some might be added) `is`, `instanceof`, `as`, `|`, `&`, `^`, unary `+` `-` `~`
-1. L-values (and all asignment operators).
+1. L-values (and all assignment operators).
 2. Control structures (basically everything that isn't a statement)
 4. Accessing global variables, class names etc. 
 

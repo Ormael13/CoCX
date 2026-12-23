@@ -104,7 +104,7 @@ public class AbstractSpiderMorph extends Monster
 			}
 			//Shield Ward
 			else if (player.hasPerk(PerkLib.ShieldWard) && rand (2) == 0) {
-				outputText("You block the webbing with your shield, causing it to miss it orginal target.");
+				outputText("You block the webbing with your shield, causing it to miss it original target.");
 			}
 			else if (player.weaponName == "spiked gauntlet" || player.weaponName == "hooked gauntlets" || player.weapon == weapons.AETHERD) {
 				outputText("The webbing hits your ");

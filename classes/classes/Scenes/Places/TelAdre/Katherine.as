@@ -1401,7 +1401,7 @@ private function talkLoversCotton():void {
 		outputText("\n\nYou spend several minutes answering Kath’s many questions about Cotton.  She doesn't seem too surprised at how the two of you met.  Kath smirks and says, \"<i>Horse morphs have a certain reputation around Tel'Adre and it doesn't sound like Cotton is bucking that trend.  But hey, everyone's happy, so who cares if some old-timers from before the demons get their noses out of joint.</i>\"");
 		if (flags[kFLAGS.COTTON_KID_COUNT] > 0) {
 			outputText("\n\nThen you mention the child" + (flags[kFLAGS.COTTON_KID_COUNT] > 1 ? "ren you've" : " you") + " had with Cotton.  Kath's jaw drops.  \"<i>Whoa, really?  From what I've heard all those girls who work at the gym take really good care of their bodies - and that includes taking herbs or using magic to make sure they never get knocked up.  Most of them don't even want to think about what a baby will do to their abs.</i>\"\n\n");
-			outputText("You smile and tell her Cotton <b>was</b> using herbs.  Kath grins and says \"<i>Lots of power in that package, huh?  Can't say I'm too surpised.  I guess I'm lucky my parents paid to get me full-blown magical protection.  They didn't want to wind up with a dozen grandkids the minute I figured out how good it feels to have sex.</i>\"");
+			outputText("You smile and tell her Cotton <b>was</b> using herbs.  Kath grins and says \"<i>Lots of power in that package, huh?  Can't say I'm too surprised.  I guess I'm lucky my parents paid to get me full-blown magical protection.  They didn't want to wind up with a dozen grandkids the minute I figured out how good it feels to have sex.</i>\"");
 		}
 		flags[kFLAGS.KATHERINE_COTTON_AFFECTION] = 1;
 	}

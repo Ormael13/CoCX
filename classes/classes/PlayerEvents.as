@@ -1667,7 +1667,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 						outputText("\n In your dreams you are shackled down to a table as a "+nunCleric+" whose face is hidden by the light dark spot approaches you. Despite the lack of light you can easily imagine her/his thin smile as she/he grabs what appears to be a whip." +
 								"\n\n\"You have sinned quite badly "+gender+" [name], and as we both know a bad " +
 								gender+" must be punished. I will now expel the sin from your flesh.\"" +
-								SheHe+" raises "+herhis+" hand, making the whip arc before landing on your sinful flesh with a clear sound wich causes you to moan loudly as the whip traces your thigh like a tender lover." +
+								SheHe+" raises "+herhis+" hand, making the whip arc before landing on your sinful flesh with a clear sound which causes you to moan loudly as the whip traces your thigh like a tender lover." +
 								" It leaves a mark just red enough that the skin tingles with pain mixed with pleasure." +
 								SheHe+" gently passes "+herhis+" hand over the mark," +
 								" the deliberately slow caress of your oversensitive skin making you gasp in pleasure at "+herhis+" touch." +
@@ -1986,7 +1986,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 			//Troll Regeneration
 			needNext = player.gainOrLosePerk(PerkLib.TrollRegeneration, player.isAnyRaceCached(Races.TROLL, Races.GLACIAL_TROLL), "", "You accidentally cut yourself but to your stupor the wound does not close as fast as it should. I appears your lack of troll blood is no longer enough to benefit from superior regeneration.") || needNext;
 			//Monstrous Regeneration
-			needNext = player.gainOrLosePerk(PerkLib.MonstrousRegeneration, player.isAnyRaceCached(Races.USHIONNA, Races.CAVEWYRM), "The shock of the transformation is so sudden that you fall over and scrap yourself on a rock. To your surprise what should have stayed a bleeding wound slowly closes all on its own within seconds. <b>It looks like you have gained the power of super regeneration in the form of Monstrous Regeneration!</b>", "While moving around you accidentaly trip over and stare in stupor at the bleeding wound, since when do these no longuer closes on their own? <b>It would appear that with the various changes to your body you have lost the ability to regenerate.</b>") || needNext;
+			needNext = player.gainOrLosePerk(PerkLib.MonstrousRegeneration, player.isAnyRaceCached(Races.USHIONNA, Races.CAVEWYRM), "The shock of the transformation is so sudden that you fall over and scrap yourself on a rock. To your surprise what should have stayed a bleeding wound slowly closes all on its own within seconds. <b>It looks like you have gained the power of super regeneration in the form of Monstrous Regeneration!</b>", "While moving around you accidentaly trip over and stare in stupor at the bleeding wound, since when do these no longer closes on their own? <b>It would appear that with the various changes to your body you have lost the ability to regenerate.</b>") || needNext;
 			//Cernos perks
 			needNext = player.gainOrLosePerk(PerkLib.Icerunner, player.isRaceCached(Races.DEER, 2), "Information Noona informs: Go yell for Lia on missing text here.", "Information Noona informs: Go yell for Lia on missing text here.") || needNext;
 			needNext = player.gainOrLosePerk(PerkLib.Skywalk, player.isRaceCached(Races.DEER, 2), "Information Noona informs: Go yell for Lia on missing text here.", "Information Noona informs: Go yell for Lia on missing text here.") || needNext;
@@ -3611,7 +3611,7 @@ public class PlayerEvents extends BaseContent implements TimeAwareInterface {
 					return true;
 				}
 				if (player.isRaceCached(Races.PLANT) && player.hasPerk(PerkLib.SoulSense) && flags[kFLAGS.SOUL_SENSE_WORLD_TREE] < 1) {
-					outputText("\nYou find yourself in a forest. You feel a delicate melody fill the air around you, and while it has no discernable sound it somehow resonates with your being. Without even realizing it, you find yourself walking towards the source. Before long, you’re standing before a towering goliath of a tree, much larger than the others around you. As you touch the bark, you hear a soft voice. \"Welcome home\". You bolt awake, and realize it was but a dream.  But somehow, you still feel the song whispering in your mind... <b>Perhaps you could seek out this tree in the waking world?</b>");
+					outputText("\nYou find yourself in a forest. You feel a delicate melody fill the air around you, and while it has no discernible sound it somehow resonates with your being. Without even realizing it, you find yourself walking towards the source. Before long, you’re standing before a towering goliath of a tree, much larger than the others around you. As you touch the bark, you hear a soft voice. \"Welcome home\". You bolt awake, and realize it was but a dream.  But somehow, you still feel the song whispering in your mind... <b>Perhaps you could seek out this tree in the waking world?</b>");
 					flags[kFLAGS.SOUL_SENSE_WORLD_TREE] = 1;
 					EngineCore.doNext(playerMenu);
 					return true;

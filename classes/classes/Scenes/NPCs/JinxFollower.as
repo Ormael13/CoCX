@@ -32,7 +32,7 @@ import classes.Scenes.SceneLib;
 			}
 			menu();
 			addButton(0, "MinoBomber", buyItemMinoBomber).hint("Both a sex toy and a weapon, the MinoBomber uses one rather unconventional ammunition: cum. Invented to take advantage of minotaur near endless supply of cum, this setup consists of a machine gun linked to a massive tank to be strapped on the users back and a harness with cockpump.");
-			addButton(1, "Nail Gun", buyItemNailGun).hint("Usefull when you need to nail down crux of a problem.");
+			addButton(1, "Nail Gun", buyItemNailGun).hint("Useful when you need to nail down crux of a problem.");
 			addButton(2, "PileBunker", buyItemPileBunker).hint("When you need to jackhammer your point.");
 			//3 - ?
 			//4 - ?
@@ -268,7 +268,7 @@ import classes.Scenes.SceneLib;
 			addButton(5, "Golem Core", buyItemGolemCore).hint("Is this even functional golem core?");
 			addButton(6, "Energy Core", buyItemEnergyCore).hint("A power source for devices.");
 			addButton(7, "MinoBomber", buyItemMinoBomber).hint("Both a sex toy and a weapon, the MinoBomber uses one rather unconventional ammunition: cum. Invented to take advantage of minotaur near endless supply of cum, this setup consists of a machine gun linked to a massive tank to be strapped on the users back and a harness with cockpump.");
-			addButton(8, "Nail Gun", buyItemNailGun).hint("Usefull when you need to nail down crux of a problem.");
+			addButton(8, "Nail Gun", buyItemNailGun).hint("Useful when you need to nail down crux of a problem.");
 			addButton(9, "PileBunker", buyItemPileBunker).hint("When you need to jackhammer your point.");
 			addButtonDisabled(10, "??? Core", "??? Core");
 			addButton(14, "Back", campJinxMenuMain);

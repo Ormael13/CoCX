@@ -547,7 +547,7 @@ public final class WeaponLib extends ItemConstants
 				.withEffect(IELib.ScaleAttack_Spe, 75)  as Weapon;
 		public const ENESWOR:Weapon = new Weapon(
 				"EneSwor","EnergySword","Energy Sword","an Energy Sword","slash",35,2800,
-				"A sword created using ancient lost technology to be wielded by automatons. The blade is made of raw energy and the burning wounds it leaves are about as deadly as that of any metal weapon. It seems the ancient were quite fond of an old trend in the past as the word WEEB is written on the handle of this energy blade of wich the shape resembles a katana.",
+				"A sword created using ancient lost technology to be wielded by automatons. The blade is made of raw energy and the burning wounds it leaves are about as deadly as that of any metal weapon. It seems the ancient were quite fond of an old trend in the past as the word WEEB is written on the handle of this energy blade of which the shape resembles a katana.",
 				WT_EXOTIC, WSZ_LARGE)
 				.withTags(W_HTECHWEAPON, W_PLASMA_TYPE)  as Weapon;
 		public const ERIBBON:Weapon = new Weapon(
@@ -1031,7 +1031,7 @@ public final class WeaponLib extends ItemConstants
 				.withEffect(IELib.ScaleAttack_Spe, 75)  as Weapon;
 		public const TENESWOR:Weapon = new Weapon(
 				"TEneSwor","TwinEnergySwords","Twin Energy Swords","a Twin Energy Swords","slash",35,5600,
-				"A twin swords created using ancient lost technology to be wielded by automatons. Blades are made of raw energy and the burning wounds it leaves are about as deadly as that of any metal weapon. It seems the ancient were quite fond of an old trend in the past as the word WEEB is written on the handle of those energy blades of wich the shape resembles a katana.",
+				"A twin swords created using ancient lost technology to be wielded by automatons. Blades are made of raw energy and the burning wounds it leaves are about as deadly as that of any metal weapon. It seems the ancient were quite fond of an old trend in the past as the word WEEB is written on the handle of those energy blades of which the shape resembles a katana.",
 				WT_EXOTIC, WSZ_LARGE, true)
 				.withTags(W_HTECHWEAPON, W_PLASMA_TYPE)  as Weapon;
 		public const TIDAR:Weapon = new Tidarion();
@@ -1059,7 +1059,7 @@ public final class WeaponLib extends ItemConstants
 				WT_DAGGER, WSZ_SMALL);
 		public const TRASAXE:Weapon = new Weapon(
 				"TraSAxe","Train.S.Axe", "soul training axe", "a soul training axe", "cleave", 4, 300,
-				"This axe was specialy forged and enhanted to help novice soul cultivatiors to train their soulforce.  Still if situation calls for it it could be used as a normal weapon.",
+				"This axe was specially forged and enchanted to help novice soul cultivatiors to train their soulforce.  Still if situation calls for it it could be used as a normal weapon.",
 				WT_AXE, WSZ_MEDIUM);
 		public const TRIDAG :Weapon = new Weapon(
 				"TriDag ","TriDagger","tri-dagger","a tri-dagger","stab",4,320,
@@ -1188,7 +1188,7 @@ public final class WeaponLib extends ItemConstants
 		public const ZWNDER :Weapon = findCommonDynamicWeapon("zweihander");
 		//Spellcasting weapon
 		public const S_SWORD:Weapon = new Weapon(
-				"S.Sword", "S.Sword", "Sorcerer sword", "a sorcerer sword", "slash", 25, 2000, "This weapon was forged by elven wizards. It is both an excelent catalyst and a deadly blade.", WT_SWORD, WSZ_MEDIUM)
+				"S.Sword", "S.Sword", "Sorcerer sword", "a sorcerer sword", "slash", 25, 2000, "This weapon was forged by elven wizards. It is both an excellent catalyst and a deadly blade.", WT_SWORD, WSZ_MEDIUM)
 				.withBuff('spellpower', +0.40)
 				.withTags(W_STAFFPART) as Weapon;
 		public const A_WAND:Weapon = new Weapon(
@@ -1204,7 +1204,7 @@ public final class WeaponLib extends ItemConstants
 				"H.Wand", "H.Wand", "hellcat wand", "a hellcat wand", "smack", 1, 500, "A hellcat witch wand. Commonly used by hellcats to deliver their iconic fire magic.", WT_WAND, WSZ_MEDIUM)
 				.withBuff('spellpower', +1) as Weapon;
 		public const WDAGGER:Weapon = new Weapon(
-				"WDagger","W.Dagger","witch dagger","a witch dagger","stab",3,500,"A dagger engraved with magical runes. While not the best catalyst around, it is light, discreet, and excelent for delivering spells.", WT_DAGGER, WSZ_SMALL)
+				"WDagger","W.Dagger","witch dagger","a witch dagger","stab",3,500,"A dagger engraved with magical runes. While not the best catalyst around, it is light, discreet, and excellent for delivering spells.", WT_DAGGER, WSZ_SMALL)
 				.withBuff('spellpower', +0.20)
 				.withTags(W_STAFFPART) as Weapon;
 		public const SFLUTTE:Weapon = new Weapon(

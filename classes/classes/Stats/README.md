@@ -59,7 +59,7 @@ Correct buffable stat names are:
 
 See `_stats` definition in Creature.as for actual list.
 
-(Techincally, for primary stats, you should buff "xxx.bonus" instead of "xxx", but short form is allowed and preferred for simplicity).
+(Technically, for primary stats, you should buff "xxx.bonus" instead of "xxx", but short form is allowed and preferred for simplicity).
 
 ## BuffBuilder
 

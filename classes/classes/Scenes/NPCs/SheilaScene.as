@@ -492,7 +492,7 @@ private function sheilaPologyCastArouse():void {
 	
 	outputText("\n\nAs you finish the spell, a small wet spot forms on the front of her shorts.  \"<i>Fffffuck!</i>\" she moans, as her thighs clap together and she slumps down.  \"<i>Oh g-god, what is happening?  I'm so s-sorry!</i>\"");
 	
-	outputText("\n\nFaking concern, you ask her if she's allright.  She looks up at you sheepishly.  \"<i>I d-don't know!</i>\" she whimpers.  \"<i>Something's wrong with - ah...</i>\"  [sheilaname] blushes brightly.  \"<i>... with my... body.</i>\"");
+	outputText("\n\nFaking concern, you ask her if she's alright.  She looks up at you sheepishly.  \"<i>I d-don't know!</i>\" she whimpers.  \"<i>Something's wrong with - ah...</i>\"  [sheilaname] blushes brightly.  \"<i>... with my... body.</i>\"");
 	
 	outputText("\n\nShe flinches as an experimental touch sends another shiver through her.  \"<i>God!  Ah, I'm just suddenly... so horny!</i>\"  The kangaroo girl struggles to her feet.  \"<i>Just have to focus on home and walk, and I'll be... okay.</i>\"");
 

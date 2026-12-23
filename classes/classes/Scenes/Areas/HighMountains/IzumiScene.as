@@ -424,7 +424,7 @@ import classes.BodyParts.Tail;
 			{
 				outputText("Sooner or later, you’re going to have to face up to the large Oni.  No time like the present, right?\n\n");
 
-				outputText("Izumi can clearly tell that you have no intentions of running away on her... again.  To your surpise, rather than lunging forwards to attack or flying off the handle, she beams at you.  \"<i>Alright! I’ll tell you what I’ll do... I’ll give myself a handicap.</i>\"  Izumi turns to face you, cracks her neck, then extends a hand, folding the other arm behind her back.  \"<i>I’ll only use one arm.  I wouldn’t want to put you in your place </i>too<i> quickly.  Where would be the fun in that?\"  She leers, \"<i>If you can beat me, I’ll let you go.  If not, well... to the victor go the spoils.  Know what I mean?</i>\"\n\n");
+				outputText("Izumi can clearly tell that you have no intentions of running away on her... again.  To your surprise, rather than lunging forwards to attack or flying off the handle, she beams at you.  \"<i>Alright! I’ll tell you what I’ll do... I’ll give myself a handicap.</i>\"  Izumi turns to face you, cracks her neck, then extends a hand, folding the other arm behind her back.  \"<i>I’ll only use one arm.  I wouldn’t want to put you in your place </i>too<i> quickly.  Where would be the fun in that?\"  She leers, \"<i>If you can beat me, I’ll let you go.  If not, well... to the victor go the spoils.  Know what I mean?</i>\"\n\n");
 			}
 			startCombat(new Izumi());
 		}

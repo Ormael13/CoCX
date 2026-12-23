@@ -1172,7 +1172,7 @@ public class Konstantin extends NPCAwareContent
 		public function KonstantinSexMenu69():void {
 			clearOutput();
 			var x:int = player.cockThatFits(50, "length");
-			outputText("Locked under Konstantin soft embrace, you can see how your [cock] twitches in arousal at the sight of his body, especially as you feel his strong muscles touching your [skin]. Still unsure about how you’d like him to ravage you this time, you ask the bear aout what is on his mind.\n\n");
+			outputText("Locked under Konstantin soft embrace, you can see how your [cock] twitches in arousal at the sight of his body, especially as you feel his strong muscles touching your [skin]. Still unsure about how you’d like him to ravage you this time, you ask the bear about what is on his mind.\n\n");
 			outputText("\"<i>Not gonna lie, I’d like to have a bit of fun with this little thing.</i>\" he answers, fingering your asshole teasingly. \"<i>But I’d also want to feel that ");
 			if (player.hasMuzzle()) outputText("muzzle");
 			else outputText("mouth");

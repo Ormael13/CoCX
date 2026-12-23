@@ -110,7 +110,7 @@ import classes.internals.SaveableState;
 			clearOutput();
 			outputText("\"<i>O Hai there,</i>\" she says looking over you from head to feet and back. \"<i>Mmmmm maybe you could put a good 'fight'...If not, beating you down could be...Fun...</i>\" Her voice trails off, her gaze dropping to your [legs], her eyes half-lidded. She licks her lips slowly, gaze slowly moving back up your frame.\n\n");
 			outputText("On one hand, her muscular arms flex, but on the other, she's giving you a rather lascivious glance. You ask her why she's speaking in riddles. Is the bimbo asking for a fight, or a fuck?</i> You ask, only to get a smile, her lip curling ever so slightly.\n\n");
-			outputText("\"<i>Oh, poor little champion. Faced with a choice, and you don't know how to react.</i>\" She smirks, bringing one hand to grasp her formidible breast. \"<i>Maybe this is one thing that you get to choose. I get my fun either way.</i>\" She awaits your reaction, blatantly oogling your body while she sips from her wine glass.\n\n");
+			outputText("\"<i>Oh, poor little champion. Faced with a choice, and you don't know how to react.</i>\" She smirks, bringing one hand to grasp her formidable breast. \"<i>Maybe this is one thing that you get to choose. I get my fun either way.</i>\" She awaits your reaction, blatantly oogling your body while she sips from her wine glass.\n\n");
 			menu();
 			addButton(1, "Sex", bimboMonkeySex);
 			addButton(2, "Fight", bimboMonkeyFight);

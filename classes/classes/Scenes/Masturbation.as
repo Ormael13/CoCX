@@ -638,7 +638,7 @@ public class Masturbation extends BaseContent {
 						autofellatio = true;
 					}
 					if (player.canTitFuck() && player.biggestTitSize() > 3 && !nippleFuck) {
-						outputText("Your hands reach up to your pillowy breasts, wrapping them around the shaft of your [cock], causing you to let out muffled moans of excitment. ");
+						outputText("Your hands reach up to your pillowy breasts, wrapping them around the shaft of your [cock], causing you to let out muffled moans of excitement. ");
 						if (player.biggestLactation() > 0) outputText("Jets of milk squirt out of your nipples with each thrust of your hips, adding to the already copious amounts of fluids coating your body. ");
 					}
 				}
@@ -1376,7 +1376,7 @@ public class Masturbation extends BaseContent {
 				//if it doesnt really fit
 				if (Math.round(player.biggestCockArea()) > player.vaginalCapacity()) {
 					if (player.averageVaginalLooseness() < 2)
-						outputText("Your poor, tortured nipple is woefully insufficient compared to your [cock], delerious with arousal, you keep trying anyway. ");
+						outputText("Your poor, tortured nipple is woefully insufficient compared to your [cock], delirious with arousal, you keep trying anyway. ");
 					else if (player.averageVaginalLooseness() < 4)
 						outputText("The engorged opening at the end of your swollen nipple is stretched to its limits and beyond as you shove your [cock] home. ");
 					else {
@@ -1643,7 +1643,7 @@ public class Masturbation extends BaseContent {
 					//if you have really small dicks or HUGE nipples - THIS I LIKE
 					if (4 * Math.round(player.averageCockThickness()) < player.averageVaginalLooseness()) {
 						if (player.averageVaginalLooseness() < 2)
-							outputText("the over-stretched openings on your swollen nipples. Though they are reletively small and delicate, you can easily slide two of your tiny cocks into each of their slippery passages.");
+							outputText("the over-stretched openings on your swollen nipples. Though they are relatively small and delicate, you can easily slide two of your tiny cocks into each of their slippery passages.");
 						else if (player.averageVaginalLooseness() < 4)
 							outputText("the engorged and distended openings on your fat, swollen nipples. Stretching easily, they can engulf two cocks each with surprising ease, stretching around your turgid rods with little difficulty. ");
 						else outputText("the gaping fuck-mouths of your inhuman nipple-cunts. The swollen lips of your bloated nipples squish open as they swallow your fat dicks with little difficulty. ");
@@ -3641,7 +3641,7 @@ public class Masturbation extends BaseContent {
 				outputText("Amused, yet annoyed by the aching of your loins, you take out the well-used onahole to give yourself a good, old-fashioned cock milking. With singular purpose, you impale the toy on your [cock] and begin hammering away as if the world depended upon your orgasm. Your fist is but a blur as the toy pumps your [cock] beyond any degree of reason. Relishing in each cramp of pleasure as your cum builds, you flex your well-toned pelvic muscles to both heighten your pleasure and to prevent premature release of the impressive batch you are working on. As time passes, even your impressive physical control is no match for the need to unload your spunk. Waiting until the pressure mashes the base of your cock, you strip the toy away from your shaft and with a great squeeze of your crotch, let loose an impressive stream of cock juice that arcs several yards away. Impressed with your own orgasm, you smile, grit your teeth and continue clenching your crotch muscles in an attempt to repeat your massive distance in the orgasm. Lance upon lance of fuck-milk hoses the area down as you empty yourself of your overwhelming lust. After a few dozen shots, your body empties itself of its needs and fatigue strikes you. After cleaning yourself up and rearranging your area to avoid the massive cum puddle you made, ");
 
 				if (gemsCreated > 0) {
-					outputText("<b>you relize the puddle is shimmering strangly. Looking closer you see that your man milk is coalescing into gems! You start collecting them, counting them as you go. You end up with " + gemsCreated + " gems and very little cum.</b>");
+					outputText("<b>you realize the puddle is shimmering strangly. Looking closer you see that your man milk is coalescing into gems! You start collecting them, counting them as you go. You end up with " + gemsCreated + " gems and very little cum.</b>");
 				}
 				else {
 					outputText("you lay back to recuperate your strength knowing that your dick will demand more attention later.");

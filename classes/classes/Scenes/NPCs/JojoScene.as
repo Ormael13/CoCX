@@ -572,12 +572,12 @@ public function useTentacleJojo():void {
 		nippleSucking = true;
 		outputText("The heads split apart, dividing into quarters and revealing a wet pink opening with a writhing tongue in the center.  They latch on and suck hard, each pulling your entire " + nippleDescript(0) + " into their interior.  Gasping at the sensations, you can only moan as the tentacular tongue twists itself around your nipple.  ");
 		if(player.biggestLactation() >= 1) outputText("A squirt of milk escapes and is quickly sucked down by the hungry tentacles.  ");
-		outputText("The sucking and teasing is relentless, keeping your nipples hard and incredibly sensative as Jojo has his way with you.\n\n");
+		outputText("The sucking and teasing is relentless, keeping your nipples hard and incredibly sensitive as Jojo has his way with you.\n\n");
 	}
 	//mouthfuck – if shoulder-tentacles are unoccupied – random
 	else if(player.biggestTitSize() < 4 && player.biggestLactation() < 2) {
 		mouthFucking = true;
-		outputText("You feel the bindings around your waist sliding and twisting to free up some of their length.  The pair of tentacle-cocks rear up in front of your face, dripping cum from their tainted purple heads.  One curls around the other, twirling around it until the two tentacles look more like some obscene double-headed dildo.  They smear against your lips, coating them with spunk and begging to be let inside.  Pushing harder and harder, they eventally work your jaw open and cram themselves inside.  An immediate jet of cum paints the back of your throat, nearly gagging you for a moment.  The sensation passes quickly, as if your gag reflex was somehow numbed.\n\n");
+		outputText("You feel the bindings around your waist sliding and twisting to free up some of their length.  The pair of tentacle-cocks rear up in front of your face, dripping cum from their tainted purple heads.  One curls around the other, twirling around it until the two tentacles look more like some obscene double-headed dildo.  They smear against your lips, coating them with spunk and begging to be let inside.  Pushing harder and harder, they eventually work your jaw open and cram themselves inside.  An immediate jet of cum paints the back of your throat, nearly gagging you for a moment.  The sensation passes quickly, as if your gag reflex was somehow numbed.\n\n");
 		outputText("Twinned dicks force themselves further into your throat, until you are sure they must be outlined and clearly visible to Jojo on your neck.  The mouse-dicks push further in, working their way down to the bottom of your esophagus before pulling back, dripping cum all the while.  Every now and then you get a feeling of fullness in your belly, and realize one of them must have shot off a load of spunk directly into you.  The brutal mouthfuck shows no sign of slowing down, forcing you to gasp in a breath through your nose every time the tentacles pull back.\n\n");
 	}
 	//Cumsplosion
@@ -996,7 +996,7 @@ private function BJRidesGETYOUONE():void {
 	amilyScene.amilySprite();
 	clearOutput();
 	outputText("You step into view and knowingly ask just what all the fuss is about.  Amily meekly prostrates herself before you, apologizing, \"<i>I'm sorry, [master], I merely wanted to help your boyslut learn to satisfy your needs better.</i>\"  You wait, just long enough to make her nervous.  The pregnant pause hangs in the air as both your murine whores look increasingly worried, their large, radar-like ears twitching fitfully about as they await your response.  Laughing, you undo your [armor] and ask Amily how she planned to teach without a proper 'teaching tool'.");
-	outputText("\n\nThe succubus-tainted mouse looks up at you with lust pooling in her large, languid eyes.  \"<i>As you command, [master],</i>\" she whispers eagerly as she rises her feet, her spaded tail curling behind Jojo's neck, dragging him closer to you.  Flopping free, [oneCock] dangles enticingly in the air before them, swaying back and forth to a rhythm that seems almost hypnotic to your poor, corrupted sluts.  They zero in on your [cock biggest] as if it were the only thing in the world.  Even Jojo's reluctant attitude evaporates when faced with the irresistable allure of your swinging manhood.  He sits at your [feet] as eagerly as his teacher, his expression an ecstatic portrait of mesmeric cock-worship.");
+	outputText("\n\nThe succubus-tainted mouse looks up at you with lust pooling in her large, languid eyes.  \"<i>As you command, [master],</i>\" she whispers eagerly as she rises her feet, her spaded tail curling behind Jojo's neck, dragging him closer to you.  Flopping free, [oneCock] dangles enticingly in the air before them, swaying back and forth to a rhythm that seems almost hypnotic to your poor, corrupted sluts.  They zero in on your [cock biggest] as if it were the only thing in the world.  Even Jojo's reluctant attitude evaporates when faced with the irresistible allure of your swinging manhood.  He sits at your [feet] as eagerly as his teacher, his expression an ecstatic portrait of mesmeric cock-worship.");
 	outputText("\n\nTaking your [cock biggest] in hand, Amily begins to caress it in adoring reverence before beginning her lecture.  \"<i>It's important to make sure you've gotten your [master]'s attention before really getting into it, particularly if [he] isn't fully hard yet.  As you can see, [name] is already pleased by my devotion to [his] cock.  Of course, the direct approach can often work just as w-</i>\"  Amily cuts herself off by jamming ");
 	if(player.biggestCockArea() > 50)
 		outputText("as much of your [cock biggest] as possible");
@@ -1241,7 +1241,7 @@ public function jojoFollowerMeditate(doClear:Boolean = true):void {
 				outputText("You smack the back of his head hard, dazing him.  You spin him around as you take his feet out from under him, one hand pulling his pants while the other slashes his belt.  He literally falls out of his pants' and onto the soft earth of the forest.  You pounce on the stunned monk, shedding your own clothes and pinning him to the ground.  He begins to resist, squirming under you, ");
 
 				if (player.wetness() < 2)
-					outputText("but the sensation of you grinding your folds against him momemtarily breaks his will.  ");
+					outputText("but the sensation of you grinding your folds against him momentarily breaks his will.  ");
 				else
 					outputText("but the feeling of your " + vaginaDescript(0) + " grinding against his hardening cock robs him of any will.  ");
 
@@ -1332,7 +1332,7 @@ public function jojoFollowerMeditate(doClear:Boolean = true):void {
 			sceneHunter.selectGender(dickF, vagF, null, null, -1);
 
 			function dickF():void {
-				outputText("You force Jojo over a log, running your hands through his fur and slapping his ass.  He grunts, but it's impossible to tell if it's in frustration, anger, or arousal.  You quickly force yourself back into his ass, finding it noticably stretched from your last incursion.  ");
+				outputText("You force Jojo over a log, running your hands through his fur and slapping his ass.  He grunts, but it's impossible to tell if it's in frustration, anger, or arousal.  You quickly force yourself back into his ass, finding it noticeably stretched from your last incursion.  ");
 				if(player.averageCockThickness() >= 3) outputText("It makes little difference to your [cock], he still feels tight as a virgin's cunt to you.  ");
 				outputText("You grab him by the waist and fuck him powerfully, slamming your [cock] in brutally hard and fast.  You notice his hands are in his crotch, feverishly masturbating his disproportionately large cock like a slut.  You start leaking pre-cum like a sieve, realizing you're doing it, really doing it - making this virtuous mouse into a wanton slut!  You squeeze him tightly as you cum into his bowels, his belly distending slightly as your orgasm goes on and on.  Trails of cum run down his fur as it becomes more than his ass can handle.");
 				if(player.cockTotal() > 1) outputText("  Your remaining equipment showers him with jizz, more than you ever thought you could produce.");
@@ -1610,7 +1610,7 @@ public function jojoFollowerMeditate(doClear:Boolean = true):void {
 				if(player.averageVaginalLooseness() == 1) outputText("He stretches you around him like a latex glove, pulling your " + vaginaDescript(0) + " taught with his [monster cockshort], the sensation riding a razor's edge between pleasure and pain.  ");
 				if(player.averageVaginalLooseness() == 2) outputText("His [monster cockshort] stuffs you completely, filling your " + vaginaDescript(0) + " to capacity.  ");
 				if(player.averageVaginalLooseness() == 3) outputText("His [monster cockshort] fits you perfectly, burying deep inside your folds.  ");
-				if(player.averageVaginalLooseness() == 4) outputText("You easily accomadate his member into your " + vaginaDescript(0) + ".  ");
+				if(player.averageVaginalLooseness() == 4) outputText("You easily accommodate his member into your " + vaginaDescript(0) + ".  ");
 				if(player.averageVaginalLooseness() == 5) outputText("His [monster cockshort] slips inside your " + vaginaDescript(0) + " with little resistance, easily sinking in to the hilt.  You muse to yourself, \"<i>If only he were thicker...</i>\"  ");
 				outputText("You ride him slowly, gyrating your hips in tiny grinding circles while you run your hands through his fur.  His hips bounce you gently with tiny twitching thrusts, cum pooling out of your " + vaginaDescript(0) + " as it continues to drip from him.  ");
 				outputText("He gradually ups the tempo, and you are forced to go along for the ride as you begin to bounce on his [monster cockshort].  You grab fistfuls of his fur and hang on as he begins pounding your " + vaginaDescript(0) + ", his huge balls slapping against you.  Cum squirts from your pussy with each of his violent thrusts, more pouring deep inside you continually.  Jojo squeals with glee and slams his hips into yours a final time, triggering an eruption of seed in your channel.  You feel it pouring into your womb, slowly distending your belly with every shuddering pump of cum.  You orgasm helplessly, fingering your " + clitDescript() + " the whole time.  ");
@@ -1619,7 +1619,7 @@ public function jojoFollowerMeditate(doClear:Boolean = true):void {
 					//Single Cock
 					if(player.cockTotal() == 1) {
 						//Horsefun!
-						if(player.horseCocks() == 1) outputText("Your [cock] feels a building pressure, the whole thing pulsating wildly with each of your heartbeats, most noticably the tip, which flares out wildly.  Powerful contractions wrack your sheath and [cock] as pre practically fountains from it.  ");
+						if(player.horseCocks() == 1) outputText("Your [cock] feels a building pressure, the whole thing pulsating wildly with each of your heartbeats, most noticeably the tip, which flares out wildly.  Powerful contractions wrack your sheath and [cock] as pre practically fountains from it.  ");
 						//DogFun!
 						if(player.dogCocks() == 1) outputText("Your [cock] feels an intense pressure, and begins bulging out obscenely above your sheath.  The knot thickens gratuitiously, filling as it pulses with need.  Cum drips from your pointed tip as it continues to bulge wider, filling you with unbearable pressure.  ");
 						//Else
@@ -2950,7 +2950,7 @@ public function jojoForestPurifyMeFromDevilry():void {
 
 	function jojoDevilPurificationScene(item:ItemType):void {
 		outputText("[pg]Jojo begins to draw circles into the ground.[pg]");
-		outputText("\"<i>Sit in the middle and embrace the artefact like your soul depend on it wich may or may not be the case. You must thoroughly reject your corruption for this to work or nothing will happen there is no faking it or half hearted measure here. Brace yourself because it will hurt… a lot.</i>\"[pg]");
+		outputText("\"<i>Sit in the middle and embrace the artefact like your soul depend on it which may or may not be the case. You must thoroughly reject your corruption for this to work or nothing will happen there is no faking it or half hearted measure here. Brace yourself because it will hurt… a lot.</i>\"[pg]");
 		outputText("You do as jojo says, each second in the circle seems to stretch into an eternity of torture. You yearn for pleasure yet you deny yourself. At first the contact with the holy item is just a tingling but after a while it feels like a hot iron searing your flesh. You embrace pain, pain is your punishment, pain is your atonement. Through suffering you somehow slowly gain back focus as your corrupt though recedes one by one, burnt into the holy pyre of suffering that is your body at the time. This agonizing treatment continue for what seems to stretch like forever before Jojo calls out to you.[pg]");
 		outputText("\"<i>[name] are you all right?! I saw you burning as if engulfed in whitefire! The ritual worked but by Marae what I witnessed was not pretty… You just spent the past five minutes screaming I thought you were going to die!</i>\"[pg]");
 		outputText("Your body singed by pain is regenerating itself already but pain did cleanses your mind. Were the now consumed holy item used to be now rest a burnt mark not unlike a rune, clear reminder of your resolve to see this through. You can see everything with clarity again. Jojo notice the change too.[pg]");
@@ -3199,7 +3199,7 @@ public function giveBirthToPureJojoBabies():void {
 		}
 		else {
 			outputText("Soon, you are back to your old self again, lying down in exhaustion with Jojo sitting nearby, your many rambunctious offspring already starting to walk and play around you.\n\n");
-			outputText("As you lie resting from your exertions, you notice some of your kids from Jojo and Amily arrive and take away your newborns. They come by to say hi and catch up. As it got late, they had to say goodbye and leave. You watch them leave with a tiny bit worry gnawing inside. Your kids are so young, will they be ok? Jojo seems to sense our feeling and reassures you by squeezing your hand. You look up at him and slowly nod. They'll be fine; afterall, they're your kids.\n\n");
+			outputText("As you lie resting from your exertions, you notice some of your kids from Jojo and Amily arrive and take away your newborns. They come by to say hi and catch up. As it got late, they had to say goodbye and leave. You watch them leave with a tiny bit worry gnawing inside. Your kids are so young, will they be ok? Jojo seems to sense our feeling and reassures you by squeezing your hand. You look up at him and slowly nod. They'll be fine; after all, they're your kids.\n\n");
 		}
 		flags[kFLAGS.JOJO_LITTERS_AMILY_REACTION_COUNTER]++;
 		RuinedTownRebuilt.JojoyLitters = true;
@@ -3274,7 +3274,7 @@ public function afterDebimboTalk():void {
 					outputText("\"Well, nobody sane would drink that...Beverage...Willingly, if they knew what it was.\" Belisa chides. \"Just consider yourself lucky that someone like [Name] was there to get it removed. \n\n");
 					outputText("\"Oh, I consider myself *very* lucky\" Joy teases. Belisa gently slaps the monk on the shoulder. \n\n");
 					outputText("\"That's what I get for being nice to you!\" Belisa fires back, but you can tell it's just friendly teasing. You step closer, and the two turn their heads, Belisa waving at you happily.\n\n");
-					outputText("\"Hello!\" Belisa says happily. \"We were just discussing-\" Joy lunges, cheeks bright red, to put her hands over the Drider's mouth, but Belisa laughs, ducking. \"Never mind!\" Joy 'chases' Belisa away, but you can tell both ladies are laughing, Joy, a bit embarassed, Belisa, amused to no end.  \n\n");
+					outputText("\"Hello!\" Belisa says happily. \"We were just discussing-\" Joy lunges, cheeks bright red, to put her hands over the Drider's mouth, but Belisa laughs, ducking. \"Never mind!\" Joy 'chases' Belisa away, but you can tell both ladies are laughing, Joy, a bit embarrassed, Belisa, amused to no end.  \n\n");
 					outputText("\"Joy comes back, breathing slightly heavily, her cheeks red. \"Hello, [Name], what can I do for you?\" \n\n");
 				} else if (!(BelisaFollower.BelisaInCamp)) {
 							outputText("You walk toward the boulder where Joy usually sits, and see her cross-legged with her eyes closed.  At first, she seems to be deep in meditation, but when you approach, her mouth curls into a smile; she gets up and opens her eyes, regarding you with a warm smile.  \"<i>Hello there, [name], is there anything I can help you with?</i>\"\n\n");
@@ -3321,7 +3321,7 @@ public function afterDebimboTalk():void {
 				if (flags[kFLAGS.NADIA_FOLLOWER] == 5) {
 					outputText("You find Joy and Nadia sitting side by side, meditating. Nadia's horn is glowing, and the grass around her seems to be growing faster. Joy opens her eyes, and claps her hands once. Nadia opens hers, looking around her in surprise.\n\n");
 					outputText("<i>\"Well done!\"</i> Joy exclaims. <i>\"Channeling your intentions through your horn might be basic to a born unicorn, but you've learned it quite quickly.\"</i> \n\n");
-					outputText("Nadia seems a little embarassed by the praise, but she gives Joy a thumbs-up. <i>\"I'm just hoping I can focus it on my herbs. If I can do that, growing them will be much easier.\"</i> \n\n");
+					outputText("Nadia seems a little embarrassed by the praise, but she gives Joy a thumbs-up. <i>\"I'm just hoping I can focus it on my herbs. If I can do that, growing them will be much easier.\"</i> \n\n");
 					outputText("<i>\"Well, you're on your way to accomplishing that. You just need some more focus, and meditation will help there.\"</i> Nadia thanks Joy for the help, and heads back to her part of camp. Joy stands, stretching her neck, before seeing you. <i>\"Oh, is there something you need?\"</i> She asks happily. <i>\"Your unicorn friend over there is delightful!\"</i> \n\n");
 				} else if (flags[kFLAGS.NADIA_FOLLOWER] != 5) {
 							outputText("You find Joy sitting cross-legged on a flat rock, her staff leaning against her shoulder. She appears deep in thought, chewing idly on a fingernail. As you approach, she flinches, seemingly taken by surprise. She looks to you and chuckles a little, putting one hand on her hip. \"<i>Greetings, [name].  Is there something I can do for you?</i>\"\n\n");

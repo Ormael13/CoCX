@@ -51,12 +51,12 @@ public class GillsTransformations extends MutationsHelper {
 
 				switch (player.gills.type) {
 					case Gills.ANEMONE:
-						desc += "You feel your gills tingle, a vague numbness registering across thier feathery exterior. You watch in awe as your gill's feathery folds dry out and fall off like crisp autumn leaves. The slits of your gills then rearrange themselves, becoming thinner and shorter, as they shift to the sides of your neck. They now close in a way that makes them almost invisible. As you run a finger over your neck you feel little more than several small raised lines where they meet your skin.";
+						desc += "You feel your gills tingle, a vague numbness registering across their feathery exterior. You watch in awe as your gill's feathery folds dry out and fall off like crisp autumn leaves. The slits of your gills then rearrange themselves, becoming thinner and shorter, as they shift to the sides of your neck. They now close in a way that makes them almost invisible. As you run a finger over your neck you feel little more than several small raised lines where they meet your skin.";
 						break;
 					default:
 						TransformationUtils.applyTFIfNotPresent(transformations.GillsNone, doOutput);
 
-						desc += "You feel a sudden tingle on your neck. You reach up to it to feel, whats the source of it. When you touch your neck, you feel that it begins to grow serveral narrow slits which slowly grow longer. After the changes have stopped you quickly head to a nearby puddle to take a closer look at your neck. You realize, that your neck has grown gills allowing you to breathe under water as if you were standing on land.";
+						desc += "You feel a sudden tingle on your neck. You reach up to it to feel, whats the source of it. When you touch your neck, you feel that it begins to grow several narrow slits which slowly grow longer. After the changes have stopped you quickly head to a nearby puddle to take a closer look at your neck. You realize, that your neck has grown gills allowing you to breathe under water as if you were standing on land.";
 						break;
 				}
 

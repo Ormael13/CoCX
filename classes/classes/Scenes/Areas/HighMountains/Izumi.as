@@ -319,7 +319,7 @@ public class Izumi extends Monster
 			player.takePhysDamage(75 + rand(15), true);
 			if (flags[kFLAGS.PC_FETISH] >= 2)
 			{
-				outputText(" and to be honest, the grip isn't an entirely unplesent experience, either.  If only " + oniname() + " would stop playing around and just <i>take you</i> already.");
+				outputText(" and to be honest, the grip isn't an entirely unpleasant experience, either.  If only " + oniname() + " would stop playing around and just <i>take you</i> already.");
 				player.takeLustDamage(5, true);
 			}
 			else
@@ -507,7 +507,7 @@ public class Izumi extends Monster
 			player.takeLustDamage(player.lib / 10 + 5 + rand(5), true);
 			if (flags[kFLAGS.PC_FETISH] >= 2)
 			{
-				outputText(" and to be honest, her grip isn't an entirely unplesent experience, either.  If only " + oniname() + " would stop playing around and just <i>take you</i> already.");
+				outputText(" and to be honest, her grip isn't an entirely unpleasant experience, either.  If only " + oniname() + " would stop playing around and just <i>take you</i> already.");
 				player.takeLustDamage(5, true);
 			}
 			else

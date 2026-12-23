@@ -24,7 +24,7 @@ public class BlackHeartMutation extends IMutationPerkType
             if (pTier >= 2) descS += ", adds extra Lust damage to Lust strike scaling with Wisdom (Wis/10). Lowers Fascinate Cooldown by ";
             if (pTier == 2 || pTier == 3) descS += "1";
 			if (pTier >= 4) descS += "2";
-            if (pTier >= 3) descS += ", adds extra Lust damage to Lust strike, scaling with Sensitivity (Sensitivity/10). Facinate Stun lasts 2 turns";
+            if (pTier >= 3) descS += ", adds extra Lust damage to Lust strike, scaling with Sensitivity (Sensitivity/10). Fascinate Stun lasts 2 turns";
             if (pTier >= 4) descS += ", count your lust for twice as high when using Lust strike and it's now benefit from all effects that pertain to the tease action";
             if (descS != "")descS += ".";
             return descS;

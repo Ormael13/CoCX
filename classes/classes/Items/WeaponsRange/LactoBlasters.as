@@ -13,7 +13,7 @@ package classes.Items.WeaponsRange
 		
 		public function LactoBlasters()
 		{
-			super("LactoBlaster", "LactoBlaster", "Lactoblaster", "a LactoBlaster", "shot", 1, 1000, "Both a sex toy and a weapon the Lactoblaster uses one most unconventionnal ammunition, breast milks. Invented to take advantage of lacta bovine near endless supply of milk, this setup consists of two machine guns linked to a massive tank to be strapped on the users back and a harness with two milkers. The gun is only as strong as the user's milk production and since the weapon seldom constantly milk the lacta bovine it will never need to satisfy its milking needs. As expected this setup is quite heavy and only a very strong individual or a lacta bovine could use it.", "Dual Firearms");
+			super("LactoBlaster", "LactoBlaster", "Lactoblaster", "a LactoBlaster", "shot", 1, 1000, "Both a sex toy and a weapon the Lactoblaster uses one most unconventional ammunition, breast milks. Invented to take advantage of lacta bovine near endless supply of milk, this setup consists of two machine guns linked to a massive tank to be strapped on the users back and a harness with two milkers. The gun is only as strong as the user's milk production and since the weapon seldom constantly milk the lacta bovine it will never need to satisfy its milking needs. As expected this setup is quite heavy and only a very strong individual or a lacta bovine could use it.", "Dual Firearms");
 		}
 		
 		override public function canEquip(doOutput:Boolean, slot:int):Boolean {

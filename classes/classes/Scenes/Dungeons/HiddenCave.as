@@ -407,10 +407,10 @@ public class HiddenCave extends DungeonAbstractContent
 			outputText("<b><u>Medium Cave</u></b>\n");
 			outputText("This medium-sized cave is decorated with many silent statues. You somehow have the impression that they are watching you or maybe watching... ");
 			/*if(flags[kFLAGS.HIDDEN_CAVE_BOSSES] >= 1) outputText("empty space in the middle with some resin remains.");
-			else */outputText("something embeded in half translucent resin in the middle.");
+			else */outputText("something embedded in half translucent resin in the middle.");
 			dungeons.setDungeonButtons(roomSmallCaveN, roomTunnel01, roomSmallCaveW, roomSmallCaveE);//north(6), south(11), west(10), east(12), up(5), down(7)
 			if (flags[kFLAGS.HIDDEN_CAVE_GOLEM_GROUPS] == 8 && flags[kFLAGS.HIDDEN_CAVE_BOSSES] < 2 && flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_2] == 5 && flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_3] == 5 && flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_4] == 5) {
-				outputText("\n\nA few of unusualy shaped golem figures standing near cave walls on your right and left suddenly starting to move forming a small group encirling you.");
+				outputText("\n\nA few of unusually shaped golem figures standing near cave walls on your right and left suddenly starting to move forming a small group encirling you.");
 				startCombat(new BossGolems(), true);
 				doNext(playerMenu);
 			}
@@ -581,7 +581,7 @@ public class HiddenCave extends DungeonAbstractContent
 		}
 		private function takeFurnaceGood():void {
 			flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_1] = 5;
-			outputText("\n\nInside box you find solid looking furnance. Probably even better then the one you currently have. Shame to leave it here gathering dust, right?");
+			outputText("\n\nInside box you find solid looking furnace. Probably even better then the one you currently have. Shame to leave it here gathering dust, right?");
 			Crafting.furnaceLevel = Crafting.FURNACE_LEVEL_GOOD;
 			doNext(roomLStorageW);
 		}

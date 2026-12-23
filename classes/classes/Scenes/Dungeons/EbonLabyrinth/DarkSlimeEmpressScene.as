@@ -45,7 +45,7 @@ public class DarkSlimeEmpressScene extends BaseContent {
 		}
 		if (flags[kFLAGS.ENCOUNTERED_DARKSLIME_EMPRESS] == 3){
 			outputText("As you enter the next room, you're greeted to a odd, yet familiar sight." +
-			"\nThe floor is covered in purple goo, and a empty makeshift throne sits empty; reminding you of the fallen sovereign who's life you clamed as your own." +
+			"\nThe floor is covered in purple goo, and a empty makeshift throne sits empty; reminding you of the fallen sovereign who's life you claimed as your own." +
 			"\nYou grab up some of the goo covering the floor and leave.\n\n");
 			
 			inventory.takeItem(consumables.DSLIMEJ,endEncounter)
@@ -107,7 +107,7 @@ public class DarkSlimeEmpressScene extends BaseContent {
 		"\nOnce the feeling subsides, you no longer feel two cores inside your body. " +
 		"\nYou look down at yourself, seeing nothing different, but feeling that something is amiss; you look at the reflection in a nearby puddle of goo." +
 		"\nSomething changed, you now look like the empress you previously absorbed." +
-		"\nAfter examining your body, you deside to leave. \n\n" );
+		"\nAfter examining your body, you decide to leave. \n\n" );
 		outputText("You exit the room and return to the corridor you were previously in.\n\n");
 		player.slimeFeed();
 		

@@ -932,7 +932,7 @@ private function jizzFromEatingPregdrynOut():void {
 
 	outputText("You tremble as you pull away, licking her lust from your lips and gasping for air as you shift to lick at her clit.");
 	if(player.isTaur()) {
-		outputText("  Your legs twitch weekly on the floor, forgetten about as you focus entirely on your hands, mouth, and pulsating " + Appearance.cockNoun(CockTypesEnum.HUMAN));
+		outputText("  Your legs twitch weekly on the floor, forgotten about as you focus entirely on your hands, mouth, and pulsating " + Appearance.cockNoun(CockTypesEnum.HUMAN));
 		if(player.cockTotal() > 1) outputText("s");
 		outputText(".");
 	}

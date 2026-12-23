@@ -494,8 +494,8 @@ public class CampMakeWinions extends BaseContent
 				addButton(10, "Next", accessTamedWinionsMainMenu, page - 2);
 				addButton(11, "Prev", accessTamedWinionsMainMenu, page - 1);
 			}
-			addButtonIfTrue(12, "Move", curry(moveTamedMonsters, 1), "You do not have Apes Together Strong OR Apest Togehter Strong (Ave) perk.", (player.hasPerk(PerkLib.ApesTogetherStrong) || player.hasPerk(PerkLib.ApesTogetherStrongAve)), "Move your tamed monsters from main roster to reserve roster. (for monsters intended to group with other monsters)");
-			addButtonIfTrue(13, "Group", curry(groupUpTamedMonsters, 1), "You do not have Apes Together Strong OR Apest Togehter Strong (Ave) perk.", (player.hasPerk(PerkLib.ApesTogetherStrong) || player.hasPerk(PerkLib.ApesTogetherStrongAve)), "Group your tamed monsters.");
+			addButtonIfTrue(12, "Move", curry(moveTamedMonsters, 1), "You do not have Apes Together Strong OR Apest Together Strong (Ave) perk.", (player.hasPerk(PerkLib.ApesTogetherStrong) || player.hasPerk(PerkLib.ApesTogetherStrongAve)), "Move your tamed monsters from main roster to reserve roster. (for monsters intended to group with other monsters)");
+			addButtonIfTrue(13, "Group", curry(groupUpTamedMonsters, 1), "You do not have Apes Together Strong OR Apest Together Strong (Ave) perk.", (player.hasPerk(PerkLib.ApesTogetherStrong) || player.hasPerk(PerkLib.ApesTogetherStrongAve)), "Group your tamed monsters.");
 			addButton(14, "Back", camp.campWinionsArmySim);
 		}
 		public function tamingAttempt():void {
@@ -2167,7 +2167,7 @@ public class CampMakeWinions extends BaseContent
 			else addButtonDisabled(2, "T.S.Golem(20x)", "Req. Temporal Golems Restructuration (Ex) perk.");
 			if (player.mana < temporalGolemMakingCost()) addButtonDisabled(13, "Semi Temporal", "Require " + temporalGolemMakingCost() + " Mana.");
 			else if (flags[kFLAGS.TEMPORAL_GOLEMS_BAG] == 0) addButtonDisabled(13, "Semi Temporal", "Require to have at least 1 temporal golem.");
-			else addButton(13, "Semi Temporal", makeSemiTemporalStoneGolem).hint("Turn one of temporal golems into semi-temproal version that would crumble after set of time then after 1 attack.\n\nCost: 1 Golem Core, " + temporalGolemMakingCost() + " Mana");
+			else addButton(13, "Semi Temporal", makeSemiTemporalStoneGolem).hint("Turn one of temporal golems into semi-temporal version that would crumble after set of time then after 1 attack.\n\nCost: 1 Golem Core, " + temporalGolemMakingCost() + " Mana");
 			addButton(14, "Back", accessMakeWinionsMainMenu);
 		}
 		public function makeTemporalStoneGolem():void {
@@ -2211,7 +2211,7 @@ public class CampMakeWinions extends BaseContent
 				return;
 			}
 			else if (flags[kFLAGS.TEMPORAL_GOLEMS_BAG] > (maxTemporalGolemsBagSize() - 5)) {
-				outputText("You try to place your new golem into your bag, but it's already full. You groan, annoyed by your embarassing mistake.");
+				outputText("You try to place your new golem into your bag, but it's already full. You groan, annoyed by your embarrassing mistake.");
 				doNext(accessMakeWinionsMainMenu);
 				return;
 			}
@@ -4033,7 +4033,7 @@ public class CampMakeWinions extends BaseContent
 		public function chooseGigachadMagesElement():void {
 			clearOutput();
 			outputText("Which element your Gigachad Skeletal Mage would use?\n\n");
-			outputText("Curretly used element: ");
+			outputText("Currently used element: ");
 			if (player.perkv2(PerkLib.GigachadSkeletalMages) == 0) outputText(" Magic (no element)");
 			if (player.perkv2(PerkLib.GigachadSkeletalMages) == 1) outputText(" Fire");
 			if (player.perkv2(PerkLib.GigachadSkeletalMages) == 2) outputText(" Ice");

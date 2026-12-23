@@ -11,7 +11,7 @@ public class MatangoAttackSkill extends AbstractGeneral {
     public function MatangoAttackSkill() {
 		super(
             "Matango Attack",
-            "Attack the oppenent with your matango",
+            "Attack the opponent with your matango",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_PHYSICAL],

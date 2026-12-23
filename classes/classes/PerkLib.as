@@ -1178,8 +1178,8 @@ public class PerkLib
 				"Double all elemental ability damage and further double the efficiency of effect against enemies weak to your element.",
 				"You've chosen the 'Elemental Majesty' perk. Double all elemental ability damage and further double the efficiency of effect against enemies weak to your element.");
 		public static const CloudNumber9:PerkType = mk("Cloud Number 9", "Cloud Number 9",
-				"After taming ninth monster you're literaly on cloud number 9.",
-				"You've chosen the 'Cloud Number 9' perk. After taming ninth monster you're literaly on cloud number 9.");
+				"After taming ninth monster you're literally on cloud number 9.",
+				"You've chosen the 'Cloud Number 9' perk. After taming ninth monster you're literally on cloud number 9.");
 		public static const ThereIs10TypesOfTamedMonsters:PerkType = mk("There is 10 types of tamed monsters", "There is 10 types of tamed monsters",
 				"There is 10 types of tamed monsters: those that bend and those that don't.",
 				"You've chosen the 'There is 10 types of tamed monsters' perk. There is 10 types of tamed monsters: those that bend and those that don't.");
@@ -2199,7 +2199,7 @@ public class PerkLib
 				"I don't know how you worked without one, but now you have a furnace! Now take your upgraded armor proficiency while I get answers... (+5% phys/mag resistance)",
 				"You've chosen the 'Furnace' perk, increasing armor proficiency. (+5% phys/mag resistance)");
 		public static const Fusion:PerkType = mk("Fusion", "Fusion",
-				"Using your knowledge of alchemy and enhancement, you found a way to fuse two of the same item together, further enhacing transformative effects +2% alchemy/mutagen boost.",
+				"Using your knowledge of alchemy and enhancement, you found a way to fuse two of the same item together, further enhancing transformative effects +2% alchemy/mutagen boost.",
 				"You've chosen the 'Fusion' perk, number of possible effects of transformatives +2% alchemy/mutagen boost.");
 		public static const GigantGrip:PerkType = mk("Gigant's Grip", "Gigant's Grip",
 				"Gain an ability to wield large (melee or range) weapons and massive shields in one hand OR wield massive weapon using both hands. (+10% melee physical attacks multiplier)",
@@ -2375,7 +2375,7 @@ public class PerkLib
 				"Increase duration of enemy(ies) distraction by 2 turns.",
 				"You've chosen the 'Greater feint' perk. Increase duration of enemy(ies) distraction by 2 turns.");
 		public static const GreaterGiftOfLust:PerkType = mk("Greater Gift of Lust", "Greater Gift of Lust",
-				"You enhanced your Transference special second time to transfer 40% of your current arousal to your opponent at doubled fatigue cost compared to previous enhance (1,5x of orginal fatigue cost).",
+				"You enhanced your Transference special second time to transfer 40% of your current arousal to your opponent at doubled fatigue cost compared to previous enhance (1,5x of original fatigue cost).",
 				"You've chosen the 'Greater Gift of Lust' perk, enhancing the Transference special a second time to transfer 15% more lust to the enemy at increased fatigue cost.");
 		public static const GreaterHarvest:PerkType = mk("Greater harvest", "Greater harvest",
 				"A demon is now considered to carry 5 to 20 bones.",
@@ -2569,9 +2569,9 @@ public class PerkLib
 		public static const HiddenMomentum:PerkType = mk("Hidden Momentum", "Hidden Momentum",
 				"You've trained in using your speed to enhance power of your single large weapons swings.",
 				"You've chosen the 'Hidden Momentum' perk, allowing you to use your speed to enhance power of your attacks with single large weapons.");
-		public static const HighlyVenomousDiet:PerkType = mk("Highly Venomous Diet", "Higly Venomous Diet",
+		public static const HighlyVenomousDiet:PerkType = mk("Highly Venomous Diet", "Highly Venomous Diet",
 				"Increase venom/web recharge speed at cost of faster getting hungry. If reached max venom/web cap it will no longer cause faster hunger bar decay. (will have no effect if max venom/web is at 0)",
-				"You've chosen the 'Higly Venomous Diet' perk. Increase venom/web recharge speed at cost of faster getting hungry. If reached max venom/web cap it will no longer cause faster hunger bar decay. (will have no effect if max venom/web is at 0)");
+				"You've chosen the 'Highly Venomous Diet' perk. Increase venom/web recharge speed at cost of faster getting hungry. If reached max venom/web cap it will no longer cause faster hunger bar decay. (will have no effect if max venom/web is at 0)");
 		public static const HighVoltage:PerkType = mk("High Voltage", "High Voltage",
 				"Cumulative 40% damage increase for every subsequent lightning spell. Each turn without cast lightning spell lower damage by 40% down to normal (100%) damage. Maximum 5 stacks. (+15% spellpower bonus)",
 				"You've chosen the 'High Voltage' perk. Cumulative 40% damage increase for every subsequent lightning spell. Each turn without cast lightning spell lower damage by 40% down to normal (100%) damage. Maximum 5 stacks. (+15% spellpower bonus)");
@@ -3398,7 +3398,7 @@ public class PerkLib
 				"Add up to 1 to each stat per level and increase racial skill power by 50% but remove all chimerical disposition stat gains and degeneration as well lock you into a single race.",
 				"You've chosen the 'Racial Paragon' perk, choosing to specialize into a specific race and increasing racial skill power by 50%.");
 		public static const Rage:PerkType = mk("Rage", "Rage",
-				"Increasing the physical critical hit chance multiplier by up to 700% & crit dmg by up to 175% in berserk state that would reset after succesful crit attack. Adds Diehard effect up to 5% of max HP. (+10% melee physical attacks multiplier, 2x for being under berserk type state and another 2x when using large or massive weapon(s))",
+				"Increasing the physical critical hit chance multiplier by up to 700% & crit dmg by up to 175% in berserk state that would reset after successful crit attack. Adds Diehard effect up to 5% of max HP. (+10% melee physical attacks multiplier, 2x for being under berserk type state and another 2x when using large or massive weapon(s))",
 				"You've chosen the 'Rage' perk, increasing the physical critical hit chance multiplier by up to 700% & crit dmg by up to 175% in berserk state until next crit attack. Adds Diehard effect up to 5% of max HP. (+10% melee physical attacks multiplier, 2x for being under berserk type state and another 2x when using large or massive weapon(s))")
 				.withBuffs({'maxwrath_base':+2000});
 		public static const RagingInferno:PerkType = mk("Raging Inferno", "Raging Inferno",
@@ -3533,8 +3533,8 @@ public class PerkLib
 				"Increase max selfbuff max cap six times at the cost of using twice more mana to cast.",
 				"You've chosen the 'Selfbuffs Proficiency (Su)' perk. Increase max selfbuff max cap six times at the cost of using twice more mana to cast.");
 		public static const Sensual:PerkType = mk("Sensual", "Sensual",
-				"Lowering by ~40% the needed exp to level-up tease and +1 more tease exp after succes.",
-				"You've chosen the 'Sensual' perk, lowering by ~40% the needed exp to level-up tease and +1 more tease exp after succes.");
+				"Lowering by ~40% the needed exp to level-up tease and +1 more tease exp after success.",
+				"You've chosen the 'Sensual' perk, lowering by ~40% the needed exp to level-up tease and +1 more tease exp after success.");
 		public static const SexChampion:PerkType = mk("Sex Champion", "Sex Champion",
 				"You are the shining symbol of the sex industry, the beacon of hope for those aspiring in the industry. The sheer number of tricks and tips you have up your tease damage 15%.",
 				"You've chosen the 'Sex Champion' perk, gaining +15% tease dmg.");
@@ -3627,8 +3627,8 @@ public class PerkLib
 				"You've chosen the 'Soul Powered' perk, gaining +10% max Soulforce.")
 				.withBuffs({'maxsf_mult':+0.1});
 		public static const Spectre:PerkType = mk("Spectre", "Spectre",
-				"You have mastered dematerialization, so now you can use it to avoid incoming attacks (+10% to dodge chance) and slip from enemy grasp (you can try to possess during struggle, and even if not successfull you'll escape from constriction).",
-				"You've chosen the 'Spectre' perk. You have mastered dematerialization, so now you can use it to avoid incoming attacks (+10% to dodge chance) and slip from enemy grasp (you can try to possess during struggle, and even if not successfull you'll escape from constriction).");
+				"You have mastered dematerialization, so now you can use it to avoid incoming attacks (+10% to dodge chance) and slip from enemy grasp (you can try to possess during struggle, and even if not successful you'll escape from constriction).",
+				"You've chosen the 'Spectre' perk. You have mastered dematerialization, so now you can use it to avoid incoming attacks (+10% to dodge chance) and slip from enemy grasp (you can try to possess during struggle, and even if not successful you'll escape from constriction).");
 		public static const SpeedDemon:PerkType = mk("Speed Demon", "Speed Demon",
 				"Add speed-based scaling of melee attacks when using smaller than large weapon(s).",
 				"You've chosen the 'Speed Demon' perk, allowing you to use your speed when attacking with smaller than large melee weapons.");
@@ -3759,8 +3759,8 @@ public class PerkLib
 				"You've chosen the 'Superior Tranquilness' perk. Thanks to your superior anger management training, your maximum wrath has been increased by 1250!</b>")
 				.withBuffs({'maxwrath_base':+1250});
 		public static const SuperSensual:PerkType = mk("Super Sensual", "Super Sensual",
-				"Lowering by another ~40% the needed exp to level-up tease, increasing max tease lvl cap to 70 (grows with XP levels), increasing a bit lust dmg when tease chance is above 100% (each 1% above 100% increase lust dmg by ~2%) and +2 more tease exp after succes.",
-				"You've chosen the 'Super Sensual' perk, lowering by another ~33% needed exp to level-up tease, increasing max tease lvl cap to 70 (grows with XP levels), increasing a bit lust dmg when tease chance is above 100% and +2 more tease exp after succes.");
+				"Lowering by another ~40% the needed exp to level-up tease, increasing max tease lvl cap to 70 (grows with XP levels), increasing a bit lust dmg when tease chance is above 100% (each 1% above 100% increase lust dmg by ~2%) and +2 more tease exp after success.",
+				"You've chosen the 'Super Sensual' perk, lowering by another ~33% needed exp to level-up tease, increasing max tease lvl cap to 70 (grows with XP levels), increasing a bit lust dmg when tease chance is above 100% and +2 more tease exp after success.");
 		public static const Surgeon:PerkType = mk("Surgeon", "Surgeon",
 				"You saved many lives while working, and thus have an intimate knowledge of how your body works, knowing exactly what to do in any situation. This helps you take care of yourself, and increases health regen.",
 				"You've chosen the 'Surgeon' perk, increasing HP gains by 20%.");
@@ -4897,7 +4897,7 @@ public class PerkLib
 		public static const LycanthropyDormant:PerkType = mk("Dormant Lycanthropy", "Dormant Lycanthropy",
 				"You sometimes hear echoes of the call of the moon. If you were more of a werewolf you likely would feel its pull again. A lycanthrope is never truly cured.");
 		public static const Vulpesthropy:PerkType = mk("Vulpesthropy", "Vulpesthropy",
-				"Your strength and urges are directly tied to the cycle of the moon. Furthermore, your skin is more resistant to magical damage and you can naturaly absorb ambient soulforce. (+1%)");
+				"Your strength and urges are directly tied to the cycle of the moon. Furthermore, your skin is more resistant to magical damage and you can naturally absorb ambient soulforce. (+1%)");
 		public static const VulpesthropyDormant:PerkType = mk("Dormant Vulpesthropy", "Dormant Vulpesthropy",
 				"You sometimes hear echoes of the call of the moon. If you were more of a werefox you likely would feel its pull again.");
 		public static const Selachimorphanthropy:PerkType = mk("Selachimorphanthropy", "Selachimorphanthropy",
@@ -4909,7 +4909,7 @@ public class PerkLib
 		public static const AraneathropyDormant:PerkType = mk("Dormant Araneathropy", "Dormant Araneathropy",
 				"You sometimes hear echoes of the call of the moon. If you were more of a werespider you likely would feel its pull again. An araneathrope is never truly cured.");
 		public static const LactaBovineImmunity:PerkType = mk("Lacta Bovine Immunity", "Lacta Bovine Immunity",
-				"You are seldom immune to all the dangerous effect of minotaur cum but you are also naturaly addicted to it.");
+				"You are seldom immune to all the dangerous effect of minotaur cum but you are also naturally addicted to it.");
 		public static const LightningAffinity:PerkType = mk("Lightning Affinity", "Lightning Affinity",
 				"Increase all damage dealt with lightning spells by 100% and reduce lightning damage taken by 50%.");
 		public static const LightningClaw:PerkType = mk("Lightning claw", "Lightning claw",
@@ -4960,7 +4960,7 @@ public class PerkLib
 		public static const Nightshade:PerkType = mk("Nightshade", "Nightshade",
 				"Raise min corruption by 20% permanently +50% tease damage. Pollen now erodes lust resistance by 5% per round. Your alraune abilities are now considered Dark Elements and your vine attack delivers extra dark damage.");
 		public static const NinetailsKitsuneOfBalance:PerkType = mk("Nine-tails Kitsune of Balance", "Nine-tails Kitsune of Balance",
-				"The mystical energy of the nine-tails surges through you, filling you with phenomenal cosmic power!  You tread the narrow path between corruption and true enlightment maintaining a balance that allows you to fuse both sides powers.",null,true);
+				"The mystical energy of the nine-tails surges through you, filling you with phenomenal cosmic power!  You tread the narrow path between corruption and true enlightenment maintaining a balance that allows you to fuse both sides powers.",null,true);
 		public static const OneWiththeForest:OneWithTheForest = new OneWithTheForest();
 		public static const Omnicaster:PerkType = mk("Omnicaster", "Omnicaster",
 				"Your magic power is as manyfold as the number of your eyes. Deal less individual damage but cast multiple spells at the same time.");
@@ -5026,7 +5026,7 @@ public class PerkLib
 		public static const TechOverdrive:PerkType = mk("Tech Overdrive", "Tech Overdrive",
 				"Empower your technological equipment, causing it to deal increased damage but weaken your defenses as a result.");
 		public static const Telekinesis:PerkType = mk("Telekinesis", "Telekinesis",
-				"You have the power to wield and throw objects with your mind alone. Gain a bonus to damage based on intelligence when using various -kinesis specials, using thrown weapons and aquire additional attacks based on character level.");
+				"You have the power to wield and throw objects with your mind alone. Gain a bonus to damage based on intelligence when using various -kinesis specials, using thrown weapons and acquire additional attacks based on character level.");
 		public static const ThickSkin:PerkType = mk("Thick Skin", "Thick Skin",
 				"Toughens your dermis to provide 2 points of armor and magic resistance.");
 		public static const TitanicMight:PerkType = mk("Titan might", "Titan might",
@@ -5149,7 +5149,7 @@ public class PerkLib
 		public static const CentaurHunterStyleWindReader:PerkType = mk("Centaur hunter style: Wind Reader", "Centaur hunter style: Wind Reader",
 				"As a centaur, your Archery gains a half wisdom modifier to damage.");
 		public static const ChallengingShoutMastered:PerkType = mk("Challenging Shout (Mastered)", "Challenging Shout (Mastered)",
-				"You can now use the ability Warrior Shout! Can be used at any turn but amount of gained wrath would depend how long it was used since last time during combat. (4% per turn up to 60% after 15 turns - first use in combat giving 60%) Also allow to automaticaly use weakened version at the combat round end if wrath is below 750.");
+				"You can now use the ability Warrior Shout! Can be used at any turn but amount of gained wrath would depend how long it was used since last time during combat. (4% per turn up to 60% after 15 turns - first use in combat giving 60%) Also allow to automatically use weakened version at the combat round end if wrath is below 750.");
 		public static const Circuit:PerkType = mk("Circuit", "Circuit",
 				"Your body is immune to all damaging status effects, but is weak to Electricity and Acid.");
 		public static const CommandingTone:PerkType = mk("Commanding Tone", "Commanding Tone",
@@ -5590,7 +5590,7 @@ public class PerkLib
 				"Mana recovery increased by (0,1% * core int value) of max mana. When using Wait or Defend move mana recovery doubled. (+10% to OverMax Mana)");
 		public static const GreySageWisdom:PerkType = mk("Grey Sage Wisdom", "Grey Sage Wisdom",
 				"Gain Grey Sage Wisdom. Increase damage reduction against spells by 20%. (+10% to OverMax Mana/Base WIS Cap)");
-		public static const HiddenJobSwordImmortal:PerkType = mk("Hidden Job: Sword Immortal", "Job ( Hiden ): Sword Immortal",
+		public static const HiddenJobSwordImmortal:PerkType = mk("Hidden Job: Sword Immortal", "Job ( Hidden ): Sword Immortal",
 				"You began your journey as beginner Sword Immortal. (+5% of OverMax Wrath / Fatigue / Soulforce)");
 		public static const DeityJobMunchkin:PerkType = mk("Deity Job: Munchkin", "Job ( Deity ): Munchkin",
 				"You're Munchkin, an ultimate being that possess a god-like body and powers. (+20% max HP/Lust/Wrath, +10% max SF/Mana/Fatigue, increase limit of negative HP equal to all stats (aside of corruption) added up)")
@@ -5641,7 +5641,7 @@ public class PerkLib
 		public static const Acid:PerkType = mk("Acid", "Acid", "");
 		public static const AcidNature:PerkType = mk("Acid Nature", "Acid Nature", "");
 		public static const AcidVulnerability:PerkType = mk("Acid Vulnerability", "Acid Vulnerability", "");//NYU
-		public static const AlwaysSuccesfullRunaway:PerkType = mk("Always Succesfull Runaway", "Always Succesfull Runaway", "");
+		public static const AlwaysSuccesfullRunaway:PerkType = mk("Always Succesfull Runaway", "Always Successful Runaway", "");
 		public static const DarknessNature:PerkType = mk("Darkness Nature", "Darkness Nature", "");
 		public static const DarknessVulnerability:PerkType = mk("Darkness Vulnerability", "Darkness Vulnerability", "");
 		public static const DieHardHP:PerkType = mk("DieHard HP", "DieHard HP", "");

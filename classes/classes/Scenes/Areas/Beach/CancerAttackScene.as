@@ -51,7 +51,7 @@ public class CancerAttackScene extends BaseContent
 						"<i>\"Damn It… had to be a slime… not worth the effort.\"</i>\n\n" +
 						"[monster His] flat tone and somewhat blank stare couldn’t make this sentence sound more boring. " +
 						"The cancer simply digs back in its hole out of your reach. A victory is a victory though and in its haste to escape the crab person left gems on the ground" +
-						" wich you hastily take before leaving. That and you do gain the experience that crabs aren’t fans of things with a fluid body.");
+						" which you hastily take before leaving. That and you do gain the experience that crabs aren’t fans of things with a fluid body.");
 				doNext(camp.returnToCampUseOneHour);
 			} else {
 				outputText("As you explore the beach you begin to feel the sand rumble under your feet… just what the hell is going on?\n\n" +
@@ -152,7 +152,7 @@ public class CancerAttackScene extends BaseContent
                         outputText("You gently begin to insert your hardening cock inside the girl bubbling mess making her gasp in delight, her pussy squeezing your cock like a vice. " +
                                 "She thankfully controls her pincers and pussy well enough not to squeeze you to death while in the middle of a mating session something you are very relieved off. " +
                                 "Aware that staying immobile could spell something very bad for you you proceed to methodically fuck her bubbling hole something she rewards by weakening the death grip of her claw on you merely holding you in place now. " +
-                                "Her cunt gushes everytime you insert yourself in her, and to be honest, you have begun to enjoy yourself as well despite your predicament.\n\n" +
+                                "Her cunt gushes every time you insert yourself in her, and to be honest, you have begun to enjoy yourself as well despite your predicament.\n\n" +
                                 "<i>\"Ahhh… cumming…\"</i>\n\n" +
                                 "Unsurprisingly even her orgasmic expression is barely different from her normal pleasured one but you can feel in her bodily movement and the massive bubbling splash on your bottom half that she's enjoying herself. " +
                                 "Your penis also does achieve orgasm, your cum mixing in with her foam as you fertilize her hole thoroughly, though your own moan was way louder than hers. " +

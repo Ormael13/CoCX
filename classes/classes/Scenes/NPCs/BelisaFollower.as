@@ -392,7 +392,7 @@ public class BelisaFollower extends NPCAwareContent implements SaveableState
 		if (BelisaAffectionMeter >= 50) {
 			if (BelisaInCamp) {
 				if (LilyFollower.LilyFollowerState || TyrantiaFollower.isLover()) addButton(3, "Family", BelisaTalkHerFamily);
-				else addButtonDisabled(3, "Family", "Not avialable until you find one of her sisters.");
+				else addButtonDisabled(3, "Family", "Not available until you find one of her sisters.");
 			}
 			else addButton(3, "Family", BelisaTalkHerFamily);
 		}
@@ -807,7 +807,7 @@ public class BelisaFollower extends NPCAwareContent implements SaveableState
 					HolyBand7Cap += 1;
 					break;
 				default:
-					outputText("You have encounterd a BUG and i not mean drider-bug but just... BUG. Report to Ormael/Aimozg this (not at all drider) BUG.");
+					outputText("You have encountered a BUG and i not mean drider-bug but just... BUG. Report to Ormael/Aimozg this (not at all drider) BUG.");
 			}
 			player.gems -= cost;
 			outputText("Belisa nods, looking seriously down at you. “This might sting a bit. The band will take a second or so to acclimate to your energies.” As she says that, she flattens the band against your [skin]");
@@ -844,7 +844,7 @@ public class BelisaFollower extends NPCAwareContent implements SaveableState
 				HolyBand7Cap += 1;
 				break;
 			default:
-				outputText("You have encounterd a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
+				outputText("You have encountered a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
 		}
 		player.gems -= cost;
 		statScreenRefresh();
@@ -870,7 +870,7 @@ public class BelisaFollower extends NPCAwareContent implements SaveableState
 	}
 	private function BelisaHolyBandsManagment():void {
 		clearOutput();
-		outputText("<b>Holy Bands Managment Menu</b>\n\n");
+		outputText("<b>Holy Bands Management Menu</b>\n\n");
 		outputText("Current equipped Holy Bands / Max limit: "+BelisaHolyBandsManagmentCurrent()+"/"+BelisaHolyBandsManagmentCap()+"\n\n");
 		outputText("Crimson Holy Band (Equipped/Bought/Limit): "+HolyBand1+"/"+HolyBand1Cap+"/3\n");
 		outputText("Pink Holy Band (Equipped/Bought/Limit): "+HolyBand2+"/"+HolyBand2Cap+"/3\n");

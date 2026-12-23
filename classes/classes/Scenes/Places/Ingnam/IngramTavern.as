@@ -91,7 +91,7 @@ public class IngramTavern extends BaseContent implements SaveableState {
 		if (!player.hasStatusEffect(StatusEffects.ChainOfFate)) {
 			if (time.hours == 17) {
 				if (player.blockingBodyTransformations()) addButtonDisabled(4, "Sollertia Rex", "Can't have any effect that block body transformations.");
-				else addButton(4, "Sollertia Rex", meetTotalyNotAizen).hint("Talking with him will have PERNAMENT consequences after going throu portal.");
+				else addButton(4, "Sollertia Rex", meetTotalyNotAizen).hint("Talking with him will have PERNAMENT consequences after going through portal.");
 			}
 			else addButtonDisabled(4, "???", "Come to Tavern at 5 pm.");
 		}

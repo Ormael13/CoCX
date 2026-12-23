@@ -106,7 +106,7 @@ public class SceneHunter extends BaseContent {
         outputText("\n- Nightmare: The encounter can be postponed. It'll probably be annoying though..");
         outputText("\n- Benoit: can be feminized even after having sex with. The talk should start automatically when PC has a vagina & Benoit's affection is higher than 40.");
         outputText("\n- Benoite ('Femoit'): when impregnating her, you can select the size of the resultant clutch.");
-        outputText("\n- Imps - 'regular' imp menu now accesible from imp lord/overlord menu.");
+        outputText("\n- Imps - 'regular' imp menu now accessible from imp lord/overlord menu.");
         outputText("\n- Whitney - can switch between sub and dom and reset oral training stages.");
         outputText("\n- Lottie - allows to repeat one-time min/max scenes, unlocking more sex options. Also removes the conditions from repeating scenes in her sex menu.");
         outputText("\n- Izma(el) - enables the options to turn Izma into Izmael or remove her dick <b>after</b> reverting her from bro state.");

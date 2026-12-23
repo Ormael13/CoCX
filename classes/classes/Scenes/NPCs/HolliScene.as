@@ -116,7 +116,7 @@ public function holliCampMenu(output:Boolean = true):void {
 			.disableIf(player.lust < 33, "Not aroused enough!")
 			.disableIf(player.countCocksWithType(CockTypesEnum.TENTACLE) >= 10, "Req. 10 tentacle cocks!");
 	addButton(3, "TentacleDuel", alrauneExtraSceneWithHollicyntiaTentacleDuel)
-		.hint("There's no way you won't end up getting pluged in all of your holes from this.")
+		.hint("There's no way you won't end up getting plugged in all of your holes from this.")
 		.disableIf(player.lust < 33, "Not aroused enough!")
 		.disableIf(!player.isAlraune(), "Req. to be an alraune!");
 	addButton(5,"Drink Sap", haveAMapleSyrupSnack);

@@ -20,7 +20,7 @@ import classes.internals.ChainedDrop;
 		public function beeGuardsStinger():void {
 			outputText("One of the guards strikes through your defenses, trying to burrow her stinger in. ");
 			//Miss:
-			if (rand(20) + 1 + player.spe / 20 > 17) outputText("Luckly it missed you.");
+			if (rand(20) + 1 + player.spe / 20 > 17) outputText("Luckily it missed you.");
 			//Hit:
 			else {
 				outputText("The arousal and pleasure spike from the aphrodisiac in the sting leaves you stunned.");

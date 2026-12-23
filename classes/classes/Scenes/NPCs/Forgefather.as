@@ -211,7 +211,7 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 		
 		public function notNow():void {
 			outputText("You decide, maybe you should just go back the way you came.\nYou turn around and begin walking out of the mine.\n\n");
-			outputText("\"<i>Fine then, if you finnaly decide to talk, you know where I'll be.</i>\"");
+			outputText("\"<i>Fine then, if you finally decide to talk, you know where I'll be.</i>\"");
 			endEncounter();
 		}
 		
@@ -475,7 +475,7 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 			outputText("\"<i>Later, as we worked with the first volunteers, we learned that some materials" +
 					" could enhance your abilities:</i>\"\n\n");
 			outputText("\"<i>From our stalwart Knights we found that Granite, like that found in the" +
-					" Ashlands, could greatly enhance their defences, as well as slighlty improve their" +
+					" Ashlands, could greatly enhance their defences, as well as slightly improve their" +
 					" damage capability.</i>\"\n");
 			outputText("\"<i>From our ferocious Bezerkers we found that Ebony, like that found in the Caves," +
 					" could greatly increase their damage potential, as well as increasing their speed.</i>\"\n");
@@ -528,7 +528,7 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 					" carving ritualistic channels into your form.</i>\"\n\"<i>While at first the channels coincided" +
 					" with" +
 					" the designs we gave the form, we noticed that as the gargoyles developed, the designs came" +
-					" to mimic that of their patron Deity. As well, these desgins had what we could only consider" +
+					" to mimic that of their patron Deity. As well, these designs had what we could only consider" +
 					" to be personalised touches, perhaps coming from the soul of the gargoyle.</i>\"\n\n");
 			outputText("\"<i>These channels would then be filled in with a chosen gemstone.</i>\"");
 			addButton(0, "Back", workshopMainMenu);
@@ -572,7 +572,7 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 			outputText("As you head towards the Forge-Father, he turns to you with a look like he has the same" +
 					" thought as you, 'What's next?'.\n\n");
 			outputText("\"<i>Well now, you look like you've made quite a fine form for yourself. Far from" +
-					" the old stone body you had wehn we first met.</i>\"\n");
+					" the old stone body you had when we first met.</i>\"\n");
 			outputText("\"<i>I bet you're wondering, whats next? Well in times past, before the demons and" +
 					" the subsequent loss of the High-Priests, there was one last step one of your kind would" +
 					" take.</i>\"\n");
@@ -615,9 +615,9 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 			menu();
 			var hasChannelMats:Boolean = (player.hasItem(consumables.GODMEAD, 1) && player.hasItem(consumables.S_WATER, 2) && player.hasItem(consumables.SHEEPMK, 2) && player.hasItem(consumables.ECTOPLS, 1));
 			var hasPolishingMats:Boolean = (player.hasItem(consumables.ROUGHLN, 3) && player.hasItem(consumables.COAL___, 2) && player.hasItem(consumables.IRONWEED, 1) && player.hasItem(consumables.LIGHTOL, 1));
-			outputText("You need 200 of the material to tranistion from raw to rough.\n");
-			outputText("You need 300 of the material to tranistion from rough to smooth.\n");
-			outputText("To have channels carved into your form, you need 2 Spring Waters, 2 Sheep's Milk, 1 Ectoplasm, and a pint of God's Mead to perpare the channels.\n");
+			outputText("You need 200 of the material to transition from raw to rough.\n");
+			outputText("You need 300 of the material to transition from rough to smooth.\n");
+			outputText("To have channels carved into your form, you need 2 Spring Waters, 2 Sheep's Milk, 1 Ectoplasm, and a pint of God's Mead to prepare the channels.\n");
 			outputText("Finally, to polish your form, you need 3 Rough Lotions, 2 pieces of Coal, 1 Iron Weed and 1" +
 					" Light Oil to be polished into your body,\nmoudling your power and greatly increasing it.\n\n");
 			outputText("Materials:\n");
@@ -907,8 +907,8 @@ public class Forgefather extends NPCAwareContent implements SaveableState	{
 		public function blingBody():void{
 			clearOutput();
 			menu();
-			outputText("To have gems placed, you need 10 of the respective decroation gem.\n\n");
-			outputText("To have gems replaced, you need 2000 gems, plus 15 of the replacement decroation gem");
+			outputText("To have gems placed, you need 10 of the respective decoration gem.\n\n");
+			outputText("To have gems replaced, you need 2000 gems, plus 15 of the replacement decoration gem");
 			if (gem == "amethyst"){
 				addButtonDisabled(0, "Amythyst", "Your gems are already Amethyst.");
 			}

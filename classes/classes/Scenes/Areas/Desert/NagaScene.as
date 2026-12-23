@@ -363,7 +363,7 @@ private function victoryFemale_taur():void {
         outputText(" slumping to the sandy earth, her desires fulfilled. She looks up at you meekly, her eyes showing a sort of gratitude that words might never be able to describe. She turns her back, and slithers slowly away, a trail of her love juices tracing her path through the sand.\n\n");
     }
     else {
-        outputText("No matter how hard you try, you can't think of a way to make this work.  You give up for now, disatisfied.\n\n");
+        outputText("No matter how hard you try, you can't think of a way to make this work.  You give up for now, dissatisfied.\n\n");
         sceneHunter.print("Try to win by lust, you brute :)");
     }
     //
@@ -1201,7 +1201,7 @@ private function beePositANagaPlease():void {
 	else outputText("\n\nReluctantly kissing her back, if only because it makes your egg-spout throb,");
     outputText(" you relax against her, two bodies twined into one passionate shape.  The " + gorgonOrNaga);
 	outputText("'s tail circles one of your [legs] and your abdomen affectionately, and your ovipositor suddenly thickens, stretched a bit wider at the base as your first egg drops into the chute.  The scaly seductress wiggles a little at this, but her sultry gaze leaves no doubt as to her enjoyment of it.  You flex muscles you don't truly understand and force another egg in behind the first... and a third... and a fourth.");
-    outputText("\n\nPOP!  The first egg exits your tubular psuedo-wang with a gush of honey to lubricate its passage, and like magic, it wicks away into the " + gorgonOrNaga);
+    outputText("\n\nPOP!  The first egg exits your tubular pseudo-wang with a gush of honey to lubricate its passage, and like magic, it wicks away into the " + gorgonOrNaga);
 	outputText("'s body, beyond your feeling.  The snake's eyelashes flutter crazily, and her fingernails dig into your " + player.skinFurScales() + " brutally hard.  You find it difficult to notice any pain from it though; any discomfort is easily blunted by the pleasure of thick eggs sliding through your organ.  There really is no way to compare it to anything else - you have a tight cunt wrapped around your shaft, like a cock, but you also have hard objects sliding through your interior passage, like a vagina.  You can feel all of this along with the gentle stretching of your tube as each round orb squeezes out, accompanied by spurts of honey.  The alternately building and releasing tension repeats over and over, like a half-dozen tiny orgasms.  It is divine.");
     outputText("\n\nYour body, reacting to the mounting pleasure, begins to squeeze and push your remaining eggs out rapid fire.  The muscles you flexed to start the action seem entirely out of your control now, contracting crazily to fill your tube with heavy thickness.  Pressure builds up, and you try to relax, but you wind up arching your back and groping the " + gorgonOrNaga);
     outputText("'s tits, crying out with orgasmic bliss.  Your prong twists and wiggles inside your partner, and then, with a triumphant pulsation, it opens wide, spraying out a string of eggs and honey with such rapidity that your eyes roll back and your [hips] begin to shake.  Splort, squish, splort!  Over and over, your body squirts eggs into the equally orgasming " + gorgonOrNaga);

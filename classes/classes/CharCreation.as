@@ -1761,7 +1761,7 @@ import classes.Scenes.Combat.CombatAbility;
 					outputText("You spent some time as an alchemist's assistant, and alchemical items always seem to be more reactive in your hands.  Is this your history?");
 					break;
 				case PerkLib.HistoryCultivator:
-					outputText("You spent much of your time cultivating your soul, reaching the point where you successfully took the first step towards spiritual enlightment, as well as attaining an uncanny purity of soulforce. You will start with Soul Cultivator perk & Cultivation Manual: Duality. Your max soulforce will be roughly 10% higher. Is this your history?");
+					outputText("You spent much of your time cultivating your soul, reaching the point where you successfully took the first step towards spiritual enlightenment, as well as attaining an uncanny purity of soulforce. You will start with Soul Cultivator perk & Cultivation Manual: Duality. Your max soulforce will be roughly 10% higher. Is this your history?");
 					break;
 				case PerkLib.HistoryFeral:
 					outputText("You were abandoned as a child in the wild. Adopted into a pack of wolves, you quickly learned to survive. You will start with Job: Beast Warrior perk.  Is this your history?");
@@ -1984,14 +1984,14 @@ import classes.Scenes.Combat.CombatAbility;
 		}
 		private function toggleForHardcoreOn():void {
 			clearOutput();
-			outputText("You have chosen to have Hardcore I Modifier pernamently enabled.");
+			outputText("You have chosen to have Hardcore I Modifier permanently enabled.");
 			flags[kFLAGS.HARDCORE_MODE] = 1;
 			setTheFuckingDifficultyForFuckingGood();
 			doNext(chooseGameModes);
 		}
 		private function toggleForHardcoreOff():void {
 			clearOutput();
-			outputText("You have chosen to have Hardcore II Modifier pernamently enabled.");
+			outputText("You have chosen to have Hardcore II Modifier permanently enabled.");
 			flags[kFLAGS.HARDCORE_MODE] = 2;
 			setTheFuckingDifficultyForFuckingGood();
 			doNext(chooseGameModes);
@@ -2117,17 +2117,17 @@ import classes.Scenes.Combat.CombatAbility;
 			chooseGameModesDesc();
 			menu();
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 0) addButton(0, "PrimaryDiff(0)", toggleForPrimaryDiffultyModifier, 0);
-			else addButtonDisabled(0, "PrimaryDiff(0)", "Currently choosen option.");
+			else addButtonDisabled(0, "PrimaryDiff(0)", "Currently chosen option.");
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 1) addButton(1, "PrimaryDiff(1)", toggleForPrimaryDiffultyModifier, 1);
-			else addButtonDisabled(1, "PrimaryDiff(1)", "Currently choosen option.");
+			else addButtonDisabled(1, "PrimaryDiff(1)", "Currently chosen option.");
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 2) addButton(2, "PrimaryDiff(2)", toggleForPrimaryDiffultyModifier, 2);
-			else addButtonDisabled(2, "PrimaryDiff(2)", "Currently choosen option.");
+			else addButtonDisabled(2, "PrimaryDiff(2)", "Currently chosen option.");
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 3) addButton(3, "PrimaryDiff(3)", toggleForPrimaryDiffultyModifier, 3);
-			else addButtonDisabled(3, "PrimaryDiff(3)", "Currently choosen option.");
+			else addButtonDisabled(3, "PrimaryDiff(3)", "Currently chosen option.");
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 4) addButton(4, "PrimaryDiff(4)", toggleForPrimaryDiffultyModifier, 4);
-			else addButtonDisabled(4, "PrimaryDiff(4)", "Currently choosen option.");
+			else addButtonDisabled(4, "PrimaryDiff(4)", "Currently chosen option.");
 			if (flags[kFLAGS.PRIMARY_DIFFICULTY] != 5) addButton(5, "PrimaryDiff(5)", toggleForPrimaryDiffultyModifier, 5);
-			else addButtonDisabled(5, "PrimaryDiff(5)", "Currently choosen option.");
+			else addButtonDisabled(5, "PrimaryDiff(5)", "Currently chosen option.");
 			addButton(14, "Back", chooseGameModes);
 		}
 		private function chooseGameModes2():void {
@@ -2135,19 +2135,19 @@ import classes.Scenes.Combat.CombatAbility;
 			chooseGameModesDesc();
 			menu();
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 0) addButton(0, "SecondaryStat(0)", toggleForSecondaryStatsModifier, 0);
-			else addButtonDisabled(0, "SecondaryStat(0)", "Currently choosen option.");
+			else addButtonDisabled(0, "SecondaryStat(0)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 1) addButton(1, "SecondaryStat(1)", toggleForSecondaryStatsModifier, 1);
-			else addButtonDisabled(1, "SecondaryStat(1)", "Currently choosen option.");
+			else addButtonDisabled(1, "SecondaryStat(1)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 2) addButton(2, "SecondaryStat(2)", toggleForSecondaryStatsModifier, 2);
-			else addButtonDisabled(2, "SecondaryStat(2)", "Currently choosen option.");
+			else addButtonDisabled(2, "SecondaryStat(2)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 3) addButton(3, "SecondaryStat(3)", toggleForSecondaryStatsModifier, 3);
-			else addButtonDisabled(3, "SecondaryStat(3)", "Currently choosen option.");
+			else addButtonDisabled(3, "SecondaryStat(3)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 4) addButton(4, "SecondaryStat(4)", toggleForSecondaryStatsModifier, 4);
-			else addButtonDisabled(4, "SecondaryStat(4)", "Currently choosen option.");
+			else addButtonDisabled(4, "SecondaryStat(4)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 5) addButton(5, "SecondaryStat(5)", toggleForSecondaryStatsModifier, 5);
-			else addButtonDisabled(5, "SecondaryStat(5)", "Currently choosen option.");
+			else addButtonDisabled(5, "SecondaryStat(5)", "Currently chosen option.");
 			if (flags[kFLAGS.SECONDARY_STATS_SCALING] != 6) addButton(6, "SecondaryStat(6)", toggleForSecondaryStatsModifier, 6);
-			else addButtonDisabled(6, "SecondaryStat(6)", "Currently choosen option.");
+			else addButtonDisabled(6, "SecondaryStat(6)", "Currently chosen option.");
 			addButton(14, "Back", chooseGameModes);
 		}
 		private function chooseGameModes3():void {
@@ -2155,15 +2155,15 @@ import classes.Scenes.Combat.CombatAbility;
 			chooseGameModesDesc();
 			menu();
 			if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 0) addButton(0, "Normal", toggleForBossesModifier, 0);
-			else addButtonDisabled(0, "Normal", "Currently choosen option.");
+			else addButtonDisabled(0, "Normal", "Currently chosen option.");
 			if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 1) addButton(1, "Fantasy", toggleForBossesModifier, 1);
-			else addButtonDisabled(1, "Fantasy", "Currently choosen option.");
+			else addButtonDisabled(1, "Fantasy", "Currently chosen option.");
 			if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 2) addButton(2, "Torment", toggleForBossesModifier, 2);
-			else addButtonDisabled(2, "Torment", "Currently choosen option.");
+			else addButtonDisabled(2, "Torment", "Currently chosen option.");
 			if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 3) addButton(3, "Infernium", toggleForBossesModifier, 3);
-			else addButtonDisabled(3, "Infernium", "Currently choosen option.");
+			else addButtonDisabled(3, "Infernium", "Currently chosen option.");
 			if (flags[kFLAGS.BOSS_CHAMPION_ELITE_SCALING] != 4) addButton(4, "Hell", toggleForBossesModifier, 4);
-			else addButtonDisabled(4, "Hell", "Currently choosen option.");
+			else addButtonDisabled(4, "Hell", "Currently chosen option.");
 			addButton(14, "Back", chooseGameModes);
 		}
 
@@ -2644,7 +2644,7 @@ import classes.Scenes.Combat.CombatAbility;
 
 		private function darkAscensionSpecificPerkSelection(page:int = 1):void {
 			clearOutput();
-			outputText("For the price of ten points, you can make certain spells permanent and they will carry over in future ascensions. In addition, they can be used even if you don't have access to the specifc category spells yet.");
+			outputText("For the price of ten points, you can make certain spells permanent and they will carry over in future ascensions. In addition, they can be used even if you don't have access to the specific category spells yet.");
 			outputText("\n\nAscension Perk Points: " + player.ascensionPerkPoints);
 			menu();
 			var limitReached:String = "Limit Reached";
@@ -3586,7 +3586,7 @@ import classes.Scenes.Combat.CombatAbility;
 
 		private function acensionPermSpellMenu(page:int = 1):void {
 			clearOutput();
-			outputText("For the price of ten points, you can make certain spells permanent and they will carry over in future ascensions. In addition, they can be used even if you don't have access to the specifc category spells yet.");
+			outputText("For the price of ten points, you can make certain spells permanent and they will carry over in future ascensions. In addition, they can be used even if you don't have access to the specific category spells yet.");
 			outputText("\n\nAscension Perk Points: " + player.ascensionPerkPoints);
 			menu();
 			if (page == 1) {

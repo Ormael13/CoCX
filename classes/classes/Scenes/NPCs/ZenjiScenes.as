@@ -191,17 +191,17 @@ public class ZenjiScenes extends NPCAwareContent implements SaveableState
 
 		public function part1TrollEncounterFightZenjiDefeatedHuntHim():void {
 			if (player.spe < 180 && player.wis < 180) {
-				outputText("You chase after the troll, unwilling to let your prey elude you. Afterall, what’s the point in a little combat if you can’t claim your spoils by slaying your foe?\n\n");
+				outputText("You chase after the troll, unwilling to let your prey elude you. After all, what’s the point in a little combat if you can’t claim your spoils by slaying your foe?\n\n");
 				outputText("You attempt to track him by the strong scent you remember him giving off, following the trail through the dense swamp, past the thicket of bog flora. After several minutes you decide to give up, he’s long gone, much too fast for you to catch up to. You head home, after wasting your time.\n\n");
 				cleanupAfterCombat();
 			}
 			else {
-				outputText("You chase after the troll, unwilling to let your prey elude you. Afterall, what’s the point in a little combat if you can’t claim your prize by slaying your foe?\n\n");
+				outputText("You chase after the troll, unwilling to let your prey elude you. After all, what’s the point in a little combat if you can’t claim your prize by slaying your foe?\n\n");
 				outputText("You attempt to track him by the strong scent you remember him giving off, following the trail through the dense swamp, past the thicket of bog flora. After several minutes you notice that the scent is starting to grow stronger, and the markings of disturbed and displaced life as well as objects become more apparent. He is close, your prize is nigh.\n\n");
 				outputText("You see the troll tending to his wounds atop a tree, almost completely recovered from the last ordeal. His ears twitch as he turns to look at you.\n\n");
 				outputText("He says nothing as he peers toward you, eyeing you carefully, sensing the danger he’s in. He didn’t actually think he’d be able to escape you, did he?\n\n");
 				outputText("A minute passes before he breaks the silence, \"<i>Come to finish me off?</i>\" he asks with a growl.\n\n");
-				outputText("You adopt a fighting stance, that was your intention afterall.\n\n");
+				outputText("You adopt a fighting stance, that was your intention after all.\n\n");
 				outputText("\"<i>I shoulda just killed you last time we met, I guess I was still blinded by my past, running away from my problems... I won’t hesitate.</i>\"\n\n");
 				cleanupAfterCombat(part1TrollEncounterFightZenjiDefeatedHuntHim2);
 			}
@@ -2601,7 +2601,7 @@ public class ZenjiScenes extends NPCAwareContent implements SaveableState
 			}
 			else {
 				if (flags[kFLAGS.PLAYER_COMPANION_1] == "Zenji") addButton(5, "Assist Me (1)", zenjiHenchmanOption2, false, 21).hint("Ask Zenji to stay in camp.");
-				else addButtonDisabled(5, "Assist Me (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Zenji about accompaning you as first party member.");
+				else addButtonDisabled(5, "Assist Me (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Zenji about accompanying you as first party member.");
 			}
 			if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 				if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -2610,7 +2610,7 @@ public class ZenjiScenes extends NPCAwareContent implements SaveableState
 				}
 				else {
 					if (flags[kFLAGS.PLAYER_COMPANION_2] == "Zenji") addButton(6, "Assist Me (2)", zenjiHenchmanOption2, false, 22).hint("Ask Zenji to stay in camp.");
-					else addButtonDisabled(6, "Assist Me (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Zenji about accompaning you as second party member.");
+					else addButtonDisabled(6, "Assist Me (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Zenji about accompanying you as second party member.");
 				}
 			}
 			else {

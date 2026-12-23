@@ -47,7 +47,7 @@ public class WraithScene extends BaseContent
 			clearOutput();
 		//	spriteSelect(SpriteDb.);
 			outputText("You fall defeated by the wraith. In excitement, the spectral horror closes in and grabs hold of your head, digging into you with its clawed hands" + (player.hairLength > 0 ? " and pulling at your hair":"") + ".\n\n");
-			outputText("You open your mouth to yell in pain, only for it to gag you with its monstrous cock. The wraith begins to viciously fuck your throat, desperate for a brief release of its bottled desire using you as a vessel to expell its excess lust. The wraith's cock releases drop after drop into your gullet as it attempts to achieve an orgasm that will never come. ");
+			outputText("You open your mouth to yell in pain, only for it to gag you with its monstrous cock. The wraith begins to viciously fuck your throat, desperate for a brief release of its bottled desire using you as a vessel to expel its excess lust. The wraith's cock releases drop after drop into your gullet as it attempts to achieve an orgasm that will never come. ");
 			if (player.isAnyRace(Races.ELF, Races.WOODELF, Races.ABYSSAL_ELF) && !player.blockingBodyTransformations()) {
 				outputText("As you drink in the wraith's corruption, your body begins to undergo a terrible change.\n\n");
 				outputText("At first your fair elven skin and beautiful silken hairs lose their vibrancy as life is drained out of you. You feel lighter, as if some part of you was slowly being erased, something a quick glance at your not-so-opaque skin confirms. You're turning semi transparent and ethereal, like a ghost. Then the change explodes into your limb, your soulforce flowing out of your body like water seeping out of a leaking barrel; ");

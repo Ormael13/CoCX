@@ -1598,7 +1598,7 @@ public class PlayerAppearance extends BaseContent {
 	
 	public function GenderForcedSetting():void {
 		clearOutput();
-		outputText("This menu allows you to choose if the game will treat your character as a female or a male. Using the automatic option will let the game orginal system do the work instead of setting your sex in one or another way.");
+		outputText("This menu allows you to choose if the game will treat your character as a female or a male. Using the automatic option will let the game original system do the work instead of setting your sex in one or another way.");
 		menu();
 		addButton(0, "Next", playerMenu);
 		if (flags[kFLAGS.MALE_OR_FEMALE] == 0) addButtonDisabled(1, "Auto", "It's currently used setting option.");

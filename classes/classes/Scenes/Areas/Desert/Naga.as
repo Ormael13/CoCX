@@ -102,7 +102,7 @@ public class Naga extends Monster
 		override public function won(hpVictory:Boolean, pcCameWorms:Boolean):void
 		{
 			if (flags[kFLAGS.SAMIRAH_FOLLOWER] > 9) {
-				outputText("\n\nShe aproach you and gives you.");
+				outputText("\n\nShe approach you and gives you.");
 				doNext(cleanupAfterCombat);
 			}
 			else {

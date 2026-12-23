@@ -29,7 +29,7 @@ public class SoulDrainSkill extends AbstractSoulSkill {
         if (uc) return uc;
 
 		if (monster && monster.hasPerk(PerkLib.EnemyTrueDemon)) {
-			return "You can't use this soulskill on someone truly souless.";
+			return "You can't use this soulskill on someone truly soulless.";
 		}
 		if (player.hasStatusEffect(StatusEffects.OniRampage) || player.wrath > player.maxSafeWrathMagicalAbilities()) {
 			return "You are too angry to think straight. Smash your puny opponents first and think later.";

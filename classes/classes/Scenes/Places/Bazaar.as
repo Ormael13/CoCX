@@ -288,7 +288,7 @@ private function askJoeyAboutAttachment():void {
 }
 	private function buyCockMilkerAttachment():void {
 		clearOutput();
-		outputText("\"<i>Fantastic, fantastic!  Here you go!</i>\"  He dumps the atatchment in your arms, taking the gems from you in the same motion.  You hastily begin stuffing the contraption in your pack.  \"<i>Now, don't get too attached.  A machine's never gonna beat the real thing.</i>\"  He flexes his delicate fingers.  \"<i>Speaking of which, need something?</i>\"");
+		outputText("\"<i>Fantastic, fantastic!  Here you go!</i>\"  He dumps the attachment in your arms, taking the gems from you in the same motion.  You hastily begin stuffing the contraption in your pack.  \"<i>Now, don't get too attached.  A machine's never gonna beat the real thing.</i>\"  He flexes his delicate fingers.  \"<i>Speaking of which, need something?</i>\"");
 		outputText("\n\n(<b>Key Item Acquired: Cock Milker: Anal Attachment</b>)");
 		player.gems -= 200;
 		statScreenRefresh();

@@ -1079,7 +1079,7 @@ public class CampUpgrades extends BaseContent {
     }
 
     public function errorNotEnough():void {
-        outputText("\n\n<b>You do not have sufficient resources. You may buy more wood, nails and stones from the carpentry shop in Tel'Adre. Wood can be additionaly gathered from either the Forest, the Deepwoods or woodcutting location. Nails can be gained form pack of nails dropped by goblins sometimes. ");
+        outputText("\n\n<b>You do not have sufficient resources. You may buy more wood, nails and stones from the carpentry shop in Tel'Adre. Wood can be additionally gathered from either the Forest, the Deepwoods or woodcutting location. Nails can be gained form pack of nails dropped by goblins sometimes. ");
 		outputText("Stones can be obtain from the Mountains, Quarry, or find someone to help you dig some from underground. It's also possible that you lack some more exotic items.</b>")
     }
 

@@ -14,7 +14,7 @@ public class IciclesOfLoveSkill extends AbstractSoulSkill implements SaveableSta
     public function IciclesOfLoveSkill() {
         super(
             "Icicles of Love",
-            "Weaponize your lust, crystalizing it into cold, sharp icicles.",
+            "Weaponize your lust, crystallizing it into cold, sharp icicles.",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_ICE, TAG_RECOVERY, TAG_MAGICAL],

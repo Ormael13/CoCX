@@ -34,7 +34,7 @@ public class PhoenixScene extends BaseContent
 				}
 				else outputText("\n\n\"<i>Finally found you. " + (type == 0 ? "I" : "We") + " should've known that you would be skulking around here, probably gloating over how you forced a family out of their home, right? Mother" + (type == 0 ? "" : "or the Firstborn") + " may have convinced the others that you're not worth our time, but " + (type == 0 ? "I" : "we") + "'m not going to let you get away with it.</i>\"");
 				outputText("\n\nBefore you even have a chance to think up a reply the savage bird-woman charges you, the blade in her hand a whirlwind of steel that your eyes can barely keep track of.");
-				if (type != 0) outputText(" And distracted by her speach you failed to notice many more quasi-phoenixes landing nearby.");
+				if (type != 0) outputText(" And distracted by her speech you failed to notice many more quasi-phoenixes landing nearby.");
 			}
 			else {
 				outputText("Strolling along the " + (type == 0 ? "mountain path" : type == 1 ? "ashland" : "volcanic crag") + ", you spot the familiar Quasi-Phoenix" + (type == 0 ? "" : type == 1 ? "squad" : "platoon") + ". You ready your [weapon].");

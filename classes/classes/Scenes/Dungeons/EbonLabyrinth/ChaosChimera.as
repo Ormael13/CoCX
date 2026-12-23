@@ -109,7 +109,7 @@ use namespace CoC;
 				player.createStatusEffect(StatusEffects.Sealed, 4, 6, 0, 0);
 			}
 			if (resist >= rand(100)) {
-				outputText("\n\nUpon your touch, the curse dissipates, and you are free of the chimera's magic!  He frown in disappointment, looking thoroughly irritated, but quickly resumes his dedly enemy facade.");
+				outputText("\n\nUpon your touch, the curse dissipates, and you are free of the chimera's magic!  He frown in disappointment, looking thoroughly irritated, but quickly resumes his deadly enemy facade.");
 				player.removeStatusEffect(StatusEffects.Sealed);
 			}
 		}

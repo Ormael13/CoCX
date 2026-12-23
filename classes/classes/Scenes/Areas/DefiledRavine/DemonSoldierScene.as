@@ -430,7 +430,7 @@ public class DemonSoldierScene extends BaseContent {
                 if (player.thickestCockThickness() < 4.5) outputText("[monster his] throat vibrating around your phallic meat, ");
                 else outputText("[monster his] infernal mouth vibrating around your phallic meat, "); //Improvised piece.
             } else if (gender == 2) {
-                outputText("as [monster he] murrmurs incoherant groans of ecstasy into your pussy, ");
+                outputText("as [monster he] murrmurs incoherent groans of ecstasy into your pussy, ");
             } else if (gender == 0) {
                 outputText("momentarily breaking the seal of [monster his] lips over your ass-hole to utter incoherent groans of ecstasy, ");
             }

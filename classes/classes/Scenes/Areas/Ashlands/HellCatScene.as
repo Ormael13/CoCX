@@ -120,7 +120,7 @@ public function HellCatKashaIntro():void {
 }
 public function DefeatedHellCatKasha():void {
 	clearOutput();
-	outputText("The kasha falls off from her chariot which keeps rolling away and vanishes in the landscape. Clearly defeated the twintail firecat looks at you with a mix of fear and arousal her still catcock errect. You could fuck her or get the hell out of here what do you do?");
+	outputText("The kasha falls off from her chariot which keeps rolling away and vanishes in the landscape. Clearly defeated the twintail firecat looks at you with a mix of fear and arousal her still catcock erect. You could fuck her or get the hell out of here what do you do?");
 	menu();
 	addButton(0, "Back", cleanupAfterCombat);
 	if (player.hasCock()) addButton(1, "Pussycat", DefeatedHellCatPussycat);

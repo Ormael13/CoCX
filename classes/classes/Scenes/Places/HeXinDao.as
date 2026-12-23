@@ -333,10 +333,10 @@ public class HeXinDao extends BaseContent
 				 .hint("Buy a simple alchemic furnace to combine substances into pills.\n\nCost: "+Crafting.FURNACE_LEVELS[Crafting.FURNACE_LEVEL_SIMPLE].value+" gems.")
 				.disableIf(player.gems < Crafting.FURNACE_LEVELS[Crafting.FURNACE_LEVEL_SIMPLE].value)
 				 .disableIf(Crafting.furnaceLevel >= Crafting.FURNACE_LEVEL_SIMPLE, "++\n\n<b>You don't need that!</b>");
-		addButtonIfTrue(5, "Min.Sub.ACat", curry(buyCatalyst, useables.MIN_SUB_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract substance. It is not consumed in the process and can be used muliple times.");
-		addButtonIfTrue(6, "Min.Ess.ACat", curry(buyCatalyst, useables.MIN_ESS_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract essence. It is not consumed in the process and can be used muliple times.");
-		addButtonIfTrue(7, "Min.Res.ACat", curry(buyCatalyst, useables.MIN_RES_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract residue. It is not consumed in the process and can be used muliple times.");
-		addButtonIfTrue(8, "Min.Pig.ACat", curry(buyCatalyst, useables.MIN_PIG_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract pigment. It is not consumed in the process and can be used muliple times.");
+		addButtonIfTrue(5, "Min.Sub.ACat", curry(buyCatalyst, useables.MIN_SUB_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract substance. It is not consumed in the process and can be used multiple times.");
+		addButtonIfTrue(6, "Min.Ess.ACat", curry(buyCatalyst, useables.MIN_ESS_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract essence. It is not consumed in the process and can be used multiple times.");
+		addButtonIfTrue(7, "Min.Res.ACat", curry(buyCatalyst, useables.MIN_RES_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract residue. It is not consumed in the process and can be used multiple times.");
+		addButtonIfTrue(8, "Min.Pig.ACat", curry(buyCatalyst, useables.MIN_PIG_ACAT), "This item costs 1000 gems.", player.gems >= 1000, "This magical crystal, when placed inside alchemical alembic, slightly increases chances to extract pigment. It is not consumed in the process and can be used multiple times.");
 		button(14).show("Back", golemmerchant);
 	}
     private function debitItem1(returnFunc:Function,shopKeep:String,priceRate:int,itype:ItemType,onBuy:String):void{
@@ -487,8 +487,8 @@ public class HeXinDao extends BaseContent
         if(toStones){
             outputText("\n\nYou count out the gems before giving them to the merchant. ")
             switch(value){
-                case 1:outputText("With noticable mumbling about you being stingy he slowly finishes the transaction, giving you one spirit stone.");break;
-                case 5:outputText("With barely noticable mumbling about the customer being stingy he slowly finishes the transaction, giving you five spirit stones.");break;
+                case 1:outputText("With noticeable mumbling about you being stingy he slowly finishes the transaction, giving you one spirit stone.");break;
+                case 5:outputText("With barely noticeable mumbling about the customer being stingy he slowly finishes the transaction, giving you five spirit stones.");break;
                 case 10:outputText("He finishes the transaction, giving you ten spirit stones.");break;
                 case 50:outputText("With slight haste he finishes the transaction, giving you fifty spirit stones.");break;
                 case 100:outputText("With haste, he finishes the transaction, giving you a hundred spirit stones.");break;
@@ -499,8 +499,8 @@ public class HeXinDao extends BaseContent
             flags[kFLAGS.SPIRIT_STONES]+=value;
         } else {
             switch(value){
-                case 1:outputText("You hand over one stone to the merchant. With noticable mumbling about the customer being stingy he slowly counts out your gems, handing them over.");break;
-                case 5:outputText("You hand over five stones to the merchant. With barely noticable mumbling about the customer being stingy he slowly counts out and hands over your gems.");break;
+                case 1:outputText("You hand over one stone to the merchant. With noticeable mumbling about the customer being stingy he slowly counts out your gems, handing them over.");break;
+                case 5:outputText("You hand over five stones to the merchant. With barely noticeable mumbling about the customer being stingy he slowly counts out and hands over your gems.");break;
                 case 10:outputText("You hand over ten stones to the merchant. He finishes the transaction without fuss, giving you your gems.");break;
                 case 50:outputText("You hand over fifty stones to the merchant. He finishes the transaction a bit faster than normal, giving you your gems.");break;
                 case 100:outputText("You hand over a hundred stones to the merchant. He finishes the transaction faster than normal, giving you your gems.");break;
@@ -601,7 +601,7 @@ public class HeXinDao extends BaseContent
     }
     public function sellFiveElementalCores():void {
         clearOutput();
-        outputText("\"<i>Elemental cores? FIVE ELEMENTAL CORES?</i>\" for a moment he's silently breathing until reasuming. \"<i>It's good you came to me. Five hundred stones,</i>\" he exclaims and with haste walks away and returns much sooner than usualy. \"<i>Five hundred stones for them.</i>\"");
+        outputText("\"<i>Elemental cores? FIVE ELEMENTAL CORES?</i>\" for a moment he's silently breathing until reasuming. \"<i>It's good you came to me. Five hundred stones,</i>\" he exclaims and with haste walks away and returns much sooner than usually. \"<i>Five hundred stones for them.</i>\"");
         player.destroyItems(useables.EL_CORE, 5);
         flags[kFLAGS.SPIRIT_STONES] += 500;
         doNext(sellItemsForSpiritStones);
@@ -1523,7 +1523,7 @@ public function soularena():void {
 		outputText("Lizan stops as if trying to think about the answer. \"<i>...They use their life force.</i>\" He finally comes with an answer and ends quite pleased with himself.\n\n");
 		outputText("\"<i>Hmmmm not bad, not bad. You got most of it right.</i>\" His smile becomes wider when the kitsune slightly shakes her head. \"<i>All living beings... then what about demons?</i>\" With that his smile freezes, shrinking as he looks down at his feet. \"<i>De... mons... they...</i>\" he stutters.\n\n");
 		outputText("\"<i>Oh my, are you troubled?</i>\" She smile like a vixen with her toy. \"<i>No. They would never be able to use soulforce.</i>\" She looks around all gathered. \"<i>Does anyone have idea why?</i>\"\n\n");
-		outputText("Long silence fall at audience interrupted only by ocassional teacher sighs. \"<i>Nobody? Fine. It's soul. Without it demons couldn't gather soulforce like any of you could or would be able to soon.</i>\" She stood up. \"<i>Now let move on to more...practical applications.</i>\"\n\n");
+		outputText("Long silence fall at audience interrupted only by occasional teacher sighs. \"<i>Nobody? Fine. It's soul. Without it demons couldn't gather soulforce like any of you could or would be able to soon.</i>\" She stood up. \"<i>Now let move on to more...practical applications.</i>\"\n\n");
 		outputText("After that she started explaining how SoulForce can be detected, going over the basics of detecting the energy around you. After giving the crowd a few minutes to try, she continues, talking about the various daos, and how some students have been able to use them.\n\n");
 		outputText("\"<i>From zero comes one</i>\"\n");
 		outputText("\"<i>From one comes two</i>\"\n");
@@ -1610,7 +1610,7 @@ public function soularena():void {
 		outputText("\"<i>Greetings, everyone. Is it just me, or does it smell like Ozone in here? It’s like every single one of you has been hit by lightning recently. </i>\" She waves her hand daintily in front of her nose, getting some laughs.\n\n");
 		outputText("\"<i>Congratulations everyone! From the feel of you, everyone here has survived your first tribulation.</i>\" She gives you a few claps, and some students join in, a small token applause echoing around the lecture hall. She sternly stares at those clapping, flicking her tails as a small scowl forms on her face. \"<i>Don't let it go to your heads. This was by far the easiest trial, and there will be more.</i>\" She inhales deeply, nodding sagely.  \"<i>After each of the three major levels of Cultivation, there will be another trial.</i>\" There are a few gasps, some groans, and she stares those students down, golden eyes deadly serious. \"<i>Three heavenly trials to pass, getting stronger as you do. No matter how powerful you feel, remember that your Tribulation will rise to meet you, no matter what.</i>\"\n\n");
 		outputText("\"<i>Now some of you may feel a stronger connection to some of the world's energies. We call such energy Dao, and you can find it in nearly anything. From the sky, the ground or even living beings, almost everything has a Dao. Some races, such as the Salamanders or Ice Wolves, have a natural affinity to their element. This makes it easier to comprehend, and makes that form of elemental dao easier for them to work with. So, for those of you without such natural advantages, don't be afraid to spend some time working with elemental energies. Such efforts can give you increased damage with that element, and");
-		outputText(" even some minor protection from it. But the last part may not be noticable until ending early stages of comprehension.</i>\" She continue her explanations on elemental daos giving even some examples.\n\n");
+		outputText(" even some minor protection from it. But the last part may not be noticeable until ending early stages of comprehension.</i>\" She continue her explanations on elemental daos giving even some examples.\n\n");
 		outputText("\"<i>Second matter I would like to mention is sects. Some maybe heard about them or maybe not. In simpler words it's groups of similar minded cultivators with patriarch leader, it direct subordinates like elders and common members been disciplines. Now that you all have passed your first major trial, you could try joining a cultivator sect. Naturally, joining one would reduce the freedom you enjoy now as rogue cultivators but there are benefits to membership. Joining a sect will give access to better materials or ");
 		outputText("various manuals. Some will even fight alongside their members, granting some measure of protection. I must warn you, however, of some of the dangers of being in such an alliance.</i>\" The busty kitsune sighs, leaning on her podium. \"<i> While we cultivators are wiser than most...or so we like to think</i>\". This gets a few chuckles. \"<i>Unfortunately, we fight like any other mortals. Many sects have rivalries, alliances or even hatred, bad blood that only gets put aside when everything we all love is at stake.</i>\" She lowers her head, and drops her voice, closing her golden eyes. \"<i>One of the only times we've ever united the sects...Was the war that shall not be named.</i>\" Shigure visibly shivers, revealing a vulnerable side for the first time. \"<i>As cultivators, we can draw power from our surroundings, strength from the earth itself, and take to the sky...But even the mightiest of us can be felled by numbers. As it was against the demons.</i>\" She opens her eyes, tails glowing orange. ");
 		outputText("\"<i>After the goblin city fell, the council of the State of Azoh called for us, everyone who could fight...and we answered, souls blazing. While we were outnumbered, hundreds to one, the demons were not strong individually, and our Dao hearts were firm.</i>\" Ms. Shigure inhales, shaking her head. \"<i>...Too firm. We were so focused on the battle, on stopping those monstrosities...that we drew power from the land, more than it could sustain. Inch by inch, the land was robbed of power, of the SoulForce around it...To say nothing of what the demons did.\"</i> Ms. Shigure grips the podium with both hands, her golden tails limp. \"<i>You younger ones likely know this blighted place only as 'The Battlefield'...But now you know of its true story...And hopefully, you learn from our mistakes.</i>\" The younger Kitsune assistant puts a hand on Ms. Shigure's shoulder, and she shudders, visibly pulling herself back together. \"<i>Anyways, let's get into more lighthearted topics, shall we?</i>\" She goes on for another ten to twenty minutes talking about the various benefits or obligations that comes with several different sects of cultivators.\n\n");
@@ -1652,7 +1652,7 @@ public function soularena():void {
 		//player.createKeyItem("Cultivation Manual: Body like a Coke Fiend", 0, 0, 0, 0);
 	public function missAkemiManualsShopDaoistMyDaoHeartIsFirm():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1664,7 +1664,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistEmperorOfDragon():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1676,7 +1676,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistEmbodimentOfTengliu():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1688,7 +1688,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistLordOfKirin():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1700,7 +1700,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistJudgeOfPhantom():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1712,7 +1712,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistDoctorOfTheSerpent():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1724,7 +1724,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistPriestOfTheLeviathan():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1736,7 +1736,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistKingOfGaruda():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1748,7 +1748,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistMonarchOfTortoise():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1760,7 +1760,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopDaoistGeneralOfHydra():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1772,7 +1772,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopBodyCultivatorFistofMetal():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1784,7 +1784,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopBodyCultivatorScaleofDragon():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1796,7 +1796,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopBodyCultivatorVigorofLizan():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"\n\n");
+			outputText("\"<i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1808,7 +1808,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopHeartforceCultivator():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i><i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"</i>\"\n\n");
+			outputText("\"<i><i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"</i>\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}
@@ -1820,7 +1820,7 @@ public function soularena():void {
 	}
 	public function missAkemiManualsShopHeartforceCultivatorHeartsEye():void {
 		if (flags[kFLAGS.SPIRIT_STONES] < 5) {
-			outputText("\"<i><i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarassed by her sincerity\"</i>\"\n\n");
+			outputText("\"<i><i>I sincerely hope you're joking. Please try to remember our prices, okay? Five spirit stones. No more, no less.</i> She seems genuinely concerned for your well-being. You blush, slightly embarrassed by her sincerity\"</i>\"\n\n");
 			doNext(missAkemiManualsShop);
 			return;
 		}

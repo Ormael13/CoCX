@@ -323,7 +323,7 @@ public class TestMenu extends BaseContent
 	}
 	
 	public function MightyOrNot5():void {
-		outputText("\n\n<b>Setting HP to 100 unless your save is potentialy bugged without help.</b>\n\n");
+		outputText("\n\n<b>Setting HP to 100 unless your save is potentially bugged without help.</b>\n\n");
 		player.HP = 100;
 		doNext(SoulforceCheats);
 	}
@@ -1481,16 +1481,16 @@ public class TestMenu extends BaseContent
 	public function StatsMenuCore(type:String = "Str"):void{
 		menu();
 		addButton(0, "Inc +1", ModCoreStats,type,1).hint("Add 1 to " + type +".");
-		addButton(5, "Dec -1", ModCoreStats,type,-1).hint("Substract 1 from " + type +".");
+		addButton(5, "Dec -1", ModCoreStats,type,-1).hint("Subtract 1 from " + type +".");
 		addButton(1, "Inc +10", ModCoreStats,type,10).hint("Add 10 to " + type +".");
-		addButton(6, "Dec -10", ModCoreStats,type,-10).hint("Substract 10 from " + type +".");
+		addButton(6, "Dec -10", ModCoreStats,type,-10).hint("Subtract 10 from " + type +".");
 		if (type != "Tone" || type != "Thicc" || type != "Fem") {
 			addButton(2, "Inc +50", ModCoreStats,type,50).hint("Add 50 to " + type +".");
-			addButton(7, "Dec -50", ModCoreStats,type,-50).hint("Substract 50 from " + type +".");
+			addButton(7, "Dec -50", ModCoreStats,type,-50).hint("Subtract 50 from " + type +".");
 			addButton(3, "Inc +200", ModCoreStats,type,200).hint("Add 200 to " + type +".");
-			addButton(8, "Dec -200", ModCoreStats,type,-200).hint("Substract 200 from " + type +".");
+			addButton(8, "Dec -200", ModCoreStats,type,-200).hint("Subtract 200 from " + type +".");
 			addButton(4, "Inc +1000", ModCoreStats,type,1000).hint("Add 1000 to " + type +".");
-			addButton(9, "Dec -1000", ModCoreStats,type,-1000).hint("Substract 1000 from " + type +".");
+			addButton(9, "Dec -1000", ModCoreStats,type,-1000).hint("Subtract 1000 from " + type +".");
 		}
 		addButton(14, "Back", StatsAscensionMenu);
 	}
@@ -1499,16 +1499,16 @@ public class TestMenu extends BaseContent
 		menu();
 		addButton(0, "Tone +1", ModCoreStats, "Tone", 1).hint("Add 1 to Tone.");
 		addButton(1, "Tone +10", ModCoreStats, "Tone", 10).hint("Add 10 to Tone.");
-		addButton(2, "Tone -1", ModCoreStats, "Tone", -1).hint("Substract 1 from Tone.");
-		addButton(3, "Tone -10", ModCoreStats, "Tone", -10).hint("Substract 10 from Tone.");
+		addButton(2, "Tone -1", ModCoreStats, "Tone", -1).hint("Subtract 1 from Tone.");
+		addButton(3, "Tone -10", ModCoreStats, "Tone", -10).hint("Subtract 10 from Tone.");
 		addButton(5, "Thicc +1", ModCoreStats, "Thickness", 1).hint("Add 1 to Thicc.");
 		addButton(6, "Thicc +10", ModCoreStats, "Thickness", 10).hint("Add 10 to Thicc.");
-		addButton(7, "Thicc -1", ModCoreStats, "Thickness", -1).hint("Substract 1 from Thicc.");
-		addButton(8, "Thicc -10", ModCoreStats, "Thickness", -10).hint("Substract 10 from Thicc.");
+		addButton(7, "Thicc -1", ModCoreStats, "Thickness", -1).hint("Subtract 1 from Thicc.");
+		addButton(8, "Thicc -10", ModCoreStats, "Thickness", -10).hint("Subtract 10 from Thicc.");
 		addButton(10, "Fem +1", ModCoreStats, "Feminity", 1).hint("Add 1 to Feminity.");
 		addButton(11, "Fem +10", ModCoreStats, "Feminity", 10).hint("Add 10 to Feminity.");
-		addButton(12, "Fem -1", ModCoreStats, "Feminity", -1).hint("Substract 1 from Feminity.");
-		addButton(13, "Fem -10", ModCoreStats, "Feminity", -10).hint("Substract 10 from Feminity.");
+		addButton(12, "Fem -1", ModCoreStats, "Feminity", -1).hint("Subtract 1 from Feminity.");
+		addButton(13, "Fem -10", ModCoreStats, "Feminity", -10).hint("Subtract 10 from Feminity.");
 		addButton(14, "Back", StatsAscensionMenu);
 	}
 
@@ -1518,12 +1518,12 @@ public class TestMenu extends BaseContent
 		addButton(0, "Add 1 PerkP", perkPointsCheat, 1).hint("Add 1 perk point.");
 		addButton(1, "Add 5 PerkP", perkPointsCheat, 5).hint("Add 5 perk points.");
 		addButton(2, "Add 10 PerkP", perkPointsCheat, 10).hint("Add 10 perk points.");
-		addButton(3, "Sub 10 PerkP", perkPointsCheat, -10).hint("Substract 10 perk points.");
+		addButton(3, "Sub 10 PerkP", perkPointsCheat, -10).hint("Subtract 10 perk points.");
 		if (player.hasPerk(PerkLib.SoulAncestor)) addButton(4, "10-12 St.", Stage10to12SoulPerks).hint("Remove all soul cultivator related perks for stages 10-12 of cultivation to keep save compatibility with public build saves.");
 		addButton(5, "Add Gems 1", addGemsXP, "Gems", 100).hint("Add 100 gems.");
 		addButton(6, "Add Gems 2", addGemsXP, "Gems", 1000).hint("Add 1,000 gems.");
 		addButton(7, "Add Gems 3", addGemsXP, "Gems", 10000).hint("Add 10,000 gems.");
-		addButton(8, "Sub Gems 1", addGemsXP, "Gems", -10000).hint("Substract 10,000 gems.");
+		addButton(8, "Sub Gems 1", addGemsXP, "Gems", -10000).hint("Subtract 10,000 gems.");
 		if (!player.hasPerk(PerkLib.HclassHeavenTribulationSurvivor)) addButton(9, "Trib Perk", TribulationPerks).hint("Add E class Tribulation survivor perk.");
 		addButton(10, "Add EXP 1", addGemsXP, "XP", 100).hint("Add 100 EXP.");
 		addButton(11, "Add EXP 2", addGemsXP, "XP", 1000).hint("Add 1,000 EXP.");
@@ -1539,26 +1539,26 @@ public class TestMenu extends BaseContent
 		if (player.level < CoC.instance.levelCap - 19) addButton(2, "Add 20 LvL's", addsubLvl, "Lvl", 20).hint("Add 20 Levels (with stat and perk points).");
 		if (player.level < CoC.instance.levelCap - 49) addButton(3, "Add 50 LvL's", addsubLvl, "Lvl", 50).hint("Add 50 Levels (with stat and perk points).");
 		if (player.level < CoC.instance.levelCap - 99) addButton(4, "Add 100 LvL's", addsubLvl, "Lvl", 100).hint("Add 100 Levels (with stat and perk points).");
-		if (player.level > 0) addButton(5, "Sub 1 LvL", addsubLvl, "DLvl", 1).hint("Substract 1 Level (keeping stat and perk points).");
-		if (player.level > 9) addButton(6, "Sub 10 LvL's", addsubLvl, "DLvl", 10).hint("Substract 10 Levels (keeping stat and perk points).");
-		if (player.level > 19) addButton(7, "Sub 20 LvL's", addsubLvl, "DLvl", 20).hint("Substract 20 Levels (keeping stat and perk points).");
-		if (player.level > 49) addButton(8, "Sub 50 LvL's", addsubLvl, "DLvl", 50).hint("Substract 50 Levels (keeping stat and perk points).");
-		if (player.level > 99) addButton(9, "Sub 100 LvL's", addsubLvl, "DLvl", 100).hint("Substract 100 Levels (keeping stat and perk points).");
+		if (player.level > 0) addButton(5, "Sub 1 LvL", addsubLvl, "DLvl", 1).hint("Subtract 1 Level (keeping stat and perk points).");
+		if (player.level > 9) addButton(6, "Sub 10 LvL's", addsubLvl, "DLvl", 10).hint("Subtract 10 Levels (keeping stat and perk points).");
+		if (player.level > 19) addButton(7, "Sub 20 LvL's", addsubLvl, "DLvl", 20).hint("Subtract 20 Levels (keeping stat and perk points).");
+		if (player.level > 49) addButton(8, "Sub 50 LvL's", addsubLvl, "DLvl", 50).hint("Subtract 50 Levels (keeping stat and perk points).");
+		if (player.level > 99) addButton(9, "Sub 100 LvL's", addsubLvl, "DLvl", 100).hint("Subtract 100 Levels (keeping stat and perk points).");
 		if (player.negativeLevel > 0) addButton(10, "-1 Neg LvL (" + player.negativeLevel + ")", function _():void{ player.negativeLevel -= 1; LevelDeLevel(); }).hint("Recover 1 negative level.");
 		addButton(14, "Back", SoulforceCheats);
 	}
 	public function BodyStateMenu():void {
 		menu();
 		addButton(0, "Height U1", AddTallness1).hint("Add 2 to Height.");
-		addButton(2, "Height D1", SubTallness1).hint("Substract 2 from Height.");
+		addButton(2, "Height D1", SubTallness1).hint("Subtract 2 from Height.");
 		addButton(1, "Height U2", AddTallness2).hint("Add 12 to Height.");
-		addButton(3, "Height D2", SubTallness2).hint("Substract 12 from Height.");
+		addButton(3, "Height D2", SubTallness2).hint("Subtract 12 from Height.");
 		addButton(4, "Hair L. Up", AddHairLength).hint("Add 2 to Hair Length.");
-		addButton(9, "Hair L. Down", SubHairLength).hint("Substract 2 from Hair Length.");
+		addButton(9, "Hair L. Down", SubHairLength).hint("Subtract 2 from Hair Length.");
 		addButton(5, "Cup Up", AddCupSize).hint("Add 1 to Cup Size.");
-		addButton(6, "Cup Down", SubCupSize).hint("Substract 1 from Cup Size.");
+		addButton(6, "Cup Down", SubCupSize).hint("Subtract 1 from Cup Size.");
 		addButton(7, "Cock Up", AddCockLength).hint("Add 1 to Cock Length.");
-		addButton(8, "Cock Down", SubCockLength).hint("Substract 1 from Cock Length.");
+		addButton(8, "Cock Down", SubCockLength).hint("Subtract 1 from Cock Length.");
 		addButton(10, "Add Pussy", AddPussy).hint("Add Vagina.");
 		addButton(11, "Rem Pussy", RemovePussy).hint("Remove Vagina.");
 		addButton(12, "Add C+B", AddCockBalls).hint("Add Cock+Balls.");
