@@ -1313,7 +1313,7 @@ public class Combat extends BaseContent {
 					bd.disable("Your wrath is too low to enter this state!");
 				}
 				if (player.statStore.hasBuff("CrinosShape")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-					bd.disable("You are under transformantion effect incompatibile with Asura Form!");
+					bd.disable("Your current transformation is incompatible with Asura Form!");
 				}
 				favbd(bd,"Asura Form");
 			}
@@ -1408,7 +1408,7 @@ public class Combat extends BaseContent {
 					bd.disable("Your wrath is too low to enter this state!");
 				}
 				if (player.statStore.hasBuff("AsuraForm")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-					bd.disable("You are under transformantion effect incompatibile with Crinos Shape!");
+					bd.disable("Your current transformation is incompatible with Crinos Shape!");
 				}
 				favbd(bd,"Crinos Shape");
 			}
@@ -17093,7 +17093,7 @@ public function OrcaJuggle():void {
         outputText(" damage.");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -17173,7 +17173,7 @@ public function OrcaWack():void {
         outputText(" damage. ");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -17207,7 +17207,7 @@ public function OrcaSmash():void {
         outputText(" damage. ");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -18133,7 +18133,7 @@ public function randomTeaseSlime(straddleDamage:Number, randomcrit:Boolean):void
     if (monster.hasVagina() && !monster.hasCock()) outputText("Once deep");
     if (monster.hasVagina()) outputText(" inside [monster his] vagina, you begin viciously bumping into as many of [monster his] sensitive spots as you can, coaxing numerous loud moans from your partner.");
     outputText("Eventually, [monster his] forceful contractions force you back out of your opponent. They manage to get back up, but they look like they enjoyed it." +
-            "Thats nice because you intend to to do it again, the first chance you get.");
+            "Thats nice because you intend to do it again, the first chance you get.");
     
     var multiplier:Number = 1;
     if (player.hasPerk(PerkLib.RacialParagon)) multiplier += RacialParagonAbilityBoost() - 1;

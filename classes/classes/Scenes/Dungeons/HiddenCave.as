@@ -575,13 +575,13 @@ public class HiddenCave extends DungeonAbstractContent
 		}
 		private function takeAlembicGood():void {
 			flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_1] = 4;
-			outputText("\n\nInside box you find good looking alembic. Probably even better then the one you currently have. Shame to not 'borrow' it, right?");
+			outputText("\n\nInside the box you find a good-looking alembic. It’s probably even better than the one you currently have. Shame to not 'borrow' it, right?");
 			Crafting.alembicLevel = Crafting.ALEMBIC_LEVEL_GOOD;
 			doNext(roomLStorageW);
 		}
 		private function takeFurnaceGood():void {
 			flags[kFLAGS.HIDDEN_CAVE_TAKEN_ITEMS_1] = 5;
-			outputText("\n\nInside box you find solid looking furnace. Probably even better then the one you currently have. Shame to leave it here gathering dust, right?");
+			outputText("\n\nInside the box you find a solid-looking furnace. It’s probably even better than the one you currently have. Shame to leave it here gathering dust, right?");
 			Crafting.furnaceLevel = Crafting.FURNACE_LEVEL_GOOD;
 			doNext(roomLStorageW);
 		}

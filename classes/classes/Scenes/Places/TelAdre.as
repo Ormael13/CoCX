@@ -1111,7 +1111,7 @@ public function carpentryShopBuySet3():void {
 		doNext(carpentryShopInside);
 		return;
 	}
-	outputText("You walk around for a while until you see leather-bound book. It's titled 'Stone Building Guide' and briefly looking over contest you notice is about how to use stone along few other materials to make stronger than wooden structures. What is more interesting it even has project instructions for at lest few things that you think will be good to have constructed in camp! Just what you need to upgrade your steady growing settlement to next 'civilization' level. \n\n");
+	outputText("You walk around for a while until you spot a leather-bound book titled 'Stone Building Guide'. A quick look at the contents tells you how to combine stone with a few other materials to build structures stronger than wooden ones. Even better, it includes plans for several things you could use at camp! Just what you need to bring your steadily growing settlement to the next level of 'civilization'. \n\n");
 	outputText("\"<i>One hundred gems and it's all yours,</i>\" as usual the shopkeeper says.\n\n");
 	outputText("Do you buy it?");
 	if (player.gems >= 100)
@@ -2039,7 +2039,7 @@ public function meetingLunaFirstTimeHelp():void {
 }
 public function meetingLunaRepated():void {
 	clearOutput();
-	outputText("As you walk the streets of Tel’Adre, you spot the human maid from before. She's holding an empty can and using it to beg for money as she sits on the side of the street. You decide not to ask about your suggestion of working at The Wet Bitch; that wouldn't be very sensitive. Instead you say hellow and walk over to her. She smiles when she sees you. If she's in this dire a situation the opportunity to hire her is likely still available. Will you reconsider?\n\n");
+	outputText("As you walk the streets of Tel’Adre, you spot the human maid from before. She's holding an empty can and using it to beg for money as she sits on the side of the street. You decide not to ask about your suggestion of working at The Wet Bitch; that wouldn't be very sensitive. Instead you say hello and walk over to her. She smiles when she sees you. If she's in this dire a situation the opportunity to hire her is likely still available. Will you reconsider?\n\n");
 	menu();
 	if (player.gems >= 100) addButton(0, "Yes", meetingLunaRepeatedYes).hint("Having a maid sounds like a great addition to your camp.");
 	else addButtonDisabled(0, "Yes", "You still don't have enough money to feel comfortable offering her work. Try again with at least 100 gems.");

@@ -46,7 +46,7 @@ public class EAspectAirSkill extends AbstractMagicSpecial {
     }
 
     override public function doEffect(display:Boolean = true):void {
-		if (display) outputText("You call on your elemental projecting a air wall between you and [themonster] to deflect incoming projectiles.\n\n");
+		if (display) outputText("You call on your elemental projecting an air wall between you and [themonster] to deflect incoming projectiles.\n\n");
         setDuration();
     }
 

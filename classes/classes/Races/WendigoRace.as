@@ -65,7 +65,7 @@ public class WendigoRace extends Race {
 						function (body:BodyData):Boolean {
 							return body.hasVagina && body.biggestTitSize >= 8 || !body.hasVagina && body.biggestTitSize == 0
 						}, +1)
-				.customRequirement("","thickness less then 41",
+				.customRequirement("","thickness less than 41",
 						function (body:BodyData):Boolean {
 							return body.player.thickness < 41
 						}, +1)

@@ -182,7 +182,7 @@ public function postFightOptions(hpVictory:Boolean):void {
 		outputText("She heaves a breath before speaking up, \"<i>Well…</i>\" Once more, she tries to lever herself up, using her spear as a crutch, but even then, she can’t do much more than get a few legs underneath her before falling again. \"<i>You...Beat me.</i>\" Her upper body is still upright, but her eyes are half-closed. Clearly she gave her all. \"<i>...What now?</i>\"\n\n");
 	}
 	else {
-		outputText("Tyrantia’s shaking legs finally give out, and she drops her phallic spear, both of her meaty hands dropping to her cunt-flap. Ignoring you entirely, she begins to grab at the flap, pulling the steel up and revealing a large-labed, drooling cunny. Wasting no time, she begins jilling herself off, breathing heavily from both exhaustion and arousal.\n\n");
+		outputText("Tyrantia’s shaking legs finally give out, and she drops her phallic spear, both of her meaty hands dropping to her cunt-flap. Ignoring you entirely, she begins to grab at the flap, pulling the steel up and revealing a large-lipped, drooling cunny. Wasting no time, she begins jilling herself off, breathing heavily from both exhaustion and arousal.\n\n");
 		outputText("\"<i>Fuck, no. Not now, you…</i>\" She moans, her armored chest heaving. Her black aura is nearly gone, but you can see a pink glow coming from her eyes. \"<i>What do you want?</i>\"\n\n");
 	}
 	LevelingHerself();

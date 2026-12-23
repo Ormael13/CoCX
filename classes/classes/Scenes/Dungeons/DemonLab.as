@@ -1036,7 +1036,7 @@ public class DemonLab extends DungeonAbstractContent implements SaveableState {
             addButton(0, "Next", TelAdreBring);
         }
         if (WayOutBlocked) {
-            outputText("You can't budge this steel door, no matter how hard you strike it. Perhaps inside the facility, you'll find a a way to unblock the door?\n\n");
+            outputText("You can't budge this steel door, no matter how hard you strike it. Perhaps inside the facility, you'll find a way to unblock the door?\n\n");
             if (NightwalkerLabstate < 2) {
                 outputText("You haven't rid this place of the Nightwalker's influence. You feel you shouldn't let such a dangerous project remain.\n\n");
             }

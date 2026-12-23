@@ -1341,7 +1341,7 @@ private function curingMummy():void {
 	if (player.hasItem(consumables.VITAL_T, 5) && player.hasItem(consumables.PPHILTR, 5)) {
 		player.destroyItems(consumables.VITAL_T, 5);
 		player.destroyItems(consumables.PPHILTR, 5);
-		outputText("Evangeline nods as you bring her the ingredients, getting to work. As soon as the potion is finished she pours it over your bandages, causing them to smoke and crumble. The first thing you do as the nasty things peels off is head back to to the desert and look for your gear. Thankfully it doesn't take you long to find it in a chest not too far from the spot where the jackal messed you up. Gosh, it feels good to be alive, like REALLY alive.\n\n");
+		outputText("Evangeline nods as you bring her the ingredients, getting to work. As soon as the potion is finished she pours it over your bandages, causing them to smoke and crumble. The first thing you do as the nasty things peels off is head back to the desert and look for your gear. Thankfully it doesn't take you long to find it in a chest not too far from the spot where the jackal messed you up. Gosh, it feels good to be alive, like REALLY alive.\n\n");
 		if (player.weapon.isNothing && flags[kFLAGS.AETHER_DEXTER_TWIN_AT_CAMP] < 1 && flags[kFLAGS.PLAYER_DISARMED_WEAPON_ID] != 0) {
 			player.setWeapon(ItemType.lookupItem(flags[kFLAGS.PLAYER_DISARMED_WEAPON_ID]) as Weapon);
 			flags[kFLAGS.PLAYER_DISARMED_WEAPON_ID] = 0;

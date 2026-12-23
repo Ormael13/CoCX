@@ -515,7 +515,7 @@ public final class WeaponLib extends ItemConstants
 				.withEffect(IELib.ScaleAttack_Str, 180) as Weapon;
 		public const DSWORD_:Weapon = new Weapon(
 				"DSwords", "DualSwords", "dual swords", "a pair of swords", "slashes", 10, 800,
-				"A pair of swords made of the finest steel,usefulfor fight groups of enemies.",
+				"A pair of swords made of the finest steel, useful for fighting groups of enemies.",
 				WT_SWORD, WSZ_MEDIUM, true);
 		public const DSSPEAR:Weapon = new Weapon(
 				"DSSpear", "Demon Sn Spear", "demon snake spear", "a demon snake spear", "piercing stab", 60, 4800,
@@ -1059,7 +1059,7 @@ public final class WeaponLib extends ItemConstants
 				WT_DAGGER, WSZ_SMALL);
 		public const TRASAXE:Weapon = new Weapon(
 				"TraSAxe","Train.S.Axe", "soul training axe", "a soul training axe", "cleave", 4, 300,
-				"This axe was specially forged and enchanted to help novice soul cultivatiors to train their soulforce.  Still if situation calls for it it could be used as a normal weapon.",
+				"This axe was specially forged and enchanted to help novice soul cultivators train their soulforce. If the situation calls for it, you can also use it as a normal weapon.",
 				WT_AXE, WSZ_MEDIUM);
 		public const TRIDAG :Weapon = new Weapon(
 				"TriDag ","TriDagger","tri-dagger","a tri-dagger","stab",4,320,

@@ -2193,7 +2193,7 @@ private function giveKatABulbousPepper():void {
 	clearOutput();
 	outputText("You hold out your bulbous canine pepper and ask if she'd like to eat it.\n\n");
 	if (!hasCock()) {
-		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she replies.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
+		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she replies.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
 		outputText("\"<i>Oh please " + playerText() + ", don't leave me to deal with this feeling on my own.</i>\"");
 		dynStats("lus", 10 + player.lib / 20, "scale", false);
 		player.consumeItem(consumables.BULBYPP);
@@ -2288,7 +2288,7 @@ private function giveKatADoublePepper():void {
 	clearOutput();
 	if (!hasCock()) {
 		outputText("You hold out your double canine pepper and ask if she'd like to eat it.\n\n");
-		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she replies.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
+		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she replies.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
 		outputText("\"<i>Oh please " + playerText() + ", don't leave me to deal with this feeling on my own.</i>\"");
 	}
 	else if (cockNumber == 1) {
@@ -2330,7 +2330,7 @@ private function giveKatAOverlyLargePepper():void {
 	var kathSubEnough:Boolean = submissiveness() >= 4 || (submissiveness() >= 2 && flags[kFLAGS.KATHERINE_URTA_TIMES_SEX] > 0); //May as well test this just once
 	if (!hasCock()) {
 		outputText("You wave an overly large canine pepper in front of Katherine's nose and she drinks in the spicy scent.\n\n");
-		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she says.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
+		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she says.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
 		outputText("\"<i>Oh please " + playerText() + ", don't leave me to deal with this feeling on my own.</i>\"");
 		dynStats("lus", 10 + player.lib / 20, "scale", false);
 		player.consumeItem(consumables.LARGEPP);
@@ -2461,7 +2461,7 @@ private function giveKatAKnottyPepper():void {
 	clearOutput();
 	outputText("You show Kath the knotted canine pepper and ask if it brings back any memories.\n\n");
 	if (!hasCock()) {
-		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she says.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
+		outputText("\"<i>I'm pretty sure that won't have any effect on me,</i>\" she says.  \"<i>But they do taste nice, so as long as you don't mind...</i>\"  She smiles and takes the pepper, munching it down.  With a moan she " + clothesLowerChoice("pushes a hand down her shorts", "hikes up her skirt", "opens the folds of her bodysuit", "hikes up her dress", "parts her robe") + " and starts rubbing her clit.\n\n");
 		outputText("\"<i>Oh please " + playerText() + ", don't leave me to deal with this feeling on my own.</i>\"");
 		dynStats("lus", 10 + player.lib / 20, "scale", false);
 		player.consumeItem(consumables.KNOTTYP);

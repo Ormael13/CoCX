@@ -217,8 +217,8 @@ public class BattlefieldOuter extends BaseContent
 	private function findNothing():void {
 		clearOutput();
 		if (rand(4) == 0) {
-			outputText("You spend almost an hour exploring this deserted battlefield but you don't manage to find anything interesting. After checking another pile of weapons you hear some noise coming from nearby. Intrigued you cautiously approach source of it, which turns to be... " + (rand(2) == 0 ? "demons" : "imps") + ". Whole group of them running straight at you. ");
-			outputText("As they approach you ready your [weapon] but... the first ones after reaching you jsut give you a short glance and just pass by. Then another one and one more pass you by almost looking like they just seen you as merely obstacle to avoid during their run. Then you hear some fragments of the words they seems to talks form time to time.\n\n");
+			outputText("You spend almost an hour exploring this deserted battlefield but you don't manage to find anything interesting. After checking another pile of weapons you hear some noise coming from nearby. Intrigued you cautiously approach source of it, which turns to be... " + (rand(2) == 0 ? "demons" : "imps") + ". A whole group of them running straight at you. ");
+			outputText("As they approach, you ready your [weapon], but... the first few barely glance at you as they pass. Then another runs past, and another, as if you were just an obstacle in their path. Every now and then, you catch a few words of their conversation.\n\n");
 			outputText("\"<i>...ster or the fog will catch up to u...</i>\", \"<i>...ut there is <b>SOMETHING</b> insid...</i>\", \"<i>...us..t reeee....port b...</i>\"\n\n");
 			outputText("After the last one of them passes you by, they soon vanish into the distance behind you. What just happened? Usually laid-back and horny " + (rand(2) == 0 ? "demons" : "imps") + " were actually running away? From fog? As you think over it, you notice something moving slightly in the direction they came. ");
 			outputText("Some grey, maybe black colored shape seemly wiggling as it like moving in your direction." + (silly() ? " Oh are you approaching me?" : "") + " Bit tired and on the edge due to meeting potential enemies moments ago you decide to return this time. Maybe next time you will check out closer that 'fog' or whatever it's.");
@@ -244,7 +244,7 @@ public class BattlefieldOuter extends BaseContent
 
 	public function takeWrathMech():void {
 		clearOutput();
-		outputText("As you explore the battlefield, you come up on what appears to be the wreckage of several gigantic metal armors. At least it would seem so initially. Further inspection reveals that the armor is of mechanical origin. Thanks to your goblin knowledge, you quickly identify this as a a mech model, but not one you're typically used to. ");
+		outputText("As you explore the battlefield, you come up on what appears to be the wreckage of several gigantic metal armors. At least it would seem so initially. Further inspection reveals that the armor is of mechanical origin. Thanks to your goblin knowledge, you quickly identify this as a mech model, but not one you're typically used to. ");
 		outputText("A notable difference is that this suit is bipedal. It's highly damaged but with some material from the scrapyard, and a little work, you could put it back into working shape! ");
 		if (player.hasStatusEffect(StatusEffects.PCDaughtersWorkshop)) {
 			var item:Vehicles;

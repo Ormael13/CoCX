@@ -768,7 +768,7 @@ public class CampUpgrades extends BaseContent {
         clearOutput();
         outputText("Your massive sparring ring looks great, but you feel it's unable to keep up with the intensity of your sparring of late. The wooden elements have splintered and crack from collateral damage and people being throwing into them. You consider if there's a way to fix or perhaps improve them. Consulting the construction guide betrays how to improve most of it with stone.");
         flags[kFLAGS.CAMP_UPGRADES_SPARING_RING] += 1;
-        outputText("\n\nYou work tirelessly on the the arena, and by the end, the ring has floor made of stone. Some of the seats around it also have been remade with firm, stable versions that can withstand a higher capacity of spectators. On one side, five dummies have been improved by reinforcing the post with stone.");
+        outputText("\n\nYou work tirelessly on the arena, and by the end, the ring has floor made of stone. Some of the seats around it also have been remade with firm, stable versions that can withstand a higher capacity of spectators. On one side, five dummies have been improved by reinforcing the post with stone.");
         player.addStatusValue(StatusEffects.TrainingNPCsTimersReduction, 1, -1);
         buildWithHelpers(4050, true, 8, 6, 4);
     }

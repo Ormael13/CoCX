@@ -35,7 +35,7 @@ public class DarkSlimeEmpressScene extends BaseContent {
 				outputText("\"<i>I hope you are in the mood, because soon you and I are going to become very.. intimate.</i>\"\n\n");
 			}
 			else{
-				outputText("As you enter the next room,  you’re greeted by a odd sight. \nThe floor is covered in purple goo. Just as you wonder what happened here, you see her. \n");
+				outputText("As you enter the next room, you’re greeted by an odd sight. \nThe floor is covered in purple goo. Just as you wonder what happened here, you see her. \n");
 				outputText("A familiar figure, a dark purple, slimy woman. She looks up at you, rage visible in her eyes.\n\n");
 				outputText("\"<i><b>YOU!</b></i>\" she yells as some of the purple goo seals the room's entrance.\n");
 				if (player.isRaceCached(Races.SLIME) || player.isRaceCached(Races.MAGMASLIME) || player.isRaceCached(Races.DARKSLIME))outputText("\"<i>I'm going to enjoy ripping my crown out of you.</i>\""); 
@@ -44,8 +44,8 @@ public class DarkSlimeEmpressScene extends BaseContent {
 			}
 		}
 		if (flags[kFLAGS.ENCOUNTERED_DARKSLIME_EMPRESS] == 3){
-			outputText("As you enter the next room, you're greeted to a odd, yet familiar sight." +
-			"\nThe floor is covered in purple goo, and a empty makeshift throne sits empty; reminding you of the fallen sovereign who's life you claimed as your own." +
+			outputText("As you enter the next room, you're greeted by an odd yet familiar sight." +
+			"\nThe floor is covered in purple goo. An empty makeshift throne reminds you of the fallen sovereign whose life you claimed as your own." +
 			"\nYou grab up some of the goo covering the floor and leave.\n\n");
 			
 			inventory.takeItem(consumables.DSLIMEJ,endEncounter)

@@ -754,7 +754,7 @@ public function alvinaThirdEncounterTakeHer():void
 		outputText("She then looks at you and gives you a genuine and sorry smile.\n\n");
 		outputText("\"<i>I am not long for this world. My body will soon break apart but if I have regrets now there may only be one and it's that we never became true lovers. After I lost everything I thought I would never feel again but you proved me wrong. I cannot keep on living and eventually lose you too… it would break whatever is left of my sense of self. If we are to forever be on opposing sides then so be it I want you to win, because this what the [name] I believe in would do. Could you.. could you hold my hand… one last time?</i>\"\n\n");
 		outputText("Her body begins collapsing into lights of mana as you swiftly take her hand and apologize to her.\n\n");
-		outputText("\"<i>What are you even apologizing for? I only regret that you didn't appear in this world sooner and catched me before I slipped.</i>\"\n\n");
+		outputText("\"<i>What are you even apologizing for? I only regret that you didn't appear in this world sooner and caught me before I slipped.</i>\"\n\n");
 		outputText("Alvina suddenly takes the initiative and kisses you for the first and last time before her body completely vanishes. The proof of a love found and then just as swiftly lost. The only thing remaining of the fallen archmage is her broken phylactery, a reminder that Alvina Shadowmantle the witch from which the demon calamity began once upon a time did live on Mareth.\n\n");
 		outputText("With a heavy heart you pick up the broken pendant if only as a memento. She deserved better than this.\n\n");
 		explorer.stopExploring();

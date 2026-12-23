@@ -248,7 +248,7 @@ import classes.CoC;
 				}
 				if (CoC.instance.transformations.EyesPlantColors.isPossible() && changes < changeLimit && rand(4) == 0) {
 					CoC.instance.transformations.EyesPlantColors.applyEffect(false);
-					outputText("\n\nYou blink and stumble, a wave of vertigo threatening to pull your [feet] from under you.  As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized.  Your vision has been changed somehow absorbing more light then normal. When you go look into a water puddle you notice your the changes in full. <b>Your eyes color has changed to [eyecolor].</b>");
+					outputText("\n\nYou blink and stumble, a wave of vertigo threatening to pull your [feet] from under you.  As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized.  Your eyes seem to take in more light than usual. When you look at your reflection in a puddle, you see the full extent of the change. <b>Your eyes are now [eyecolor].</b>");
 					changes++;
 				}
 				if (player.faceType != Face.HUMAN && changes < changeLimit && rand(4) == 0) {

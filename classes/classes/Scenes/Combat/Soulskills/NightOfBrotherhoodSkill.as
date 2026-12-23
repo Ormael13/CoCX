@@ -141,8 +141,8 @@ public class NightOfBrotherhoodSkill extends AbstractSoulSkill implements Saveab
 		}
 		var damage:Number = calcDamage(monster, wrathRestore);
 		if (display) {
-			outputText("You start concentrate on the wrath flowing in your body, your veins while imaging a joy of sharing storm of sisterhood with enemy. Shortly after that wrath starts to gather around your hands till it envelop your hands in ligthing.\n\n");
-    		outputText("With joy, you sends a mass of ligthing toward [themonster] while mumbling about 'sharing the storm of sisterhood'. ");
+			outputText("You concentrate on the wrath flowing through your veins, imagining the joy of sharing the night of brotherhood with your enemy. Soon that wrath gathers around your hands, enveloping them in shadows.\n\n");
+			outputText("With joy, you send a mass of shadows toward [themonster] while mumbling about 'sharing the night of brotherhood'. ");
 		}
 		doPlayerDarknessDamage(damage, true, display);
 		if (display) outputText("\n\n");

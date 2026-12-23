@@ -510,7 +510,7 @@ public class Frosty extends TelAdreAbstractContent {
 
     private function spankHer():void {
         clearOutput();
-        outputText("You give her a look, saying \"Did you seriously just ask that?\". She gets the point, and reluctantly agrees with you, mumbling under her breath anout why she even added stupid-ass spanking in the first place."
+        outputText("You give her a look, saying \"Did you seriously just ask that?\". She gets the point, and reluctantly agrees with you, mumbling under her breath about why she even added stupid-ass spanking in the first place."
             + "\n\n"
             + "Frosty pulls a big fancy chair out from under the counter, carries it over to the side of the booth and plops it down. It’s a bit \"crooked\" when she puts it down and she continues to adjust the chair until it’s \"straight\". She’s obviously procrastinating, you clear your throat and say you don’t mind sitting on a \"crooked\" chair. She quickly takes her hands off the chair, getting caught in the act, so to speak.  She gestures to the chair’s cushion, wanting you to sit but you sense there is something missing. You walk over to the counter and reach under there. "
             + "\n\n"

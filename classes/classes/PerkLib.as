@@ -783,8 +783,8 @@ public class PerkLib
 				"You may ignore all constraints from a dedicated path and may even learn its opposite as a prestige class. (+80% spellpower bonus)",
 				"You've chosen the 'Ultimate Magic' perk. You may ignore all constraints from a dedicated path and may even learn its opposite as a prestige class. (+80% spellpower bonus)");
 		public static const ChallengingShoutEx:PerkType = mk("Challenging shout (Ex)", "Challenging shout (Ex)",
-				"Allow to automaticaly use weakened Warrior Shout special at the combat round end if wrath is below 500.",
-				"You've chosen the 'Challenging shout (Ex)' perk. Allow to automaticaly use weakened Warrior Shout special at the combat round end if wrath is below 500.");
+				"Automatically use a weakened version of Warrior Shout at the end of each combat round if your wrath is below 500.",
+				"You've chosen the 'Challenging shout (Ex)' perk. Automatically use a weakened version of Warrior Shout at the end of each combat round if your wrath is below 500.");
 		public static const ChallengingShoutSu:PerkType = mk("Challenging shout (Su)", "Challenging shout (Su)",
 				"Warrior Shout special can be used any turn but amount of gained wrath would depend how long it was used last time in combat. (4% per turn up to 40% after 10 turns)",
 				"You've chosen the 'Challenging shout (Su)' perk. Warrior Shout special can be used any turn but amount of gained wrath would depend how long it was used last time in combat. (4% per turn up to 40% after 10 turns)");
@@ -1151,8 +1151,8 @@ public class PerkLib
 				"When using Psychic Barrier resistance to psychic attacks is increased. (+40% to psychic resistance and cost of activation/sustain is increased by 200% of base cost)",
 				"You've chosen the 'Psychic Shield' perk. When using Psychic Barrier resistance to psychic attacks is increased. (+40% to psychic resistance and cost of activation/sustain is increased by 200% of base cost)");
 		public static const SuperiorPsychicBarrier:PerkType = mk("Superior Psychic Barrier", "Superior Psychic Barrier",
-				"Superior version of Psychic Barrier that additionaly boost phys/magic resistance by 20% and giving very minor (2%) boost to toughness. (cost of activation/sustain increased by 50% of base cost)",
-				"You've chosen the 'Superior Psychic Barrier' perk. Superior version of Psychic Barrier that additionaly boost phys/magic resistance by 20% and giving very minor (2%) boost to toughness. (cost of activation/sustain increased by 50% of base cost)");
+				"This superior version of Psychic Barrier also boosts physical and magical resistance by 20% and toughness by 2%. Activation and upkeep each cost 50% more than the base cost.",
+				"You've chosen the 'Superior Psychic Barrier' perk. This superior version of Psychic Barrier also boosts physical and magical resistance by 20% and toughness by 2%. Activation and upkeep each cost 50% more than the base cost.");
 		public static const SuperiorPsychicShield:PerkType = mk("Superior Psychic Shield", "Superior Psychic Shield",
 				"With Superior Shield resistance to psychic attacks when using Psychic Barrier. (+80% to psychic resistance and cost of activation/sustain is increased by 100% of base cost)",
 				"You've chosen the 'Superior Psychic Shield' perk. With Superior Shield resistance to psychic attacks when using Psychic Barrier. (+80% to psychic resistance and cost of activation/sustain is increased by 100% of base cost)");
@@ -1166,8 +1166,8 @@ public class PerkLib
 				"You can now tame 2 more monsters but they can only be used for adding to other monster creating or expanding group. They won't be controlled in combat but they count for 'Working Together' perk effect.",
 				"You've chosen the 'More Apes' perk. You can now tame 2 more monsters but they can only be used for adding to other monster creating or expanding group. They won't be controlled in combat but they count for 'Working Together' perk effect.");
 		public static const EvenMoreApes:PerkType = mk("Even More Apes", "Even More Apes",
-				"You can have up to 4 extra tamed monsters that only use is to expand existing groups of monsters you control. Additionaly groups can have 2 extra monsters.",
-				"You've chosen the 'Even More Apes' perk. You can have up to 4 extra tamed monsters that only use is to expand existing groups of monsters you control. Additionaly groups can have 2 extra monsters.");
+				"You can tame up to 4 extra monsters solely to expand groups you already control. Each group can hold 2 additional monsters.",
+				"You've chosen the 'Even More Apes' perk. You can tame up to 4 extra monsters solely to expand groups you already control. Each group can hold 2 additional monsters.");
 		public static const WhereAreYouGettingAllTheseApesFrom:PerkType = mk("Where are you getting all these Apes from?", "Where are you getting all these Apes from?",
 				"You have up to 6 extra tamed monsters that only use is to expand existing groups of monsters you control. Each group you made could have 3 more apes. One extra monster group is barely worth the meantion.",
 				"You've chosen the 'Where are you getting all these Apes from?' perk. You have 6 more extra tamed monsters that only use is to expand existing groups of monsters you control. Each group you made could have 3 more apes. One extra monster group is barely worth the meantion.");
@@ -1178,8 +1178,8 @@ public class PerkLib
 				"Double all elemental ability damage and further double the efficiency of effect against enemies weak to your element.",
 				"You've chosen the 'Elemental Majesty' perk. Double all elemental ability damage and further double the efficiency of effect against enemies weak to your element.");
 		public static const CloudNumber9:PerkType = mk("Cloud Number 9", "Cloud Number 9",
-				"After taming ninth monster you're literally on cloud number 9.",
-				"You've chosen the 'Cloud Number 9' perk. After taming ninth monster you're literally on cloud number 9.");
+				"After taming your ninth monster, you're literally on cloud number 9.",
+				"You've chosen the 'Cloud Number 9' perk. After taming your ninth monster, you're literally on cloud number 9.");
 		public static const ThereIs10TypesOfTamedMonsters:PerkType = mk("There is 10 types of tamed monsters", "There is 10 types of tamed monsters",
 				"There is 10 types of tamed monsters: those that bend and those that don't.",
 				"You've chosen the 'There is 10 types of tamed monsters' perk. There is 10 types of tamed monsters: those that bend and those that don't.");
@@ -5475,7 +5475,7 @@ public class PerkLib
 				"You have chosen the 'Job ( Advanced ): Gunslinger' perk, training yourself to become a(n) Gunslinger.").withBuffs({'wis.mult':0.10,'maxfatigue_base':10});
 		public static const JobHaruspex:PerkType = mk("Job: Haruspex", "Job ( Advanced ): Haruspex",
 				"You've mastered the art of making skeletons.",
-				"You have chosen the 'Job ( Advanced ): Haruspex' perk, training yourself to become a(n) skeletons controler.").withBuffs({'int.mult':0.05,'wis.mult':0.05});
+				"You have chosen the 'Job ( Advanced ): Haruspex' perk, training yourself to control skeletons.").withBuffs({'int.mult':0.05,'wis.mult':0.05});
 		public static const JobHealer:PerkType = mk("Job: Healer", "Job ( Advanced ): Healer",
 				"You've trained in using more effectively heal spells and effects.",
 				"You have chosen the 'Job ( Advanced ): Healer' perk, training yourself to become a(n) Healer.").withBuffs({'int.mult':0.05,'wis.mult':0.05});
@@ -5670,7 +5670,7 @@ public class PerkLib
 		public static const EnemyPlantType:PerkType = mk("Plant-type enemy", "Plant-type enemy", "");
 		public static const EnemyTrueAngel:PerkType = mk("True Angel-type enemy", "True Angel-type enemy", "");
 		public static const EnemyTrueDemon:PerkType = mk("True Demon-type enemy", "True Demon-type enemy", "");
-		public static const EnemyResiliance:PerkType = mk("Resiliance Enemy", "Resiliance Enemy", "");// shorten 5 times stun-like effects duration
+		public static const EnemyResiliance:PerkType = mk("Resiliance Enemy", "Enemy Resilience", "");// shorten 5 times stun-like effects duration
 		public static const EnemyUndeadType:PerkType = mk("Undead-type enemy", "Undead-type enemy", "");
 		public static const FireNature:PerkType = mk("Fire Nature", "Fire Nature", "");
 		public static const FireVulnerability:PerkType = mk("Fire Vulnerability", "Fire Vulnerability", "");

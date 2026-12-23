@@ -2254,7 +2254,7 @@ public class CampMakeWinions extends BaseContent
 		public function makeSemiTemporalStoneGolem():void {
 			clearOutput();
 			if (player.hasStatusEffect(StatusEffects.SemiTemporalGolems) && player.statusEffectv4(StatusEffects.SemiTemporalGolems) == 3) {
-				outputText("You can't keep more then three semi-temporal golems.");
+				outputText("You can't keep more than three semi-temporal golems.");
 				doNext(accessMakeWinionsMainMenu);
 				return;
 			}

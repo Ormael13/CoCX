@@ -117,7 +117,7 @@ use namespace CoC;
 		{
 			var str:String = "";
 			str += "This towering horror combines the traits of a man, a goat and a bat, it's pair of 36 inches horsecocks bubbling constantly with cum as they are jerked. Its four sets of bat wings flap at mismatched intervals and its barbed heart shaped tail whips from one side to another. Four tentacles tipped with what appears to be vagina’s flail from each side of his back to just in front of his wings.  ";
-			str += "It's eyes are glazed in a state of constant orgasm yet seems to focus every now and then on you, acknowledging your presence as if deep down the shadow of this abomination’s consciousness still lingers. The goat faced nightmare groans curses, the first pair of hands jerking his dicks, while the other is constantly waving arcane signs in the air, whether to enhance his own maddening pleasures or yours.";
+			str += "Its eyes are glazed in a state of constant orgasm yet seems to focus every now and then on you, acknowledging your presence as if deep down the shadow of this abomination’s consciousness still lingers. The goat faced nightmare groans curses, the first pair of hands jerking his dicks, while the other is constantly waving arcane signs in the air, whether to enhance his own maddening pleasures or yours.";
 			return str;
 		}
 		

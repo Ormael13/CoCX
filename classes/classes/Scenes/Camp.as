@@ -4494,7 +4494,7 @@ public class Camp extends NPCAwareContent{
 			//Ayane
 			if (flags[kFLAGS.AYANE_FOLLOWER] >= 2) {
 				if (timeQ != 1) outputText("\nYou tell Ayane you wish to rest for a few hours. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
-				else outputText("\nYou tell Ayane you wish to rest for a hour. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
+				else outputText("\nYou tell Ayane you wish to rest for an hour. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
 			}
 			//Marble withdrawal
 			if (player.hasStatusEffect(StatusEffects.MarbleWithdrawl)) {

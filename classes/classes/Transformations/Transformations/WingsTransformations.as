@@ -464,7 +464,7 @@ public class WingsTransformations extends MutationsHelper {
 					desc += "<b>In the end, your pair of now avian wings will carry you to skies with ease.</b>";
 				} else {
 					desc += "A sudden ache overcomes your back, when you’re at the middle of your daily routine. Knowing from before how hazardous is the food found on the wilds of Mareth, you curse the strange seed that you’ve just eat for this painful state.";
-					desc += "Before you can find something to soothe the pain, a piercing sensation of something tearing its way of of your flesh and skin makes you lose the balance and fall. Instinctively, you take off the upper part of your [armor] so anything that it’s growing from back there makes they way out without any trouble.";
+					desc += "Before you can find something to soothe the pain, you feel something tearing its way through your skin. The sharp pain makes you lose your balance and you fall. Instinctively, you take off the upper part of your [armor] to give whatever is growing out of your back room to emerge.";
 					desc += "When everything finishes, you take a look at your backside, noticing two shapes sprouting from your upper back. They grow and grow, and when you recognize them as wings, they’ve already grown to carry with your body ease through the skies. Once the growth stops, you extend them and flex your newly gained bones and muscles. <b>Seems like you’ve gained a pair of avian wings!</b>";
 				}
 

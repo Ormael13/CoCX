@@ -464,7 +464,7 @@ public class MagicSpecials extends BaseCombatContent {
 						bd.disable("Your wrath is too low to enter this state!");
 					}
 					if (player.statStore.hasBuff("AsuraForm")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-						bd.disable("You are under transformantion effect incompatibile with Crinos Shape!");
+						bd.disable("Your current transformation is incompatible with Crinos Shape!");
 					}
 					favbd(bd, "Crinos Shape");
 				}
@@ -515,7 +515,7 @@ public class MagicSpecials extends BaseCombatContent {
 						bd.disable("Your wrath is too low to enter this state!");
 					}
 					if (player.statStore.hasBuff("CrinosShape")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-						bd.disable("You are under transformantion effect incompatibile with Asura Form!");
+						bd.disable("Your current transformation is incompatible with Asura Form!");
 					}
 					favbd(bd, "Asura Form");
 				}
@@ -7423,7 +7423,7 @@ public class MagicSpecials extends BaseCombatContent {
 		if (player.statusEffectv2(StatusEffects.SummonedElementalsAir) >= 31) windwallduration += 3;
 		windwallduration *= 2;
 		player.createStatusEffect(StatusEffects.WindWall, 0, windwallduration, 0, 0);
-		outputText("You call on your elemental projecting a air wall between you and [themonster] to deflect incoming projectiles.\n\n");
+		outputText("You call on your elemental projecting an air wall between you and [themonster] to deflect incoming projectiles.\n\n");
 		enemyAI();
 	}
 

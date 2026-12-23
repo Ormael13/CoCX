@@ -18,7 +18,7 @@ import classes.Scenes.SceneLib;
 
 public function firstMeetingIridesian():void {
 	clearOutput();
-	outputText("As you wander the battlefield you hear nearby sounds of the battle. Walking into that direction you finds large group of imps battling lone person dressed into robe. From under the hood sticks out medium length single horn and through holes on the back extends many pairs of tentacle-like appendixes.\n\n");
+	outputText("As you wander the battlefield, you hear fighting nearby. Following the sounds, you find a large group of imps battling a lone robed figure. A single horn of medium length sticks out from under the hood, and many pairs of tentacle-like appendages extend through holes in the back of the robe.\n\n");
 	outputText("\"<i>Begone foul creatures!!!</i>\" you can hear the sole figure yelling occasionally when another imp fell after one of back tentacles tips glowing for brief moment. In few minutes you spends watching it deals with most of remaining imps as the rest flee in all directions. Then he turns his attention toward you.\n\n");
 	outputText("\"<i>Another Tarnished One?</i>\" he speaks slowly until assuming combat posture. \"<i>Rip or Tear? What you choose?</i>\"\n\n");
 	startCombat(new Iridesian());

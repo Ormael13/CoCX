@@ -21,7 +21,7 @@ public class Barometz extends Monster
 		}
 		public function baroGrappleStruggle():void {
 			clearOutput();
-			outputText("You struggle to break from from the entanglement ");
+			outputText("You struggle to break from the entanglement ");
 			if (SceneLib.combat.struggleCentralizedCheck()) {
 				outputText("and succeed!");
 				player.removeStatusEffect(StatusEffects.Tentagrappled);

@@ -13823,7 +13823,7 @@ public final class Mutations extends MutationsHelper {
                     if (rand(2) == 0) player.cocks[temp].cockLength--;
                     if (player.cocks[temp].cockLength >= 9) player.cocks[temp].cockLength -= rand(3) + 1;
                     if (player.cocks[temp].cockLength / 6 >= player.cocks[temp].cockThickness) {
-                        outputText("  Luckily, it doen’t seem to have lost its previous thickness.");
+                        outputText("  Luckily, it doesn’t seem to have lost its previous thickness.");
                     } else {
                         player.cocks[temp].cockThickness = player.cocks[temp].cockLength / 6;
                     }
@@ -16164,7 +16164,7 @@ public final class Mutations extends MutationsHelper {
         //-Raises intelligence to 80.
         if (changes < changeLimit && rand(3) == 0 && MutagenBonus("int", 1)) {
             outputText("[pg]Patience is the key to any successful behavior, whether in battle or careful planning.");
-            outputText("\nYour mind keep readying new plans and strategy to ambush your future foes as your brain start processing logic way better then you used to.");
+            outputText("\nYou think more clearly than before. New plans and strategies for ambushing your foes keep springing to mind as your brain improves at processing logic.");
             changes++;
         }
         //-Decrease strength toward 30
@@ -18530,7 +18530,7 @@ public final class Mutations extends MutationsHelper {
             }
             if ((!InCollection(player.skinColor, MelkieRace.MelkieSkinColors) && changes < changeLimit && rand(4) == 0)) {
                 player.skinColor = randomChoice(MelkieRace.MelkieSkinColors);
-                outputText("[pg]Your skin suddenly lightens. While lighter skin won't help you against cold weither you got the feeling that, despite this and against all logic, you won't die from freezing either, must be something related to Melkies.<b> You now have " + player.skinColor + " skin.</b>");
+                outputText("[pg]Your skin suddenly lightens. Lighter skin won’t protect you from the cold, yet somehow you get the feeling you won’t freeze to death. It must have something to do with Melkies.<b> You now have " + player.skinColor + " skin.</b>");
                 changes++;
             }
 
@@ -18877,7 +18877,7 @@ public final class Mutations extends MutationsHelper {
 			}
 			if (transformations.EyesBarometzColors.isPossible() && changes < changeLimit && rand(2) == 0) {
 				transformations.EyesBarometzColors.applyEffect(false);
-				outputText("\n\nYou blink and stumble, a wave of vertigo threatening to pull your [feet] from under you.  As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized.  Your vision has been changed somehow absorbing more light then normal. When you go look into a water puddle you notice your the changes in full. <b>Your eyes color has changed to [eyecolor].</b>");
+				outputText("\n\nYou blink and stumble, a wave of vertigo threatening to pull your [feet] from under you.  As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized.  Your eyes seem to take in more light than usual. When you look at your reflection in a puddle, you see the full extent of the change. <b>Your eyes are now [eyecolor].</b>");
 				changes++;
 			}
 			//Ears

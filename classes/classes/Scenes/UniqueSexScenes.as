@@ -520,7 +520,7 @@ public class UniqueSexScenes extends BaseContent
 					if (player.cocks[0].cockLength >= 15){
 						outputText(" as your force inches after inches of your bouncy");
 						if ((player.horseCocks() >= 1) || (player.kirinCocks() >= 1)) outputText(" equine");
-						outputText(" dick into your the your victims warm passage, [monster his] belly deforming to the shape of your enormous shaft");
+						outputText(" dick into your victims warm passage, [monster his] belly deforming to the shape of your enormous shaft");
 					}
 						outputText(". Now fully sheathed into your newest plug thrusting with wanton abandon as your charge quickly builds up within you. In a moment, you quickly begin unloading surge after surge of electricity into them." +
 							" The air crackles around you with latent, lustful shocks. You can't help but ");

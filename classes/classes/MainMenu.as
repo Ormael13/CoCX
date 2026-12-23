@@ -97,7 +97,7 @@ public class MainMenu extends BaseContent {
 		//Other Info
 		//outputText("\n<b>Fall of Eden</b> is worth a try too ^^");	//Does it even have any progress?
 		if (debug)
-			outputText("\n\n<b>DEBUG MODE ENABLED:  ITEMS WILL NOT BE CONSUMED BY USE.</b>");
+			outputText("\n\n<b>DEBUG MODE ENABLED:  USING ITEMS WILL NOT CONSUME THEM.</b>");
 		if (settings.spritesOff)
 			outputText("\n\n<b>Sprites disabled.</b>");
 		if (flags[kFLAGS.EASY_MODE_ENABLE_FLAG])

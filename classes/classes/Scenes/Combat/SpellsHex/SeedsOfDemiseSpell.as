@@ -59,7 +59,7 @@ public class SeedsOfDemiseSpell extends AbstractHexSpell {
 	override public function advance(display:Boolean):void {
 		if (monster.statusEffectv1(StatusEffects.SeedsOfDemise) <= 0) {
 			if (display) {
-				outputText("Your latent curse flares up inflicting the cummulated suffering of all the past wounds it has taken since you sowed the seed of demise! ");
+				outputText("Your latent curse flares up inflicting the accumulated suffering of all the past wounds it has taken since you sowed the seed of demise! ");
 			}
 			var seedsCurse:Number = 0;
 			seedsCurse += monster.statusEffectv2(StatusEffects.SeedsOfDemise);

@@ -193,7 +193,7 @@ public final class ArmorLib extends ItemConstants
 					'teasedmg': 5
 				})
 				.withTag(A_REVEALING) as Armor;
-		public const IQG:Armor = new Armor("I.Q.Gown","I.Q.Gown","Ice Queen Gown","a Ice Queen Gown",0,30,12000,"A gown, previously worn by the late Queen Sophia before her kingdom was buried under the snow by the frost titan. The queen is said to have perished as the restless spirits of her people rose from their icy tomb. Eternally cold and devoid of life's warmth, the spirits seek to steal whatever heat they can get from others if only to soothe their ice-coated flesh. Anyone wearing this dress shall have their hearts, blood and body freeze in exchange for an undying fortitude and control over ice and light.","Light")
+		public const IQG:Armor = new Armor("I.Q.Gown","I.Q.Gown","Ice Queen Gown","an Ice Queen Gown",0,30,12000,"A gown, previously worn by the late Queen Sophia before her kingdom was buried under the snow by the frost titan. The queen is said to have perished as the restless spirits of her people rose from their icy tomb. Eternally cold and devoid of life's warmth, the spirits seek to steal whatever heat they can get from others if only to soothe their ice-coated flesh. Anyone wearing this dress shall have their hearts, blood and body freeze in exchange for an undying fortitude and control over ice and light.","Light")
 				.withBuffs({
 					'spellcost': -0.60,
 					'teasedmg': 10

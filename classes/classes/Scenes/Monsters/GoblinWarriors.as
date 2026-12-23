@@ -27,7 +27,7 @@ public class GoblinWarriors extends Goblin
 			else {
 				outputText(capitalA + short + " pulls out a blue vial and uncaps it, swiftly downing its contents.");
 				if(HPRatio() < 1) {
-					outputText("  They looks to have recovered from some of their wounds!\n");
+					outputText("  They look to have recovered from some of their wounds!\n");
 					addHP((maxHP() / 4) * multiplier);
 				}
 				else outputText("  There doesn't seem to be any effect.\n");

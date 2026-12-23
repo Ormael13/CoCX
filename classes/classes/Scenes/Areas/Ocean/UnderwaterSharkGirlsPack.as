@@ -30,7 +30,7 @@ public class UnderwaterSharkGirlsPack extends Monster
 		}
 		private function sharkBiteAttack():void {
 			game.spriteSelect(SpriteDb.s_izma);
-			outputText("Your opponents takes a turn and charges at you at high speed, jaw open as they goes in for the kill, viciously biting you. You start to bleed in abundance the water around you turning red. ");
+			outputText("Your opponents takes a turn and charges at you at high speed, jaw open as they go in for the kill, viciously biting you. You start to bleed in abundance the water around you turning red. ");
 			var damage:Number = 0;
 			damage += eBaseDamage();
 			player.takePhysDamage(damage, true);

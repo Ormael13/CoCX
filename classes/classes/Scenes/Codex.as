@@ -332,7 +332,7 @@ import coc.view.ButtonDataList;
 			outputText("\n\nIf a female isn’t fertilised, her eggs pass after a few days and are usually eaten. Cockatrice numbers are few enough"
 				+" thanks to their hybrid nature, but also because of the difficulty in ensuring a ‘chicks’ safety. Cockatrices are known for"
 				+" having preferred partners, and while they are not usually monogamous,"
-				+" these preferred partners are the closest thing in cocktrice society to a romantic partner.");
+				+" these preferred partners are the closest thing in cockatrice society to a romantic partner.");
 			headerSub("Petrification");
 			outputText("While Cockatrice’s share the petrifying gaze of their basilisk father's, they use it very differently."
 				+" They do not rely on it as a weapon, their playful and upbeat nature means they use it in very creative ways. They trap their"

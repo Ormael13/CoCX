@@ -922,7 +922,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 					|| monster.hasStatusEffect(StatusEffects.Blind) || monster.hasStatusEffect(StatusEffects.InkBlind) || monster.hasStatusEffect(StatusEffects.Distracted)) {
 					bd = buttons.add("SneakAttack (R)", sneakAttackRangeMech).hint("Strike the vitals of a stunned, blinded or distracted opponent for heavy damage. (Range variant)");
 					if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
-					else if (!player.isUsingHowlingBansheeMechFriendlyRangeWeapons()) bd.disable("Your range weapon is not compatibile to be used in this special attack.");
+					else if (!player.isUsingHowlingBansheeMechFriendlyRangeWeapons()) bd.disable("You can't use your ranged weapon for this special attack.");
 					else if (flags[kFLAGS.SOULFORCE_STORED_IN_AYO_ARMOR] < 100 && player.soulforce < 100) bd.disable("<b>You are too low on SF reserves to use this option.</b>");
 					favbd(bd, "Sneak Attack Mech Ranged");
 				}
@@ -4939,7 +4939,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 		if (player.hasPerk(PerkLib.LionHeart)) damage *= 2;
 		damage = combat.physicalAbilityDamageAmplification(damage);
 		damage = Math.round(damage * combat.windDamageBoostedByDao());
-		outputText("You start to channel power into your body unleashing it it into the form of a mighty swirling tornado. [Themonster] is caught in it and carried into the windstorm taking hit from various other flying objects. ");
+		outputText("You channel power into your body and unleash it in the form of a mighty swirling tornado. [Themonster] is swept up in the windstorm and struck by flying debris. ");
 		doPlayerWindDamage(damage);
 		if (crit) {
 			outputText(" <b>*Critical Hit!*</b>");

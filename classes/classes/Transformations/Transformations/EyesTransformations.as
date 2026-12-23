@@ -148,7 +148,7 @@ public class EyesTransformations extends MutationsHelper {
 
 				TransformationUtils.applyTFIfNotPresent(transformations.EyesChangeColor(["bloody red"]), doOutput);
 
-				desc += "You blink and stumble, a wave of vertigo threatening to pull your [feet] from under you. As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized. Your vision has been changed somehow. <b>Your eyes has turned into those of orc.</b>";
+				desc += "You blink and stumble, a wave of vertigo threatening to pull your [feet] from under you. As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized. Your vision has changed somehow. <b>You now have the eyes of an orc.</b>";
 
 				if (doOutput) outputText(desc);
 				player.eyes.type = Eyes.ORC;

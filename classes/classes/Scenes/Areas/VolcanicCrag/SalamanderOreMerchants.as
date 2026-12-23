@@ -146,7 +146,7 @@ public class SalamanderOreMerchants extends BaseContent implements SaveableState
 		clearOutput();
 		switch(type){
 			case 1:
-				outputText("The salamander picks up your gems and hands you a steel pickaxe.\n\n\"<i>Finaly decided to get on the mining job seriously too? Sure heres a quality pickaxe it'll at least be better then that piece of rusted metal you’ve been using until now.</i>\"");
+				outputText("The salamander picks up your gems and hands you a steel pickaxe.\n\n\"<i>Finaly decided to get on the mining job seriously too? Sure heres a quality pickaxe it'll at least be better than that piece of rusted metal you’ve been using until now.</i>\"");
 				player.createKeyItem("Steel Pickaxe", 0, 0, 0, 0);
 				player.gems -= 500;
 				break;

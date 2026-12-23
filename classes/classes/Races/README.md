@@ -221,7 +221,7 @@ would add requirements:
 
 ### Mutations and bloodline bonuses
 
-Mutation and bloodline bonuses are configured with a special `addMutation` and `addBloodline` methods outside `addScores()` chain. The default mutation bonus is +1 per stage could be overriden.
+Configure mutation and bloodline bonuses with `addMutation` and `addBloodline` outside the `addScores()` chain. You can override the default mutation bonus of +1 per stage.
 
 ```as
 addBloodline(PerkLib.KitsunesDescendant, PerkLib.BloodlineKitsune);

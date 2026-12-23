@@ -370,7 +370,7 @@ private function bumRapeaMinotaur():void {
 private function alrauneVineInButtScene():void
 {
 	clearOutput();
-	outputText("The minotaur drops his arm. Transfixed by your a cluster of hard, plant-like stamens in front of his face, he barely notices as you move closer. Your vines grab his arm firmly, making certain there will be no retaliation during the pleasure. By the look on his face, and the state of his torn, rolled up loincloth, though, you doubt that will be a problem. You smirk, justifying to yourself that you are raping this beast because this is how this world works as you maneuver your obscene group of hard, squirming stamens towards his tailhole.\n\n");
+	outputText("The minotaur drops his arm. Transfixed by your cluster of hard, plant-like stamens in front of his face, he barely notices as you move closer. Your vines grab his arm firmly, making certain there will be no retaliation during the pleasure. By the look on his face, and the state of his torn, rolled up loincloth, though, you doubt that will be a problem. You smirk, justifying to yourself that you are raping this beast because this is how this world works as you maneuver your obscene group of hard, squirming stamens towards his tailhole.\n\n");
 	if(player.isLiliraune())
 	{
 		outputText("\n\n\"<i>Aw sister, ain't he looking cute. For once, he is on the receiving end…</i>\"\n\n");
@@ -757,7 +757,7 @@ public function minoCumUpdate():Boolean {
 		//Clear addiction if addicted!
 		if(flags[kFLAGS.MINOTAUR_CUM_ADDICTION_STATE] > 0) {
 			//Clear addiction text
-			outputText("\n<b>For the first time in a long while, your head is clear and devoid of the unnatural need for minotaur cum. You've overcome your dependance on it, ");
+			outputText("\n<b>For the first time in a long while, your head is clear and devoid of the unnatural need for minotaur cum. You've overcome your dependence on it, ");
 			if(player.cor > 60) outputText("but miss the tingling apathy and fuzziness that filled your head every time one of them was squirting inside you.");
 			else outputText("and resolve to give the beasts a wide berth from now on.");
 			outputText("</b>\n");
