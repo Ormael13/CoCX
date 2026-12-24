@@ -57,7 +57,7 @@ public class TranceSkill extends AbstractSoulSkill {
 
     override public function doEffect(display:Boolean = true):void {
 		var tempStrTou:Number = 0;
-		if (display) outputText("You focus the power of your mind and soul, letting the mystic energy fill you. Your [skin] begins to crystalize as the power within you takes form. The power whirls within you like a hurricane, the force of it lifting you off your feet. This power...  You will use it to reach victory!\n");
+		if (display) outputText("You focus the power of your mind and soul, letting the mystic energy fill you. Your [skin] begins to crystallize as the power within you takes form. The power whirls within you like a hurricane, the force of it lifting you off your feet. This power...  You will use it to reach victory!\n");
 		
 		var TranceBoost:Number = 10;
 		if (player.hasPerk(PerkLib.JobSorcerer) && player.inte >= 25) TranceBoost += 5;

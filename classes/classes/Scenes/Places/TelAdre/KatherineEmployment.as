@@ -270,7 +270,7 @@ public class KatherineEmployment extends TelAdreAbstractContent {
 		{
 			clearOutput();
 			outputText("She tips out the contents and says, \"<i>I’ve lived on the street for almost a year now.  Building and finding shelter?  That I can do.</i>\"\n\n");
-			outputText("Since Kath is tired it takes a while.  She takes the various bits of wood, fasteners and stakes from the sack and and puts them in separate piles on the ground.  Despite the wind she manages to link the supports and fasteners together and raises the frame.\n\n");
+			outputText("Since Kath is tired it takes a while.  She takes the various bits of wood, fasteners and stakes from the sack and puts them in separate piles on the ground.  Despite the wind she manages to link the supports and fasteners together and raises the frame.\n\n");
 			outputText("Lashing down the canvas takes a lot more effort, but Kath is soon sitting inside a completed tent.  It’s not perfect, the wind can still blow through a few seams and gaps, but it’s not bad either.\n\n");
 			outputText("Now shielded from the sun Kath begins to recover some of her usual energy and smiles at you from inside the tent.  \"<i>Wanna test this thing out [name]?</i>\"\n\n");
 			outputText("It’s not the best idea to get distracted out here so you decline.  Besides, part of Kath’s training is to boost her endurance.  If you laze about all afternoon it won’t help her very much.\n\n");

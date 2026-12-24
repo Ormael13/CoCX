@@ -283,7 +283,7 @@ import classes.room;
 		public function gargoyleBadEndD3():void
 		{
 			clearOutput();
-			outputText("You wake up chained to a pedestal in the fortress’ garden. It seems the demons prefered to revise your enchantments and keep you as a guardian and show you off as a prize instead of destroying you… heck a succubus is using your tail as a makeshift dildo to sate her lust... You've been designated the rank of decorative sex toy and the odds of you leaving this place ever again are very slim.");
+			outputText("You wake up chained to a pedestal in the fortress’ garden. It seems the demons preferred to revise your enchantments and keep you as a guardian and show you off as a prize instead of destroying you… heck a succubus is using your tail as a makeshift dildo to sate her lust... You've been designated the rank of decorative sex toy and the odds of you leaving this place ever again are very slim.");
 			EventParser.gameOver();
 		}
 
@@ -687,7 +687,7 @@ import classes.room;
 		private function northeastwalkRoomFunc():Boolean
 		{
 			outputText("<b><u>Northeast Walk</u></b>\n");
-			outputText("The air is pleasant and free here. Not even the corrupt nature of this place can stop you from enjoying this moment in the demon queen’s garden. Still, there is an aura of lingering danger here. The flowers smell pleasant but somehow off, and every now and again the breezes carry the sounds of whorish moans. An entryway in the east wall leads towards the barracks and mess, identified by a simple sign to the left of the imposing iron door frame. Fortunately, the door is barred and sealed. It seems you’ve come at a time when Lethice’s fortress is near empy. How fortunate for you.");
+			outputText("The air is pleasant and free here. Not even the corrupt nature of this place can stop you from enjoying this moment in the demon queen’s garden. Still, there is an aura of lingering danger here. The flowers smell pleasant but somehow off, and every now and again the breezes carry the sounds of whorish moans. An entryway in the east wall leads towards the barracks and mess, identified by a simple sign to the left of the imposing iron door frame. Fortunately, the door is barred and sealed. It seems you’ve come at a time when Lethice’s fortress is near empty. How fortunate for you.");
 			return false;
 		}
 		

@@ -98,7 +98,7 @@ Indices are 0-based: road numbers are 0..4, and road poitions are 0..6.
 
 ### 2. Customization
 
-Exploration engine has many properties that could be overriden, if needed:
+You can override many of the exploration engines properties.
 
 ```as
 // Set area tags (see below). 

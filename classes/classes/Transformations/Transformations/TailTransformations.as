@@ -1169,7 +1169,7 @@ public class TailTransformations extends MutationsHelper {
 				TransformationUtils.removeLowerBodyIfIncompatible(player, doOutput);
 
 				if (player.tailType > Tail.NONE) desc += "You feel something shifting in your backside. Then something detaches from your backside and it falls onto the ground. ";
-				desc += "You feel a little pressure in your rear as you look back you see something emerging from it, a long, dexterous tail appear from it, It looks something along 25 inches witha little orifice in the tip, where the spinneret is located, <b>you now have an Ushi-Oni tail.</b>";
+				desc += "You feel a little pressure in your rear. Looking back, you see a long, dexterous tail emerging. It’s about 25 inches long, with a small opening at the tip where the spinneret sits. <b>You now have an Ushi-Oni tail.</b>";
 
 				player.tailVenom = 5;
 				player.tailRecharge = 5;
@@ -1525,7 +1525,7 @@ public class TailTransformations extends MutationsHelper {
 
 				if (player.tailCount < tailCount) {
 					const newTails: int = tailCount - player.tailCount;
-					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with an gentle, green light. With a few stray leafs, ";
+					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with a gentle green light. Amid a few stray leaves, ";
 					if (player.tailCount == 1) {
 						desc += "your tail splits itself in " + Utils.num2Text(tailCount) + "!"
 					} else {
@@ -1538,7 +1538,7 @@ public class TailTransformations extends MutationsHelper {
 				} else if (player.tailCount > tailCount) {
 					const removedTails: int = tailCount - player.tailCount;
 
-					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with an gentle, green light. With a few stray leafs, ";
+					desc += "A tingling pressure builds on your backside, and your reptilian tail" + ((player.tailCount > 1) ? "s begin" : " begins") + " to glow with a gentle green light. Amid a few stray leaves, ";
 
 					if (tailCount == 1) {
 						desc += (player.tailCount == 2 ? "both" : "all") + " your tails"

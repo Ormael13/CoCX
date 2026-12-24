@@ -313,7 +313,7 @@ public class ErlKingScene extends BaseContent
 		protected function mockFast():void {
 			clearOutput();
 			outputText("You pick up the speed, easily maneuvering around the woods. You try to stay at the edge of the fog, not outrunning it, but at the same time not inhaling the weird gas.\n\n");
-			outputText("You hear sounds of Erlking's hounds in a distance - they're completely absorbed by the chase, trying to reach you... but you won't give up so easily. You jump overa small rivulet and slow down sligtly, contendedly listening to the sounds of splashes and annoyed snarls.\n\n");
+			outputText("You hear sounds of Erlking's hounds in a distance - they're completely absorbed by the chase, trying to reach you... but you won't give up so easily. You jump overa small rivulet and slow down slightly, contendedly listening to the sounds of splashes and annoyed snarls.\n\n");
 			outputText("Despite the fact that you're still not tired (maybe because you didn't exhaust yourself with running at maximum speed?), you decide to slow down at last. Noticing a hound on your right, who clearly prepares to jump you, you jump first, knocking it on the ground and rolling over, escaping and running away. The poor dog loudly roars from frustration.\n\n");
 			outputText("Another two leap at you from both sides. Well, time to have fun. You leap too, dropping three of you on the soft grass. While the hounds are unsuccessfully trying to hold you in place, the third one hops on your back. Oops. You laugh, admitting your 'defeat'. So, where's the Hunter?");
 			repeatWildHuntAWinnerIsYou();

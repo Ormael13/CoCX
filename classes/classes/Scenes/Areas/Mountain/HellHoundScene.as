@@ -127,7 +127,7 @@ public class HellHoundScene extends BaseContent
 
 			//==============================================================
 			function dickSingleF():void {
-				outputText("The twin heads of the hellhound eagerly lick your [cock] for a while.  The large, flat tongues give you a rather unusual feeling, but it is definitely effective. As you approach your peak, one of the heads tries to take your manhood into its mouth. But the other head doesn't seem all that pleased with this, and the two start to nip at each other in an effort to claim the right to be the one to push you over the edge. Annoyed at being ignored, you give both heads a smack with your hand. After a moment of recoil, they look down apologetically before resuming their licking. As you peak, the heads pull back and try to catch all the cum that erupts from your [cock] in their mouths. The fierce competition between the two means that most of the cum ends up outside their eager maws, but they are nontheless satisfied.  With a pair of happy barks, the hellhound turns and runs away.");
+				outputText("The twin heads of the hellhound eagerly lick your [cock] for a while.  The large, flat tongues give you a rather unusual feeling, but it is definitely effective. As you approach your peak, one of the heads tries to take your manhood into its mouth. But the other head doesn't seem all that pleased with this, and the two start to nip at each other in an effort to claim the right to be the one to push you over the edge. Annoyed at being ignored, you give both heads a smack with your hand. After a moment of recoil, they look down apologetically before resuming their licking. As you peak, the heads pull back and try to catch all the cum that erupts from your [cock] in their mouths. The fierce competition between the two means that most of the cum ends up outside their eager maws, but they are nonetheless satisfied.  With a pair of happy barks, the hellhound turns and runs away.");
 				player.sexReward("saliva","Dick");
 				cleanupAfterCombat();
 			}
@@ -168,7 +168,7 @@ public class HellHoundScene extends BaseContent
 			else if (flags[kFLAGS.HELLHOUND_MASTER_PROGRESS] == 1) {
 				//Second Encounter (D)
 				//can be triggered if the PC still has the required canine traits, and has a piece of Lethicite.
-				outputText("As you're wandering the mountains, you once again feel an odd presence in the back of your mind.  You're sure it is the hellhound master once again.  You look at the pink crystal in your possession, and wonder if you should exchange it for the promissed hellfire.  Do you let the presence take over and give away the Lethicite?");
+				outputText("As you're wandering the mountains, you once again feel an odd presence in the back of your mind.  You're sure it is the hellhound master once again.  You look at the pink crystal in your possession, and wonder if you should exchange it for the promised hellfire.  Do you let the presence take over and give away the Lethicite?");
 				doYesNo(giveUpLethicite, declineGivingAwayLethicite);
 				//Player choose yes or no, no -> E, yes -> F
 			}

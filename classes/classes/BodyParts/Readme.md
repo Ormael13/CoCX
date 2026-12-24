@@ -56,7 +56,7 @@ player.rearBody.type.setProps({
 ```
 
 ### setAllProps(p:Object)
-same as above, but skipped propertys are being reset to their default values
+same as above, but skipped properties are being reset to their default values
 
 BodyParts
 ---------
@@ -71,7 +71,7 @@ BodyParts
 | `adj`      | `skinAdj`                 | `player.skin.adj`       | **The adjective** (changed with body lotions)<br>`player.skin.adj = "smooth";`<br> → "You have **smooth**, green scales" |
 | `furColor` | `furColor`                | `player.skin.furColor`  | **The fur color**<br>`player.skin.furColor = "brown";`                                                                   |
 
-#### Additional mehods
+#### Additional methods
 ##### public function description(noAdj:Boolean = false, noTone:Boolean = false):String
 Always returns the players skin description, even if its hidden behind fur. Setting `noAdj` to `true` skips the adjective and setting `noTone` to `true` additionally skips the skin tone.
 

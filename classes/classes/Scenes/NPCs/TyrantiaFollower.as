@@ -182,7 +182,7 @@ public function postFightOptions(hpVictory:Boolean):void {
 		outputText("She heaves a breath before speaking up, \"<i>Well…</i>\" Once more, she tries to lever herself up, using her spear as a crutch, but even then, she can’t do much more than get a few legs underneath her before falling again. \"<i>You...Beat me.</i>\" Her upper body is still upright, but her eyes are half-closed. Clearly she gave her all. \"<i>...What now?</i>\"\n\n");
 	}
 	else {
-		outputText("Tyrantia’s shaking legs finally give out, and she drops her phallic spear, both of her meaty hands dropping to her cunt-flap. Ignoring you entirely, she begins to grab at the flap, pulling the steel up and revealing a large-labed, drooling cunny. Wasting no time, she begins jilling herself off, breathing heavily from both exhaustion and arousal.\n\n");
+		outputText("Tyrantia’s shaking legs finally give out, and she drops her phallic spear, both of her meaty hands dropping to her cunt-flap. Ignoring you entirely, she begins to grab at the flap, pulling the steel up and revealing a large-lipped, drooling cunny. Wasting no time, she begins jilling herself off, breathing heavily from both exhaustion and arousal.\n\n");
 		outputText("\"<i>Fuck, no. Not now, you…</i>\" She moans, her armored chest heaving. Her black aura is nearly gone, but you can see a pink glow coming from her eyes. \"<i>What do you want?</i>\"\n\n");
 	}
 	LevelingHerself();
@@ -434,7 +434,7 @@ public function repeatEncounterBattlefieldTalkHerHowUDoing():void {
 					outputText("\"<i>One of the kids is working the fishery as a punishment. Apparently they stole one of the nets, and were trying to catch an imp with it.</i>\"\n\n");
 					break;
 				default:
-					outputText("You have encounterd a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
+					outputText("You have encountered a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
 			}
 		}
 	}
@@ -1370,7 +1370,7 @@ public function TyrantiaHenchmanOption():void {
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Tyrantia") addButton(5, "JoinMe (1)", TyrantiaHenchmanOption2, 21).hint("Ask Tyrantia to stay in camp.");
-		else addButtonDisabled(5, "JoinMe (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Tyrantia about accompaning you as first party member.");
+		else addButtonDisabled(5, "JoinMe (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Tyrantia about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -1379,7 +1379,7 @@ public function TyrantiaHenchmanOption():void {
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Tyrantia") addButton(6, "JoinMe (2)", TyrantiaHenchmanOption2, 22).hint("Ask Tyrantia to stay in camp.");
-			else addButtonDisabled(6, "JoinMe (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Tyrantia about accompaning you as second party member.");
+			else addButtonDisabled(6, "JoinMe (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Tyrantia about accompanying you as second party member.");
 		}
 	}
 	else {

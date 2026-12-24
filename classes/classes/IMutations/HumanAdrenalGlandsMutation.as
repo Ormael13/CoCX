@@ -28,10 +28,10 @@ public class HumanAdrenalGlandsMutation extends IMutationPerkType
                 descS += ", strength, speed and increasing Diehard limit by 10%";
             }
             if (pTier == 3){
-                descS += ", strength, speed, wrath gained naturaly increased and rising Diehard limit by 25%";
+                descS += ", strength, speed, wrath gained naturally increased and rising Diehard limit by 25%";
             }
             if (pTier == 4){
-                descS += ", strength, speed; wrath gained naturaly and from taking damage or dealing damage increased; rising Diehard limit by 50%";
+                descS += ", strength, speed; wrath gained naturally and from taking damage or dealing damage increased; rising Diehard limit by 50%";
             }
 			if (descS != "")descS += ".";
             if (pTier >= 1) descS += " (req. 18+ human score to have all effects active)";

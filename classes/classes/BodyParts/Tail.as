@@ -508,7 +508,7 @@ public class Tail extends SaveableBodyPart {
 	public static const ARIGEAN_PRINCESS: int = 60;
 	EnumValue.add(Types, ARIGEAN_PRINCESS, "ARIGEAN_PRINCESS", {
 		name:"a. princess",
-		appearanceDesc: "Your large, glorious tail-like mouth is attached to you at the end of your tailbone, you can’t help but giggle at the thought of a foe being crushed by the large teeth found in your lipless extra mouth, your able to easily and comfortably rest upon its strong natural armor-like hide. You silently exhale a blue haze through its teeth every few seconds.",
+		appearanceDesc: "Your large, glorious tail-like mouth is attached to you at the end of your tailbone. You can’t help but giggle at the thought of a foe being crushed by the large teeth found in your lipless extra mouth. You can rest comfortably on its strong, armor-like hide. You silently exhale a blue haze through its teeth every few seconds.",
 		tailSlam: true,
 		bite: true,
 		isLong: true
@@ -545,7 +545,7 @@ public class Tail extends SaveableBodyPart {
 	public static const BAROMETZ: int = 66;
 	EnumValue.add(Types, BAROMETZ, "BAROMETZ", {
 		name:"barometz",
-		appearanceDesc: "The long trail of vine and leafs that compose your verdant tail hangs from your [butt].",
+		appearanceDesc: "The long trail of vines and leaves that composes your verdant tail hangs from your [butt].",
 		isLong: true
 	});
 	public static const HOLLOW: int = 67;

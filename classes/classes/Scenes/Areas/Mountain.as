@@ -1076,7 +1076,7 @@ public class Mountain extends BaseContent
 			outputText("\n\n<b>Now</b> you feel satisfied.  Filled with that precious, precious minotaur spunk in both ends, fresh from the source.  You slump onto your back and drift off into a hazy, bull-filled dream world.");
 			outputText("...");
 			outputText("\n\nYou awaken several hours later.  The minotaur and the cow-girl are nowhere to be seen, but your [armor] is left neatly folded next to you, along with a small bottle filled with some white liquid, most likely a gift from your \"bull\".");
-			outputText("\n\nYou quickly re-dress and head back to camp, spying the occassional goblin or imp scurrying from its hiding spot, no doubt recovering from their own self-inflicted orgasms.");
+			outputText("\n\nYou quickly re-dress and head back to camp, spying the occasional goblin or imp scurrying from its hiding spot, no doubt recovering from their own self-inflicted orgasms.");
 			player.sexReward("cum", "VaginalAnal");
 			dynStats("lib", .5, "sen", -3, "cor", 1);
 			if (flags[kFLAGS.PC_FETISH] > 0) {

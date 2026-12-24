@@ -2122,7 +2122,7 @@ private function penetrateArian():void {
 		outputText("\n\nYou threaten to blow the poor lizan straight off your " + cockDescript(x) + " with the sheer force of your cum.  Hosing down [arian eir] walls to the point [arian ey] can't hope to contain all of your powerful jets, you draw [arian em] close, and Arian groans, returning the gesture with a tight hug of [arian eir] own.  \"<i>Ugh, my belly... so much... so good,</i>\" [arian ey] moans, and you continue to torment [arian eir] body with your prodigious load.  The sheets under the two of you have since turned into a wet mess of mixed juices, covering both of your lower bodies in the aftermath of you tryst; and it's not until you thrust into [arian em] a couple more times, to ensure you're completely spent, that you collapse on top of [arian em], slightly propped up by the protruding, pregnant-looking belly you've given [arian em].");
 	}
 
-	outputText("\n\n\"<i>Aaahhhh...</i>\"  Arian sighs.  \"<i>Sex... feels so good.</i>\"  Caressing the back of your head, [arian ey] gently pulls you into a quick kiss.  \"<i>If this is how it'll feel every time we do this, then I have no regrets about turning into a girl,</i>\" [arian ey] says, one hand snaking it's way between the two of you to rub [arian eir] ");
+	outputText("\n\n\"<i>Aaahhhh...</i>\"  Arian sighs.  \"<i>Sex... feels so good.</i>\"  Caressing the back of your head, [arian ey] gently pulls you into a quick kiss.  \"<i>If this is how it'll feel every time we do this, then I have no regrets about turning into a girl,</i>\" [arian ey] says, one hand snaking its way between the two of you to rub [arian eir] ");
 	if(player.cumQ() < 250) outputText("lean");
 	else if(player.cumQ() < 1000) outputText("full");
 	else outputText("overfilled");

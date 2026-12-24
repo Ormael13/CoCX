@@ -78,7 +78,7 @@ public class MinotaurKingScenes extends BaseContent
 				outputText("\n\n<i>\"But... I wanted to watch your fight with Lettice! Maybe you'll even got a chance to... ah, never mind.\"</i>");
 				outputText("\n\nShouldra clearly doesn't want to leave you, but you insist - someone has to show the way to the poor cowgirl. And you obviously can't do it right now.\n\n");
 				if (SceneLib.marbleScene.marbleFollower())
-					outputText("\n\n<i>\"But... How will I explain this to Marble? 'Hey, look, there's another cow who will live here. And she's aso a mindless milk-leaking corrupted bitch. Deal with it.'\"</i> The ghost girl even exits your body to imitate your lover.");
+					outputText("\n\n<i>\"But... How will I explain this to Marble? 'Hey, look, there's another cow who will live here. And she's also a mindless milk-leaking corrupted bitch. Deal with it.'\"</i> The ghost girl even exits your body to imitate your lover.");
 				else if ((SceneLib.helScene.followerHel() && !player.hasStatusEffect(StatusEffects.HeliaOff)) || SceneLib.kihaScene.followerKiha())
 					outputText("\n\n<i>\"But... I won't be able to even enter your camp without getting her killed! She smells of corruption for miles!\"</i>");
 				else if (camp.followersCount() > 1) {

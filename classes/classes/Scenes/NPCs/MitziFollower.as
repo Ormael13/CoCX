@@ -147,7 +147,7 @@ public function mitziHenchmanOption():void {
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Mitzi") addButton(5, "Team (1)", mitziHenchmanOption2, 21).hint("Ask Mitzi to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Mitzi about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Mitzi about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -156,7 +156,7 @@ public function mitziHenchmanOption():void {
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Mitzi") addButton(6, "Team (2)", mitziHenchmanOption2, 22).hint("Ask Mitzi to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Mitzi about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Mitzi about accompanying you as second party member.");
 		}
 	}
 	else {
@@ -228,7 +228,7 @@ public function mitziSexBigDickSex():void {
 	outputText("Mitzi lets out a long-drawn-out moan once she feels the crown of your [cock] starting to stretch out her cooter. You're taken aback, feeling her tight pussy easily mold around your monster length. You resist the urge to immediately blow your load within her warm depths as she steadily sinks, taking in inch after inch of you. Your amazed when her hips finally meets yours. The large bulge of your [cock] protrudes through her belly though she doesn't appear distressed. ");
 	outputText("In fact, she appears more prideful than anything as she rubs the outline of it. Whatever magical enhancements she acquired gave her unprecedented levels of elasticity.\n\n");
 	outputText("\"<i>Now the fun can really begin…</i>\"\n\n");
-	outputText("She lifts herself up,practically climbing up your trunk-like dick before dropping back down. The feel of her wonderfully warm and slick walls wrapped around you has your head swimming. Everytime she moves up and down your length, it sends a pang of electricity through your loins. You unconsciously let out a moan each time your hips meet. She looks you in the eye with a lust filled gaze.\n\n");
+	outputText("She lifts herself up,practically climbing up your trunk-like dick before dropping back down. The feel of her wonderfully warm and slick walls wrapped around you has your head swimming. Every time she moves up and down your length, it sends a pang of electricity through your loins. You unconsciously let out a moan each time your hips meet. She looks you in the eye with a lust filled gaze.\n\n");
 	outputText("\"<i>Come on, [name]. No need to hold back with me. I like it rough…</i>\"\n\n");
 	outputText("Taking that as the all clear to really let loose, you grab her hips then slam her back down on your [cock]. Mitzi gleeful squeals as you roughly pound into her tight pussy. She reaches up, squeezing and kneading her large tits, moaning louder every time you bottom out inside her. Soon she can't take it any longer. The goblin nearly screams when her orgasm hits, tightly squeezing and milking at your length. Her femcum drenches your dick and [balls] as her orgasm grows ");
 	outputText("in intensity but you’re far from done with her. You continue fucking her through her prolonged orgasm, picking up the pace. Mitzi squeals louder as you relentlessly pound into her sensitive depths, pushing her into a second full body orgasm, then a third. After the sixth one her tongue lolls out to the side as she completely loses herself to pleasure. You can no longer hold back your own mounting orgasm. ");

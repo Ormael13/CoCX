@@ -295,7 +295,7 @@ public function ayaneWorship():void
 		outputText("You tell Ayane you could use some relief. She quickly takes the hint, helping you to remove any clothes you might be wearing and kneeling down, her face level with your hips before her face contorts in confusion, finding nothing attached to your crotch.");
 		outputText("*Record scratch*\n\n");
 		outputText("\"<i>Wait a minute, is this some cruel joke?</i>\" She looks at you with a puzzled expression while your gaze is fixed down at her. \"<i>Why...Why don't you have anything down here?</i>\"\n\n");
-		outputText("You can feel her rising disapointment in her voice as she begins to back off, you don't even need to say anything about your genderless nature as she gets up and looks over you in barely veiled disgust.");
+		outputText("You can feel her rising disappointment in her voice as she begins to back off, you don't even need to say anything about your genderless nature as she gets up and looks over you in barely veiled disgust.");
 		outputText("\"<i>Next time you want to play a cruel joke on somebody, at least don't pick me!</i>\" She turns around and runs off, leaving you alone.\n\n");
 		endEncounter();
 	}
@@ -322,7 +322,7 @@ public function ayaneCockWorship():void
 }
 private function breedayaneweneedallthefoxes():void
 {
-	if (debug) outputText("\n\n<b>DEBUG: Begining ayane pregcheck.</b>\n\n")
+	if (debug) outputText("\n\n<b>DEBUG: Beginning ayane pregcheck.</b>\n\n")
 
 	if (player.inRut) {
 		player.removeStatusEffect(StatusEffects.Rut);
@@ -422,7 +422,7 @@ public function ayaneHenchmanOption():void
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Ayane") addButton(5, "Team (1)", ayaneHenchmanOption2, 21).hint("Ask Ayane to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Ayane about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Ayane about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -431,7 +431,7 @@ public function ayaneHenchmanOption():void
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Ayane") addButton(6, "Team (2)", ayaneHenchmanOption2, 22).hint("Ask Ayane to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Ayane about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Ayane about accompanying you as second party member.");
 		}
 	}
 	else {
@@ -608,7 +608,7 @@ public function fightWin():void {
 		+ "\n"
 		+ "“<i>Hey by the way why are you holding that so hard?</i>”\n"
 		+ "\n"
-		+ "You look behind you and notice the kitsune sitting on a nearby rock giving you a quizzical look. When you look back to what you catched you realise you’re only holding a wooden twig. Was she just playing with you this whole time?\n"
+		+ "You look behind you and notice the kitsune sitting on a nearby rock giving you a quizzical look. When you look back to what you caught you realise you’re only holding a wooden twig. Was she just playing with you this whole time?\n"
 		+ "\n"
 		+ "“<i>Hey, don’t hold it against me, but I have places to be, so see you later. " + ayaName("Ayane ", "By the way, my name is Ayane and if you're ever interested I hold a shop at the kitsune shrine. Do pay me a visit, I could always trade you some services and wares. ") + "This said, you seriously should just let me win next time, it will be way more pleasant.</i>” \n"
 		+ "\n"

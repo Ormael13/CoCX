@@ -58,7 +58,7 @@ public class HarpyQueen extends Monster
 			var damage:int = (inte*3) + rand(50) * SpellMod();
 			if (player.hasStatusEffect(StatusEffects.Blizzard)) {
 			player.addStatusValue(StatusEffects.Blizzard, 1, -1);
-			outputText("Luckly protective ice maelstorm still surrounding you lessening amount of damage.  ");
+			outputText("Luckily protective ice maelstorm still surrounding you lessening amount of damage.  ");
 			damage *= 0.2;
 			}
 			if (player.isGoo()) {

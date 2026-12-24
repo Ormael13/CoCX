@@ -124,7 +124,7 @@ public class CompositeImage {
 			}
 			targetRenderList = renderLists[layer2index[targetLayer]];
 			if (!targetRenderList) {
-				trace("[WARN] Invalid setOfset targetLayer "+targetLayer);
+				trace("[WARN] Invalid setOffset targetLayer "+targetLayer);
 			}
 		}
 		list = getParts(partName, prefix);

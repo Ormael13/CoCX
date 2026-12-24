@@ -68,7 +68,7 @@ package classes.Scenes.Monsters
 			if (flags[kFLAGS.GOLEM_ENEMY_TYPE] == 21) {
 				this.short = "adamantine golem";
 				this.imageName = "adamantine golem";
-				this.long = "You're currently fighting the adamantine golem. It's six feet tall, without any sexual characteristics. It has a adamantine body and has no weapons, using its grey metalic fists to smash enemies.";
+				this.long = "You're currently fighting the adamantine golem. It's six feet tall, without any sexual characteristics. It has a adamantine body and has no weapons, using its grey metallic fists to smash enemies.";
 				initStrTouSpeInte(700, 700, 350, 20);
 				initWisLibSensCor(20, 10, 10, 0);
 				this.tallness = 72;

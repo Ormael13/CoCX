@@ -390,8 +390,8 @@ private function impTomeGiveIn():void {
 	outputText("With the deal sealed and through the unholy power of my womb you were reborn as an Arch Imp (Yes I have a fetish for shortstacks). I created this item as a device so that I could enjoy the pleasure of my body being used for eternity, call it a weird kink of mine. As a reward you may now use this extradimensional space and its 'gate' for the storage and displacement of imps. Please use this book to your hearts content. Absorbing new souls and imps into these pages may grow the power of the contract.</i>\"[pg]");
 	outputText("Looks like you got cursed, although come to think of it, is that really a curse? You're now possibly the most powerful imp in the world and you still own the tome. The depraved image of legions of lesser imps");
 	if (player.hasCock()) outputText(" servicing your cock as you order them to bring the next bitch to break");
-	outputText((player.hasCock() && player.hasVagina()?", while a tied up manslut serves as your personnal throne":""));
-	if (player.hasVagina())outputText(" fucking your fertile imp cunt to birth the new legion of servants obediant to your royal will");
+	outputText((player.hasCock() && player.hasVagina()?", while a tied up manslut serves as your personal throne":""));
+	if (player.hasVagina())outputText(" fucking your fertile imp cunt to birth the new legion of servants obedient to your royal will");
 	outputText(" comes to your mind and makes you smirk wickedly.[pg]");
 	outputText("Yea the idea of taking over the world by storm as the strongest imp gives you chills of pleasure,");
 	outputText("[if (hascock) your cock hardening][if (hascock == true && hasvagina == true) and][if (hasvagina) your snatch drooling] at the prospect, the thought nearly bringing you to a spontaneous orgasm.[pg]");

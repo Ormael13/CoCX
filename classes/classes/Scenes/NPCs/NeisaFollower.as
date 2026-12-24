@@ -203,7 +203,7 @@ public function neisaHenchmanOption():void {
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Neisa") addButton(5, "Team (1)", neisaHenchmanOption2, 21).hint("Ask Neisa to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Neisa about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Neisa about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -212,7 +212,7 @@ public function neisaHenchmanOption():void {
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Neisa") addButton(6, "Team (2)", neisaHenchmanOption2, 22).hint("Ask Neisa to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Neisa about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Neisa about accompanying you as second party member.");
 		}
 	}
 	else {

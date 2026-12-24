@@ -386,7 +386,7 @@ public class CombatUI extends BaseCombatContent implements SaveableState {
 			if (player.hasKeyItem("Repeater Gun") >= 0 || player.hasKeyItem("Machine Gun MK1") >= 0 || player.hasKeyItem("Machine Gun MK2") >= 0 || player.hasKeyItem("Machine Gun MK3") >= 0 || player.hasKeyItem("Machine Gun MK4") >= 0 || player.hasKeyItem("Machine Gun MK5") >= 0 || player.hasKeyItem("Machine Gun MK6") >= 0) {
 				if (player.isFirearmTypeWeapon()) {
 					if (player.isUsingGoblinMechFriendlyFirearms()) btnRanged.show("Shoot", combat.fireBow, "Fire a round at your opponent with your " + player.weaponRangeName + "!  Damage done is determined only by your weapon. <b>AMMO LEFT: "+player.ammo+"</b>").icon("A_Ranged");
-					else btnRanged.disable("Your firearms are not compatibile with the current piloted mech.");
+					else btnRanged.disable("Your firearms are incompatible with the mech you're piloting.");
 				}
 				else btnRanged.disable("You could use your ranged weapon while piloting the goblin mech if you have firearms.");
 			} else btnRanged.disable("There is no way you could use your ranged weapon while piloting the goblin mech.");
@@ -394,7 +394,7 @@ public class CombatUI extends BaseCombatContent implements SaveableState {
 		}
 		if (player.vehicles == vehicles.HB_MECH) {
 			if (player.isUsingHowlingBansheeMechFriendlyRangeWeapons()) btnRanged.show("Shoot", combat.fireBow, "Attempt to attack the enemy with your mech's inbuilt ranged weapons.  Damage done is determined by your speed and weapon.").icon("A_Ranged");
-			else btnRanged.disable("Your range weapon is not compatibile to be used with current piloted mech.");
+			else btnRanged.disable("Your ranged weapon is incompatible with the mech you're piloting.");
 		}
 		if (player.hasPerk(PerkLib.ElementalBody) && (player.weaponRangePerk == "" || player.weaponRangePerk == "Tome")) btnRanged.show("Throw", combat.throwElementalAttack, "Attack enemy with range elemental attack.  Damage done is determined by your strength.").icon("A_Ranged");
 		if (player.weapon == weapons.MGSWORD && (player.weaponRangePerk == "" || player.weaponRangePerk == "Tome")) btnRanged.show("MoonWave", combat.throwElementalAttack, "Attack enemy with wave of moonlight.  Damage done is determined by your intelligence and weapon.").icon("A_Ranged");

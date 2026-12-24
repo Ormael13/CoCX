@@ -297,7 +297,7 @@ public function siegweirdCampSoup():void
 	}
 	else {
 		outputText("The smell of Siegweird’s soup is amazing. He did offer to share it with you, so perhaps now isn’t a bad time?\n\nYou decide to approach him.\n\n");
-		outputText("He looks at you with gleams of hope in his eyes, \"<i> [name]! Come here for my famous home cooked soup? More than just a hearty meal, it will help ease off the stress of the day and maybe give you a little edge in combat. I’ll only allow you one servering per day though… I don’t want to go broke making soup every day for myself and everyone else you know.</i>\"\n\n");
+		outputText("He looks at you with gleams of hope in his eyes, \"<i> [name]! Come here for my famous home cooked soup? More than just a hearty meal, it will help ease off the stress of the day and maybe give you a little edge in combat. I’ll only allow you one serving per day though… I don’t want to go broke making soup every day for myself and everyone else you know.</i>\"\n\n");
 		outputText("Is it possible to improve the soup? It smells wonderful already.\n\n");
 		outputText("\"<i>I mean, sure if you find some special ingredients across Mareth. I suppose it wouldn't be an issue..?</i>\"\n\n");
 		player.createStatusEffect(StatusEffects.SiegweirdSoup, 0, 0, 0, 0);

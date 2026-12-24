@@ -99,7 +99,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 					outputText("\n\n\"<i>I don't need semen to have children; I just need certain fluids.</i>\"  Again she blushes and half covers her face with a pillow.  She looks as if she's not going to continue until she looks down between your legs.  \"<i>You know the kind of fluids I'm talking about...  I mean, they're sweet and we shared them... they come from our... I mean, your...</i>\"  All she can muster is to point at where your vagina is located...");
 				}
 				outputText("\n\nYou give her a knowing look and she continues, her voice a little more confident than before.");
-				outputText("\n\n\"<i>Thank you.  Sometimes I just get embarassed to talk about things like that, I mean. I'm just happy to see you here.  What do you want to do?</i>\"");
+				outputText("\n\n\"<i>Thank you.  Sometimes I just get embarrassed to talk about things like that, I mean. I'm just happy to see you here.  What do you want to do?</i>\"");
 
 			}
 			//►[Follower > Phylla Intro (Repeat)]
@@ -160,7 +160,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 			//Driderimpregnation scene for Phylla
 			addButton(10, "Oviposit", eggDatBitch)
 				.disableIf(!player.canOvipositSpider(), "Req. a spider ovipositor!")
-				.disableIf((flags[kFLAGS.PHYLLA_DRIDER_BABIES_COUNT] > (50 * (1 + flags[kFLAGS.ANTHILL_EXPANSION]))), ""+(silly()?"You must contruct additional pylons.":"You must expand your colony more.")+"");
+				.disableIf((flags[kFLAGS.PHYLLA_DRIDER_BABIES_COUNT] > (50 * (1 + flags[kFLAGS.ANTHILL_EXPANSION]))), ""+(silly()?"You must construct additional pylons.":"You must expand your colony more.")+"");
 			addButton(14, "Back", introductionToPhyllaFollower);
 		}
 
@@ -264,7 +264,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 
 			outputText("\n\nYou rest your hand on your face and smile as she continues, thinking how cute she is when she stutters.  She gives you an 'Oh right!' look and continues.  \"<i>It's how we are able to pass our thoughts to others that are not like us.  It's not something we control either, at least when connecting to others.  In very intimate situations or when under extreme stress is when everyone's minds are at their most vulnerable.  Under normal conditions our minds can't link, but if your mind is open, my mind can invade yours.  I mean, I don't want it to sound like I'm attacking you! I mean, I wouldn't ever...</i>\"");
 
-			outputText("\n\nYou're well aware of that and you make a wickedly playful face to show her you know.  She blushes deeply, her cheeks turning bright red and her hands start to fidget.  \"<i>During mating... I-I mean s-sex, is when the link is the strongest. It's when both minds are open.  It's also why we can... control each others' urges.</i>\"  Phylla still seems very shy when it comes to talking about sex.");
+			outputText("\n\nYou're well aware of that and you make a wickedly playful face to show her you know.  She blushes deeply, her cheeks turning bright red and her hands start to fidget.  \"<i>During mating... I-I mean s-sex, is when the link is the strongest. It's when both minds are open.  It's also why we can... control each other's urges.</i>\"  Phylla still seems very shy when it comes to talking about sex.");
 			//If Phylla has ever Laid Eggs:
 			if (flags[kFLAGS.ANT_KIDS] > 0) outputText("\n\n\"<i>Unlike trying to connect to you, I can share knowledge freely with all of my children.  We never even need to make physical contact.  In the same way, they can share with me.</i>\"");
 			//If player has made Phylla have Drider Children:
@@ -1419,7 +1419,7 @@ public class PhyllaScene extends BaseContent implements TimeAwareInterface
 			outputText("  You beckon him to follow you as you strut over to where Phylla is.");
 			outputText("\n\nPhylla's glazed eyes and blank expression look very cute in a very twisted sort of way. She looks up and gazes at you as a fresh load of semen drips from her open mouth.");
 
-			outputText("\n\n\"<i>I...</i>\" She trys to say before you interrupt her.");
+			outputText("\n\n\"<i>I...</i>\" She tries to say before you interrupt her.");
 			outputText("\n\n\"<i>Swallow that! I won't have any of our children's seed go to waste,</i>\" you demand.");
 			outputText("\n\nPhylla closes her mouth, smiles, and swallows. You watch her small adam's apple go up with a gulp.  Once she's finished she opens her mouth to show you that she didn't let a drop go to waste.");
 			outputText("\n\n\"<i>Please... I... we... need...</i>\"");

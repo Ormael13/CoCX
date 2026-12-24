@@ -1153,7 +1153,7 @@ import classes.Scenes.SceneLib;
 		if (player.herbalismLevel < 6) button(3).disable("You lack the skill to craft this item.\n\nRequire Herbalism level 6");
 		if (IngrediantBagSlot04 == 0) button(3).disable("You lack the ingredients to craft this item. \n\nIronweed currently in Ingredient Bag "+IngrediantBagSlot04+"");
 		//Stimulant
-		addButton(4, "Stimulant", HerbalismCraftItem, 5, "blade ferns", "Stimulant").hint("Craft a Stimulant using a handfull of blade ferns.\n\nBlade ferns currently in Ingredient Bag "+IngrediantBagSlot05+"");
+		addButton(4, "Stimulant", HerbalismCraftItem, 5, "blade ferns", "Stimulant").hint("Craft a Stimulant using a handful of blade ferns.\n\nBlade ferns currently in Ingredient Bag "+IngrediantBagSlot05+"");
 		if (player.herbalismLevel < 8) button(4).disable("You lack the skill to craft this item.\n\nRequire Herbalism level 8");
 		if (IngrediantBagSlot05 == 0) button(4).disable("You lack the ingredients to craft this item. \n\nBlade ferns currently in Ingredient Bag "+IngrediantBagSlot05+"");
 		//Perfume

@@ -165,7 +165,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 						}
 					}
 					if ((player.faceType == Face.SPIDER_FANGS || player.faceType == Face.WERESPIDER_FANGS || player.faceType == Face.USHI_ONI || player.perkv1(IMutationsLib.VenomGlandsIM) >= 1)) {
-						bd = buttons.add("SpiderBite", spiderBiteAttack).hint("Attempt to bite your opponent and inject venom. (deal lust dmg and lower gradualy enemy lust resistance)  \n\nVenom: " + player.tailVenom + "/" + player.maxVenom());
+						bd = buttons.add("SpiderBite", spiderBiteAttack).hint("Attempt to bite your opponent and inject venom. (deal lust dmg and lower gradually enemy lust resistance)  \n\nVenom: " + player.tailVenom + "/" + player.maxVenom());
 						if (player.tailVenom < player.VenomWebCost() * 5) {
 							bd.disable("You do not have enough venom to use spider bite right now!");
 						} else if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
@@ -922,7 +922,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 					|| monster.hasStatusEffect(StatusEffects.Blind) || monster.hasStatusEffect(StatusEffects.InkBlind) || monster.hasStatusEffect(StatusEffects.Distracted)) {
 					bd = buttons.add("SneakAttack (R)", sneakAttackRangeMech).hint("Strike the vitals of a stunned, blinded or distracted opponent for heavy damage. (Range variant)");
 					if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
-					else if (!player.isUsingHowlingBansheeMechFriendlyRangeWeapons()) bd.disable("Your range weapon is not compatibile to be used in this special attack.");
+					else if (!player.isUsingHowlingBansheeMechFriendlyRangeWeapons()) bd.disable("You can't use your ranged weapon for this special attack.");
 					else if (flags[kFLAGS.SOULFORCE_STORED_IN_AYO_ARMOR] < 100 && player.soulforce < 100) bd.disable("<b>You are too low on SF reserves to use this option.</b>");
 					favbd(bd, "Sneak Attack Mech Ranged");
 				}
@@ -1190,7 +1190,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 					}
 				}
 				if ((player.faceType == Face.SPIDER_FANGS || player.faceType == Face.WERESPIDER_FANGS || player.faceType == Face.USHI_ONI || player.perkv1(IMutationsLib.VenomGlandsIM) >= 1)) {
-					bd = buttons.add("SpiderBite", spiderBiteAttack).hint("Attempt to bite your opponent and inject venom. (deal lust dmg and lower gradualy enemy lust resistance)  \n\nVenom: " + player.tailVenom + "/" + player.maxVenom());
+					bd = buttons.add("SpiderBite", spiderBiteAttack).hint("Attempt to bite your opponent and inject venom. (deal lust dmg and lower gradually enemy lust resistance)  \n\nVenom: " + player.tailVenom + "/" + player.maxVenom());
 					if (player.tailVenom < player.VenomWebCost() * 5) {
 						bd.disable("You do not have enough venom to use spider bite right now!");
 					} else if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
@@ -4939,7 +4939,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 		if (player.hasPerk(PerkLib.LionHeart)) damage *= 2;
 		damage = combat.physicalAbilityDamageAmplification(damage);
 		damage = Math.round(damage * combat.windDamageBoostedByDao());
-		outputText("You start to channel power into your body unleashing it it into the form of a mighty swirling tornado. [Themonster] is caught in it and carried into the windstorm taking hit from various other flying objects. ");
+		outputText("You channel power into your body and unleash it in the form of a mighty swirling tornado. [Themonster] is swept up in the windstorm and struck by flying debris. ");
 		doPlayerWindDamage(damage);
 		if (crit) {
 			outputText(" <b>*Critical Hit!*</b>");
@@ -7381,7 +7381,7 @@ public class PhysicalSpecials extends BaseCombatContent {
 		clearOutput();
 		outputText("You merrily chug from the gourd quenching your thirst for sake.");
 		if (CoC.instance.mutations.CanDrunkenPowerEmpower()) {
-			outputText("\n\nOOOH YESHHHH! This is just what you needed. You smile doopily as you enter the famous oni drunken daze, your muscle filling with extra alcoholic might. Now that your thirst is quenched you're totaly going to destroy the puny thing who dared to challenge you.");
+			outputText("\n\nOOOH YESHHHH! This is just what you needed. You smile doopily as you enter the famous oni drunken daze, your muscle filling with extra alcoholic might. Now that your thirst is quenched you're totally going to destroy the puny thing who dared to challenge you.");
 			CoC.instance.mutations.DrunkenPowerEmpower();
 		}
 		if (CoC.instance.mutations.CanAelfwineEmpower()) CoC.instance.mutations.AelfwineEmpower();

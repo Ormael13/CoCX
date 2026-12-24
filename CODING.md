@@ -132,7 +132,7 @@ Indent with single tabs (per indentation level) and align with spaces:
 
 ### Avoid extremely long lines of code
 While mode IDEs and editors may have word wrapping, GitHub hasn't and not everyone likes word-wrapping. Look at the screenshot above how extremely long lines of code could be wrapped.
-Many editors allow setting up a vertical line to assist you with that task. In FlashDevelop for example the settting for this is called 'Print Margin Column'. I have set mine to 150.
+Many editors allow setting up a vertical line to assist you with that task. In FlashDevelop, for example, the setting for this is called 'Print Margin Column'. I have set mine to 150.
 
 ### Use of spaces
 Operators should always be surrounded by spaces with the exception of `++` and `--`:

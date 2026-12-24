@@ -58,7 +58,7 @@ public class RyuBiDragon extends Monster
 			else if (flags[kFLAGS.RYUBI_LVL_UP] == 2) str += "head and neck which is covered by mismatching mix of red, blue, white, black and green scales.";
 			else if (flags[kFLAGS.RYUBI_LVL_UP] == 1) str += "head and neck which is covered by mismatching mix of red, blue, white, black and green scales.";
 			else str += "head and neck which is covered by mismatching mix of red, blue, white, black and green scales.";
-			str += " It lashes it's tail along the ground, with claws spread and teeth bared ferociously.";
+			str += " It lashes its tail along the ground, with claws spread and teeth bared ferociously.";
 			return str;
 		}
 		

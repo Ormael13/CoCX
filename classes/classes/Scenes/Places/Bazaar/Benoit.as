@@ -241,7 +241,7 @@ public function benoitIntro():void {
 
 			outputText("\n\nYou ask her what she's making.");
 
-			outputText("\n\n\"<i>My lunch; an omlette,</i>\" she says.");
+			outputText("\n\n\"<i>My lunch; an omelette,</i>\" she says.");
 
 			outputText("\n\nYour eyes are drawn almost magnetically to her now flat-again stomach and the realization sinks in just where she got the eggs. You ask how she could have done such a thing.");
 
@@ -251,7 +251,7 @@ public function benoitIntro():void {
 		}
 		else
 		{
-			outputText("The flat-bellied basilisk is tucking away into a plate laden with a heavy omlette when you arrive.");
+			outputText("The flat-bellied basilisk is tucking away into a plate laden with a heavy omelette when you arrive.");
 			outputText("\n\n\"<i>Ah, [name]! What can I azzist you wiz?</i>\"");
 		}
 	}
@@ -349,7 +349,7 @@ public function benoitsBuyMenu():void {
 		for each (item in armorShop) outputText(item.shortName + ", ");
 	}
 	if (player.keyItemvX("Backpack", 1) < 14) addButton(5, "Backpack", buyBackpack).hint("This backpack will allow you to carry more items.");
-	if (flags[kFLAGS.BENOIT_CLOCK_BOUGHT] <= 0 && flags[kFLAGS.CAMP_CABIN_FURNITURE_NIGHTSTAND] > 0) addButton(6, "Alarm Clock", buyAlarmClock).hint("This mechanical clock looks like it was originally constructed by the Goblins before the corruption spreaded throughout Mareth.");
+	if (flags[kFLAGS.BENOIT_CLOCK_BOUGHT] <= 0 && flags[kFLAGS.CAMP_CABIN_FURNITURE_NIGHTSTAND] > 0) addButton(6, "Alarm Clock", buyAlarmClock).hint("This mechanical clock looks like it was originally constructed by the Goblins before the corruption spread throughout Mareth.");
 	if (flags[kFLAGS.BENOIT_PISTOL_BOUGHT] < 2 && flags[kFLAGS.BENOIT_AFFECTION] == 100) addButton(7, "Francisca t a", buyFranciscaThrowingAxe).hint("Francisca throwing axe");
 	addButton(14, "Back", benoitIntro);
 }

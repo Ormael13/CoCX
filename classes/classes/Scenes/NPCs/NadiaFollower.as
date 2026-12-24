@@ -741,7 +741,7 @@ public function mainCampMenu():void {
 	else addButtonDisabled(10, "Healing", "You're fully healed already.");
 	if ((player.statStore.hasBuff("Weakened") || player.statStore.hasBuff("Drained") || player.statStore.hasBuff("Damaged")) && flags[kFLAGS.NADIA_CURE_COOLDOWN] <= 0) {
 		addButton(11, "C.C.(Base)", CuringCurseScene1).hint("Cure curses that affect stats non-multiplier bonuses.");
-		addButton(12, "C.C.(Mult)", CuringCurseScene2).hint("Cure curses that affect stats multiplier bonsues.");
+		addButton(12, "C.C.(Mult)", CuringCurseScene2).hint("Cure curses that affect stats multiplier bonuses.");
 	}
 	else if (flags[kFLAGS.NADIA_CURE_COOLDOWN] > 0) {
 		addButtonDisabled(11, "C.C.(Base)", "Nadia is not yet ready to cure your curses again.");
@@ -768,7 +768,7 @@ public function nadiaHenchmanOption():void {
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == "Nadia") addButton(5, "Team (1)", nadiaHenchmanOption2, 21).hint("Ask Nadia to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Nadia about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with Nadia about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -777,7 +777,7 @@ public function nadiaHenchmanOption():void {
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == "Nadia") addButton(6, "Team (2)", nadiaHenchmanOption2, 22).hint("Ask Nadia to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Nadia about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with Nadia about accompanying you as second party member.");
 		}
 	}
 	else {

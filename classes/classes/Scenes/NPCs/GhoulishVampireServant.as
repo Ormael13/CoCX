@@ -92,7 +92,7 @@ public function ghoulishVampireServantHenchmanOption():void
 	}
 	else {
 		if (flags[kFLAGS.PLAYER_COMPANION_1] == ""+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+"") addButton(5, "Team (1)", ghoulishVampireServantHenchmanOption2, 21).hint("Ask "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" to stay in camp.");
-		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" about accompaning you as first party member.");
+		else addButtonDisabled(5, "Team (1)", "You already have other henchman accompany you as first party member. Ask him/her to stay at camp before you talk with "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" about accompanying you as first party member.");
 	}
 	if (player.hasPerk(PerkLib.IntermediateLeadership)) {
 		if (flags[kFLAGS.PLAYER_COMPANION_2] == "") {
@@ -101,7 +101,7 @@ public function ghoulishVampireServantHenchmanOption():void
 		}
 		else {
 			if (flags[kFLAGS.PLAYER_COMPANION_2] == ""+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+"") addButton(6, "Team (2)", ghoulishVampireServantHenchmanOption2, 22).hint("Ask "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" to stay in camp.");
-			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" about accompaning you as second party member.");
+			else addButtonDisabled(6, "Team (2)", "You already have other henchman accompany you as second party member. Ask him/her to stay at camp before you talk with "+flags[kFLAGS.GHOULISH_VAMPIRE_SERVANT_NAME]+" about accompanying you as second party member.");
 		}
 	}
 	else {

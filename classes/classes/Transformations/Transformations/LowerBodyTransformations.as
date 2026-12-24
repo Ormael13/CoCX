@@ -2035,7 +2035,7 @@ public class LowerBodyTransformations extends MutationsHelper {
 
 			TransformationUtils.applyTFIfNotPresent(transformations.LowerBodyHuman, doOutput);
 
-			desc += "Your legs begins to change covering up to the tight with a thin layer of fur. Your feet distort to takes on a more animalistic appearance and the nails sharpens to points more like mouses claws. <b>Seems you now got mouses leg paws now.</b>";
+			desc += "Your legs begins to change covering up to the tight with a thin layer of fur. Your feet distort to take on a more animalistic appearance and the nails sharpens to points more like mouses claws. <b>Seems you now got mouses leg paws now.</b>";
 
 			if (doOutput) outputText(desc);
 			player.legCount = 2;

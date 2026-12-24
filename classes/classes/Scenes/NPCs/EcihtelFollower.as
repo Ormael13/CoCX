@@ -82,7 +82,7 @@ public function coccoonFoundedCrackYes():void {
 	}
 	if (SceneLib.alvinaFollower.AlvinaPurified) {
 		outputText("Alvina run to you the moment you arrive in the camp saying worringly.\n\n");
-		outputText("\"<i>[name] why did you bring her here?! She's completely beyond saving as a person! I should know I'm the one who accidentaly created the demons there's no way you could seriously think she can be helped. She doesn't even has a soul left to redeem!</i>\"\n\n");
+		outputText("\"<i>[name] why did you bring her here?! She's completely beyond saving as a person! I should know I'm the one who accidentally created the demons there's no way you could seriously think she can be helped. She doesn't even has a soul left to redeem!</i>\"\n\n");
 	}
 	outputText("Seeing most of the camp, the pink skinned succubus decides to settle near the sparring area.\n\n");
 	outputText("\"<i>Ecihtel.</i>\" she speaks when you are about to walk away. \"<i>I think that could be my name. And I think this may be useful to you.</i>\" She tosses a shining shard to you.\n\n");

@@ -1605,7 +1605,7 @@ private function letSophieMilkYoDick():void {
 		outputText("  The bird-girl withdraws ");
 		if(player.cumQ() < 1000) outputText("with a happy smile");
 		else outputText("coughing and sputtering");
-		outputText(" once you're dumped out every drop.  She touches your " + cockDescript(x) + " affectionately, tickling at its underside, and her flushed face seems extraordinairily pleased to have made you cum so hard.  Sophie's hands stroke her belly slowly as she looks up at you, whispering, \"<i>You're like, so good to Momma Sophie.  Just be sure and cum for my twat again soon, okay?  It misses you.</i>\"");
+		outputText(" once you're dumped out every drop.  She touches your " + cockDescript(x) + " affectionately, tickling at its underside, and her flushed face seems extraordinarily pleased to have made you cum so hard.  Sophie's hands stroke her belly slowly as she looks up at you, whispering, \"<i>You're like, so good to Momma Sophie.  Just be sure and cum for my twat again soon, okay?  It misses you.</i>\"");
 	}
 	//On top of her.
 	else {

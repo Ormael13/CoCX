@@ -56,7 +56,7 @@ public class DinahFollower extends NPCAwareContent// implements TimeAwareInterfa
 			else {
 				outputText("As you travel; you see another person on the road, they are tethered to a small cart.  The figure is dressed in long cape with a hood covering their body from head to feet. You can't be sure if they're male or female.  Then they notice your presence and stops the cart suddenly.\n\n");
 				outputText("\"<i>Greetings, traveler! You come at a good moment, my boredom was getting too uncomfortable. Maybe, if you entertain me enough, I might let you browse my wares. You will be able to PURCHASE them if any of them catch your attention.</i>\" Even it voice is neither male or female.\n\n");
-				outputText("When you thinking over, they mutter some words and raise one of their hands to make some sort of magical seal in the air.  Almost instantly; something from the magical seal jumps out.  Something that almost instantly pounces toward you. Yes, now it's cleary what that person meant by entertaining them, so you prepare your [weapon].");
+				outputText("When you thinking over, they mutter some words and raise one of their hands to make some sort of magical seal in the air.  Almost instantly; something from the magical seal jumps out.  Something that almost instantly pounces toward you. Yes, now it's clearly what that person meant by entertaining them, so you prepare your [weapon].");
 				flags[kFLAGS.DINAH_LVL_UP] = 0.25;
 				flags[kFLAGS.DINAH_CUP_SIZE] = 1;
 				flags[kFLAGS.DINAH_HIPS_ASS_SIZE] = 1;
@@ -67,7 +67,7 @@ public class DinahFollower extends NPCAwareContent// implements TimeAwareInterfa
 		private function DinahMoveToCamp():void {
 			clearOutput();
 			outputText("They smile happily back at you, showing for the first time a tiny bit of skin. The wide smile is somewhat disturbing under their hood, and they begin packing up their equipment.  They mutter over their shoulder, \"<i>This will be so much fun. I could just feel the excitement in my tails. You can head on back and I'll see you within the hour, maybe a bit sooner or a bit later.  Oh my, yeah.</i>\" ");
-			outputText(" They stop for a moment as if recalling something and then they pull off their hood, revealing a head covered with fiery black and purple hair parted by cat ears, and  two pairs of small horns. Looking at you, with her literally burning eyes, she only utters one word, with a clearly female voice now, before disapearing, \"<i>Dinah.</i>\"");
+			outputText(" They stop for a moment as if recalling something and then they pull off their hood, revealing a head covered with fiery black and purple hair parted by cat ears, and  two pairs of small horns. Looking at you, with her literally burning eyes, she only utters one word, with a clearly female voice now, before disappearing, \"<i>Dinah.</i>\"");
 			outputText("\n\n(<b>Dinah has been added to the Followers menu!</b>)\n\n");
 			camp.codex.unlockEntry(kFLAGS.CODEX_ENTRY_CHIMERA);
 			if (player.hasKeyItem("Radiant shard") >= 0) player.addKeyValue("Radiant shard",1,+1);
@@ -480,10 +480,10 @@ public class DinahFollower extends NPCAwareContent// implements TimeAwareInterfa
 				}
 				else addButton(5, "Internal Systems v1", buyHowlingBansheeMechUpgrade, "Internal Systems v1", 750).hint("Decrease mech SF reserves drain by 10 pts and max SF capacity by 2,000 (when PC wear Ayo armor).");*/
 				if (player.hasKeyItem("HB Dragon's Breath Flamer") >= 0) {
-					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 1) addButton(6, "DB Flamer v2", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v2", 3000, 21).hint("Instal second Dragon's Breath Flamer weapon - adds second fire attack when using this special and cost of use increase 2x.");
-					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 2) addButton(6, "DB Flamer v3", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v3", 4500, 22).hint("Instal third Dragon's Breath Flamer weapon - adds third fire attack when using this special and cost of use increase 3x.");
+					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 1) addButton(6, "DB Flamer v2", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v2", 3000, 21).hint("Install second Dragon's Breath Flamer weapon - adds second fire attack when using this special and cost of use increase 2x.");
+					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 2) addButton(6, "DB Flamer v3", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v3", 4500, 22).hint("Install third Dragon's Breath Flamer weapon - adds third fire attack when using this special and cost of use increase 3x.");
 					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 3) addButton(6, "DB Flamer v4", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v4", 5000, 23).hint("Remodeling Dragon's Breath Flamers into one with shared Nozzle - adds aoe effect to slight stronger fire attack compared to previous version when using this special and cost of use increase 4x.");
-					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 4) addButton(6, "DB Flamer v5", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v5", 5500, 24).hint("Instal improved Remodeled Dragon's Breath Flamers - adds greater aoe effect to slight stronger fire attack compared to previous version when using this special and cost of use increase 5x.");
+					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 4) addButton(6, "DB Flamer v5", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v5", 5500, 24).hint("Install improved Remodeled Dragon's Breath Flamers - adds greater aoe effect to slight stronger fire attack compared to previous version when using this special and cost of use increase 5x.");
 					if (player.keyItemvX("HB Dragon's Breath Flamer", 1) == 5) addButtonDisabled(6, "DB Flamer v5", "Your HB Mech already have this upgrade.");
 				}
 				else addButton(6, "DB Flamer v1", buyHowlingBansheeMechUpgrade, "Dragon's Breath Flamer v1", 1500, 20).hint("Add Dragon's Breath Flamer weapon - Allow to enter use special dealing fire damage.");
@@ -519,7 +519,7 @@ public class DinahFollower extends NPCAwareContent// implements TimeAwareInterfa
 		public function buyHowlingBansheeMech():void {
 			clearOutput();
 			outputText("You point out the Howling Banshee Mech.\n\n");
-			outputText("\"<i>Oh this one? Luckly you got armor set needed to move this monster around. An it costs only " + (2000 * _extra) + " gems. It's one time deal so not expect me to find more of those.</i>\"");
+			outputText("\"<i>Oh this one? Luckily you got armor set needed to move this monster around. An it costs only " + (2000 * _extra) + " gems. It's one time deal so not expect me to find more of those.</i>\"");
 			if (player.gems < (2000 * _extra)) {
 				outputText("\n<b>You don't have enough gems...</b>");
 				doNext(buyHowlingBansheeMechAndUpgrades);
@@ -537,7 +537,7 @@ public class DinahFollower extends NPCAwareContent// implements TimeAwareInterfa
 		public function buyHowlingBansheeMechUpgrade(upgrade:String, cost:Number, type: Number):void {
 			clearOutput();
 			outputText("You point out " + upgrade + " upgrade options.\n\n");
-			outputText("\"<i>Oh this one? It costs " + (cost * _extra) + " gems to add to the mech. And bit of time for instaling it. Do you still want to proceed?</i>\"");
+			outputText("\"<i>Oh this one? It costs " + (cost * _extra) + " gems to add to the mech. And bit of time for installing it. Do you still want to proceed?</i>\"");
 			if (player.gems < (cost * _extra)) {
 				outputText("\n<b>You don't have enough gems...</b>");
 				doNext(buyHowlingBansheeMechAndUpgrades);

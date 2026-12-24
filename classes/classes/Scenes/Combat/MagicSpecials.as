@@ -464,7 +464,7 @@ public class MagicSpecials extends BaseCombatContent {
 						bd.disable("Your wrath is too low to enter this state!");
 					}
 					if (player.statStore.hasBuff("AsuraForm")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-						bd.disable("You are under transformantion effect incompatibile with Crinos Shape!");
+						bd.disable("Your current transformation is incompatible with Crinos Shape!");
 					}
 					favbd(bd, "Crinos Shape");
 				}
@@ -515,7 +515,7 @@ public class MagicSpecials extends BaseCombatContent {
 						bd.disable("Your wrath is too low to enter this state!");
 					}
 					if (player.statStore.hasBuff("CrinosShape")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-						bd.disable("You are under transformantion effect incompatibile with Asura Form!");
+						bd.disable("Your current transformation is incompatible with Asura Form!");
 					}
 					favbd(bd, "Asura Form");
 				}
@@ -1309,7 +1309,7 @@ public class MagicSpecials extends BaseCombatContent {
 		}
 		if (player.isRaceCached(Races.RACCOON, 2) || player.perkv1(IMutationsLib.NukiNutsIM) >= 1) {
 			if (!monster.plural) {
-				bd = buttons.add("Prank", Prank).hint("Distract the enemy for 1 round interupting its action. \n\nWould go into cooldown after use for: "+(player.hasPerk(PerkLib.NaturalInstincts) ? "4":"5")+" rounds", "Prank");
+				bd = buttons.add("Prank", Prank).hint("Distract the enemy for 1 round interrupting its action. \n\nWould go into cooldown after use for: "+(player.hasPerk(PerkLib.NaturalInstincts) ? "4":"5")+" rounds", "Prank");
 				if (player.hasStatusEffect(StatusEffects.CooldownPrank)) {
 					bd.disable("You need more time before you can prank your opponent again.");
 				} else if (isEnemyInvisible) bd.disable("You cannot use offensive skills against an opponent you cannot see or target.");
@@ -1751,7 +1751,7 @@ public class MagicSpecials extends BaseCombatContent {
 		clearOutput();
 		outputText("You begin to gather energy within your electrocytes your bodily lights turning bright white as you enter overcharge. Suddenly you deliver the amassed current your energy running through the air like a bright bolt of white death and roaring thunder.");
 		if (monster.hasStatusEffect(StatusEffects.DragonWaterBreath)){
-			outputText("Electrified Water is blasted all around your wet target as lightning and fluid turn into a booming explosion the force of wich plaster [monster him] to the ground dazed the violence of the impact!");
+			outputText("Electrified Water is blasted all around your wet target as lightning and fluid turn into a booming explosion the force of which plaster [monster him] to the ground dazed the violence of the impact!");
 			monster.removeStatusEffect(StatusEffects.DragonWaterBreath);
 			monster.createStatusEffect(StatusEffects.Stunned,3,0,0,0);
 		}
@@ -4262,7 +4262,7 @@ public class MagicSpecials extends BaseCombatContent {
 	}
 	public function returnToNormalStateA():void {
 		clearOutput();
-		outputText("You calm down regaining your clarity of mind as your bestial instincts are drawn off. It will take you some time before you can regain the focus necesary to enter into your bestial state again.");
+		outputText("You calm down regaining your clarity of mind as your bestial instincts are drawn off. It will take you some time before you can regain the focus necessary to enter into your bestial state again.");
 		player.createStatusEffect(StatusEffects.CooldownAtavism,6,0,0,0);
 		player.statStore.removeBuffs("Atavism");
 		enemyAI();
@@ -6989,7 +6989,7 @@ public class MagicSpecials extends BaseCombatContent {
 		var thirst:VampireThirstEffect = player.statusEffectByType(StatusEffects.VampireThirst) as VampireThirstEffect;
 		thirst.modSatiety(-3);
 		player.createStatusEffect(StatusEffects.SanguineStrength,0,0,0,0);
-		outputText("Your blood boil as your muscle expend dramaticaly, you feel like you could grind rocks to dust with your finguers. Red mist is released from your pore.\n\n");
+		outputText("Your blood boil as your muscle expend dramatically, you feel like you could grind rocks to dust with your finguers. Red mist is released from your pore.\n\n");
 		enemyAI();
 	}
 
@@ -7423,7 +7423,7 @@ public class MagicSpecials extends BaseCombatContent {
 		if (player.statusEffectv2(StatusEffects.SummonedElementalsAir) >= 31) windwallduration += 3;
 		windwallduration *= 2;
 		player.createStatusEffect(StatusEffects.WindWall, 0, windwallduration, 0, 0);
-		outputText("You call on your elemental projecting a air wall between you and [themonster] to deflect incoming projectiles.\n\n");
+		outputText("You call on your elemental projecting an air wall between you and [themonster] to deflect incoming projectiles.\n\n");
 		enemyAI();
 	}
 

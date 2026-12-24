@@ -138,7 +138,7 @@ use namespace CoC;
 					addButtonIfTrue(1, "T.T.Ouroboros", SapphireTripleTailOuroboros,
 						"Req. to be a gargoyle OR have a long (naga/lizard/draconic/salamander) tail.",
 						player.isGargoyle() || player.isNaga() || player.tailType == Tail.LIZARD || player.tailType == Tail.DRACONIC || player.tailType == Tail.SALAMANDER,
-						"How about you all uses your tails to get eachother off?");
+						"How about you all use your tails to get each other off?");
 				else addButtonDisabled(2, "???", "Sapphire needs a friend. Maybe another gargoyle will suffice?");
 				addButton(2, "MutualMast.", SapphireMutualMasturbation).hint("Help both you and her soothe that itch.");
 				if (player.hasCock()) addButton(3, "FuckHer", SapphireFuckHer).hint("Let's plunder that stony cavern of hers.");
@@ -157,7 +157,7 @@ use namespace CoC;
 			outputText("\"<i>That... was not something I expected. I guess it's the result of many years living alone in this temple. I'm a person too, it’s just that I had forgotten how sweet it feels to indulge into a kiss let alone love. Maybe it's the fact that you’re the first living person to come here, listen to me and actually even care so much about my problems. Can we... can we continue further? I would like to...</i>\"\n\n");
 			outputText("You silence her, placing your finger to her stone lips, pulling her to the cold stone floor, and saying \"<i>Shhh it will be alright...</i>\" as you slowly lower your other hand down to the former priestess’ pussy. She coos as you slowly insert a finger inside and gently massage her.\n\n");
 			outputText("\"<i>Aaaah! It's been such a long time since I...I didn't get to enjoy.. such simple pleasures... please don’t stop!</i>\"\n\n");
-			outputText("You proceed to masturbate her for several minutes. Her stone body hugging you tightly all the while, as she proceeds to get you off in the same way. Both of you toy with each others body until finally you reach your peak and climax, soaking the ground and your gargoyle partner with your fluids.\n\n");
+			outputText("You proceed to masturbate her for several minutes. Her stone body hugging you tightly all the while, as she proceeds to get you off in the same way. Both of you toy with each other's body until finally you reach your peak and climax, soaking the ground and your gargoyle partner with your fluids.\n\n");
 			outputText("Sapphire would blush if she could however she’s frozen in a post orgasm rigor mortis, her expression seems to be as close to happiness as one can be. After a minute, she recovers mobility.\n\n");
 			outputText("\"<i>Thanks for letting me discover again what it is to be a woman. Please come back more often, it feels empty in the temple without you around.</i>\"\n\n");
 			outputText("You smile, leaving her embrace as you promise to come back and visit.\n\n");
@@ -173,7 +173,7 @@ use namespace CoC;
 			spriteSelect(SpriteDb.s_sapphire);
 			outputText("You check Sapphire’s tail then look at yours. An idea sparks in your mind as you tell Sapphire to get on all fours.\n\n");
 			outputText("\"<i>I don't know what’s on your mind, but I'm very curious to try it now.</i>\"\n\n");
-			outputText("She complies, and you go to her backside, positioning yourself to have your [ass] facing hers. You tell her to entwine her tail around yours, then insert her tip in your pussy. She gets the hint as you proceed to do the same with hers. Now, having both of your tail tips in each others pussies, you tell her to move forward and backward. She yelps in surprise as you do the same, both of your tails sliding in and out of each other's pussies at a decent rhythm. Gosh truth be told you are enjoying your tail just as much as your pussy right now. It’s like discovering you had a " + (player.gender == 3 ? "third" : "second") + " sexual organ all along. It feels very similar to a cock in a way");
+			outputText("She complies, and you go to her backside, positioning yourself to have your [ass] facing hers. You tell her to entwine her tail around yours, then insert her tip in your pussy. She gets the hint as you proceed to do the same with hers. Now, having both of your tail tips in each other's pussies, you tell her to move forward and backward. She yelps in surprise as you do the same, both of your tails sliding in and out of each other's pussies at a decent rhythm. Gosh truth be told you are enjoying your tail just as much as your pussy right now. It’s like discovering you had a " + (player.gender == 3 ? "third" : "second") + " sexual organ all along. It feels very similar to a cock in a way");
 			if (player.gender == 3) outputText(", maybe even better than a cock");
 			outputText(", at this rate you will develop a tail fetish.\n\n");
 			outputText("You fuck each other passionately, drawing closer, then moving apart, making both of you moan in delight at this intense mutual penetration. This is like fucking and getting fucked at the same time… simply perfect. By all means you don’t know anymore whether you will cum from your tail or from your pussy.\n\n");

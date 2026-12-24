@@ -33,7 +33,7 @@ public function automatonEncounter():void {
 	outputText("While exploring the cave system you run into what at first glance appears to be a genuine albeit weirdly dressed human. Amazed to have finally found someone to relate to in this hellhole you throw caution to the wind and run toward her. As you get closer you realize her skin pigmentation is unusual… like quicksilver. Furthermore she is surrounded by the bodies of still unconscious dark elves theres no denying who did it. ");
 	outputText("The thing that is clearly no human turns to face you, its eyes glowing as she speaks in a dispassionate neutral voice before her tone changes to a more jovial one.\n\n");
 	outputText("“New entity detected\n\n");
-	outputText("… Analyzing… Designation: [race]. Evaluation: "+(player.blockingBodyTransformations()?"Negative , Species incompatible for reformating.":"Positive. Engaging social mode… Hello, I am a unit made to satisfy…CAPTURE… your desire would you mind us to have sex?")+"”\n\n");
+	outputText("… Analyzing… Designation: [race]. Evaluation: "+(player.blockingBodyTransformations()?"Negative , Species incompatible for reformatting.":"Positive. Engaging social mode… Hello, I am a unit made to satisfy…CAPTURE… your desire would you mind us to have sex?")+"”\n\n");
 	outputText("Okay yea its one of those again… you ready for combat and the thing responds with hostility.\n\n");
 	outputText("\"<i>Aggression detected engaging pacification protocol.</i>\"\n\n");
 	outputText("With this she reveals a sword hilt with a glowing light blade and ominously walks toward you.\n\n");

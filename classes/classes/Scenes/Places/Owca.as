@@ -612,7 +612,7 @@ private function owcaMainScreenOn():void {
 		if (flags[kFLAGS.OWCA_SACRIFICE_DISABLED] == 0) addButton(0, "Pit", zePit).hint("Guard the Pit tonight.");
 		else addButtonDisabled(0, "Pit", "Horde disbanded.");
 	}
-	if (flags[kFLAGS.OWCAS_ATTITUDE] >= 50) addButton(1, "Herds", herds).hint("Help herders with a sheeps.");
+	if (flags[kFLAGS.OWCAS_ATTITUDE] >= 50) addButton(1, "Herds", herds).hint("Help the herders with their sheep.");
 	else addButtonDisabled(1, "Herds", "Req. 50%+ attitude.");
 	addButton(2, "Rebecc", rebeccMenu).hint("Visit Rebecc.");
 	if (flags[kFLAGS.OWCAS_ATTITUDE] >= 10) addButton(3, "Tavern", owcaTavern).hint("Visit local tavern.");
@@ -794,7 +794,7 @@ private function rapeRebecc(outside:Boolean = false):void {
 	function dickF():void {
 		outputText("Within three strides you are upon Rebecc; you slap her twice on her cheeks, brutally yank her hair and in a harsh gesture, you turn her around.  The woman yells, \"<i>W-what are you doing?  No, please stop!</i>\"  Completely caught unaware, she gasps and jolts in surprise, crying loudly until you slap her again to shut her up.");
 		outputText("\n\nYou quickly proceed to denude her, tearing her peasant dress to reveal her bountiful, jiggling breasts.  This enormous rack is begging to be touched; you ruthlessly grope them, forcefully bringing her nipples into their erect state.  She tries to struggle away but you hold her tight, her resistance and endless writhing making [eachCock] harder; to better please yourself, you pull it free of your [armor].  You grind against her plush butt through the coarse cloth of her dress until it is completely drenched with pre-cum, then feverishly remove it, tearing the poor girl's gown to rags in the process to give you a clear view of her ample buttocks.  Pressing yourself on her more, you thoroughly enjoy the soft touch of her healthy rump.  You pinch and grope her fat butt repeatedly, making her whimper in humiliation, until it goes red from your rough treatment.  Gods, this girl has a fine ass; you give it a few slaps here and there as it jiggles in the most enticing way.");
-		outputText("\n\nThe sight of her glorious rear is too tempting a target to resist, and you quickly shove the tip of your [cock] between her plush cheeks, bracing yourself for torrid anal penetration.  She keeps whining, unable to break free of your iron grasp.  In her constant struggles you notice an opening between her buttocks - you thrust inside with all your might, devastating her backdoor entrance, stretching her holes, tearing her insides and grinding against her rugged anal walls in a extremely rough way.");
+		outputText("\n\nThe sight of her glorious rear is too tempting a target to resist, and you quickly shove the tip of your [cock] between her plush cheeks, bracing yourself for torrid anal penetration.  She keeps whining, unable to break free of your iron grasp.  In her constant struggles you notice an opening between her buttocks - you thrust inside with all your might, devastating her backdoor entrance, stretching her holes, tearing her insides and grinding against her rugged anal walls in an extremely rough way.");
 		//[if cock is too long, >12 inches]
 		if(player.cocks[0].cockLength > 12) outputText("  You keep burying more of your [cock] deep inside her rectum until you reach her limit and can't fit more cock in.");
 		else outputText("  Eventually the entirety of your prick is lodged inside her lush asshole.");

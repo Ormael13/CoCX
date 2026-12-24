@@ -46,7 +46,7 @@ use namespace CoC;
 			"You look over the scale carefully but cannot find a use for it.  Maybe someone else will know how to use it.");
 		public const GREENGL:SimpleUseable = new SimpleUseable("GreenGl", "GreenGl", "a clump of green gel", 50,
 			"This tough substance has no obvious use that you can discern.",
-			"You examine the gel thoroughly, noting it is tough and resiliant, yet extremely pliable.  Somehow you know eating it would not be a good idea.");
+			"You examine the gel thoroughly, noting it is tough and resilient, yet extremely pliable.  Somehow you know eating it would not be a good idea.");
 		public const RED_GEL:SimpleUseable = new SimpleUseable("RedGel", "RedGel", "a clump of red gel", 100,
 			"This malleable substance has no obvious use that you can discern.",
 			"You examine the gel thoroughly, noting it is malleable, yet extremely reactive to soulforce.  Somehow you know eating it would not be a good idea.");
@@ -203,7 +203,7 @@ use namespace CoC;
 			"You look at the pair of minotaur horns.  You admire the overall frame of the horns yet you find no obvious uses for them.");
 		public const SEVTENT:SimpleUseable = new SimpleUseable("SevTent", "SevTent", "a severed tentacle", 50,
 			"A severed tentacle taken from a slain tentacle beast.",
-			"You look at the severed tentacle skull.  It certainly looks a bit ...deformed, more than any other tentacle you seen so far.  Is it natural occuring or a forced mutation?");
+			"You look at the severed tentacle skull.  It certainly looks a bit ...deformed, more than any other tentacle you seen so far.  Is it natural occurring or a forced mutation?");
 		public const SOULGEM:SimpleUseable = new SimpleUseable("SoulGem", "Soul Gem", "a Soul Gem", 2500,
 			"A Soul Gem.",
 			"You examine the purplish crystal. It must be soul gem. It's used to capture and hold souls.");
@@ -231,7 +231,7 @@ use namespace CoC;
 		public const REAGENT:SimpleUseable = new SimpleUseable("Reagent", "Reagent", "a reagent vial", 12,
 			"A vial of reagent.",
 			"You look at the reagent vial.  It's used with dyes to dye scales, chitins and other similar types of natural armor covering your body.");
-		public const S_SHARD:SimpleUseable = new SimpleUseable("S_SHARD", "S.Shard", "a tarnished shard of metal wich may have been part of a golden weapon", 200,
+		public const S_SHARD:SimpleUseable = new SimpleUseable("S_SHARD", "S.Shard", "a tarnished shard of metal which may have been part of a golden weapon", 200,
 			"A shards of a shattered weapon.",
 			"These appear to be the shards of a shattered weapon though which one you do not know. You are no smith and thus have no idea how to reforge this item. From what Vala told you it might have been part of the scepter of the fairy queen. You recall that you will need 15 shards in total to start...");
 		public const IARROWHEAD:SimpleUseable = new SimpleUseable("IArrowHead", "IArrowHeads", "an iron arrowheads", 1,

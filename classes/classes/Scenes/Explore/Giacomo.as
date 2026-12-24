@@ -468,7 +468,7 @@ public class Giacomo extends BaseContent implements TimeAwareInterface {
 		private function pitchLHerbsBag():void {
 			spriteSelect(SpriteDb.s_giacomo);
 			clearOutput();
-			outputText("\"<i>I see you keep herbs between your other stuff. Why not you buy this one bag that is much better then the one you already have to keep them in one place? Only 500 gems and i assure you not gonna find such good offer anywhere else...</i>\"");
+			outputText("\"<i>I see you keep herbs between your other stuff. Why not you buy this one bag that is much better than the one you already have to keep them in one place? Only 500 gems and i assure you not gonna find such good offer anywhere else...</i>\"");
 			doYesNo(buyLHerbsBag, miscMenu);
 		}
 		private function buyLHerbsBag():void {
@@ -498,7 +498,7 @@ public class Giacomo extends BaseContent implements TimeAwareInterface {
 		private function pitchMHerbsBag():void {
 			spriteSelect(SpriteDb.s_giacomo);
 			clearOutput();
-			outputText("\"<i>I see you keep herbs between your other stuff. Why not you buy this one bag that is much better then the one you already have to keep them in one place? Only 1,000 gems and i assure you not gonna find such good offer anywhere else...</i>\"");
+			outputText("\"<i>I see you keep herbs between your other stuff. Why not you buy this one bag that is much better than the one you already have to keep them in one place? Only 1,000 gems and i assure you not gonna find such good offer anywhere else...</i>\"");
 			doYesNo(buyMHerbsBag, miscMenu);
 		}
 		private function buyMHerbsBag():void {

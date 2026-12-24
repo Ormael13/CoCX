@@ -538,7 +538,7 @@ public class AdventurerGuild extends HeXinDaoAbstractContent implements Saveable
 			}
 			else {
 				outputText("Yang takes on a grave expression.\n\n");
-				outputText("\"<i>Look [name], I won’t sugar coat it up for you. We’re buried knee deep into horsecocks, specificaly minotaur cocks. What the guild would like you to do is go out, kill some of the bulls out there, say two or so of them, and bring back their horns. You do that for us and we'll reward you accordingly.</i>\"\n\n");
+				outputText("\"<i>Look [name], I won’t sugar coat it up for you. We’re buried knee deep into horsecocks, specifically minotaur cocks. What the guild would like you to do is go out, kill some of the bulls out there, say two or so of them, and bring back their horns. You do that for us and we'll reward you accordingly.</i>\"\n\n");
 				if (!player.hasStatusEffect(StatusEffects.AdventureGuildQuestsCounter1)) player.createStatusEffect(StatusEffects.AdventureGuildQuestsCounter1, 0, 0, 0, 0);
 				if (player.hasStatusEffect(StatusEffects.AdventureGuildQuests1)) player.addStatusValue(StatusEffects.AdventureGuildQuests1, 3, 1);
 				else player.createStatusEffect(StatusEffects.AdventureGuildQuests1, 0, 0, 1, 0);

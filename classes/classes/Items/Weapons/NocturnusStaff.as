@@ -61,7 +61,7 @@ public class NocturnusStaff extends Weapon implements TimeAwareInterface
                     game.player.cor < -50 ? "\n\nYour pure aura almost breaks the flow of energy inside the staff, decreasing its power!\n" :
                     game.player.cor < 0 ? "\n\nYour pure aura slightly interrupts your connection with the staff, decreasing its power.\n" :
                     game.player.cor < 50 ? "\n\nYour corrupted aura slightly increases the staff's power.\n" :
-                    "\n\nYour corrupted energy flows throgh the staff, empowering it!\n");
+                    "\n\nYour corrupted energy flows through the staff, empowering it!\n");
             else
                 return _description;
         }

@@ -634,7 +634,7 @@ private function banishmentGargoyleRitual():void {
 	if(gargoyleConfidence() >= 50) outputText(" soothingly, using her free hand to stroke your thighs");
 	outputText(".  \"<i>The pain is necessary.  Everything will be all right.</i>\"");
 	
-	outputText("\n\nStill, you can't help but hiss in agony as the holy burn spreads through you, seeping into your vulnerable gentials and sensitive chest.");
+	outputText("\n\nStill, you can't help but hiss in agony as the holy burn spreads through you, seeping into your vulnerable genitals and sensitive chest.");
 	//with Exgartuan:
 	if(SceneLib.exgartuan.anyPresent()) outputText("  Booming from within you, you hear the demon's voice: \"<i>Hey!  What the shit is this!?  What're you doing? Fucking stop, you ingrate!</i>\"");
 	//with Worms:
@@ -813,7 +813,7 @@ private function banishPervRitual():void {
 	else outputText("s within you have");
 	outputText(" been absorbed and purged by the rod; and you can't help but hope she has more... just in case.");
 	
-	outputText("\n\nStill panting and gasping from your ordeal, you slip an arm around " + flags[kFLAGS.GAR_NAME] + "'s shoulders, bringing her into a tight embrace.  Smiling cutely, she nuzzles her cheek against your chest, and winds her large bat-wings around the two of you, wrapping you together.  You give her a long, tender kiss on the brow, and let her remain like that for a good long while, basking in each others' presence.");
+	outputText("\n\nStill panting and gasping from your ordeal, you slip an arm around " + flags[kFLAGS.GAR_NAME] + "'s shoulders, bringing her into a tight embrace.  Smiling cutely, she nuzzles her cheek against your chest, and winds her large bat-wings around the two of you, wrapping you together.  You give her a long, tender kiss on the brow, and let her remain like that for a good long while, basking in each other's presence.");
 	
 	outputText("\n\nEventually, though, you know you need to get back to camp.  You try to tell " + flags[kFLAGS.GAR_NAME] + ", but to your surprise, she's fast asleep, snoring softly.  With a grin, you untangle yourself from her embrace and find something to cover her with before giving her another kiss and making your way home.");
 	//(Return PC to camp, advance time 1 hour)

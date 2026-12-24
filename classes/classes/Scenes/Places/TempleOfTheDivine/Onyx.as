@@ -129,7 +129,7 @@ use namespace CoC;
 			if (!player.isGargoyle()) outputText(", liberally coating the entire length with your saliva");
 			outputText(". [onyx name] shivers in delight at your expert cocksucking, but you’re not done yet. You move yourself into position and slowly begin to insert the hard tool inside your [cunt] ");
 			if (player.isGargoyle()) {
-				outputText(" moaning in delight at the perfect grinding of [onyx eir] perfectly shaped stone dick in your stone pussy wich begins to heat up from the friction");
+				outputText(" moaning in delight at the perfect grinding of [onyx eir] perfectly shaped stone dick in your stone pussy which begins to heat up from the friction");
 			}
 			else outputText("gasping as the cold hard stone enters you");
 			outputText(".\n\nIt’s obvious [onyx name] had a lot of experience using a cock before, likely from [onyx ey] past life as the Obsidian Gargoyle. [onyx Eir] talent at fucking rivals that of the demons, and soon you find yourself at the mercy of [onyx ey] perfect gargoyle cock. [onyx Ey] pushes you on your back and takes charge, fucking your pussy so well that your eyes cross and your tongue falls out of your mouth as you pant in lust.");

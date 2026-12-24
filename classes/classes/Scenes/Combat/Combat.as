@@ -1084,7 +1084,7 @@ public class Combat extends BaseContent {
         if (!player.isFlying()) {
             if (player.canFly()) {
 	            bd = buttons.add("Take Flight", takeFlightWings)
-			            .hint("Make use of your wings or other options avilable to take flight into the air for up to 7 turns. \n\nFatigue cost per turn: " + flyingWithWingsCost() + "  \n\nGives bonus to evasion, speed but also giving penalties to accuracy of range attacks or spells. Not to mention for non-spear users to attack in melee range.")
+			            .hint("Make use of your wings or other options available to take flight into the air for up to 7 turns. \n\nFatigue cost per turn: " + flyingWithWingsCost() + "  \n\nGives bonus to evasion, speed but also giving penalties to accuracy of range attacks or spells. Not to mention for non-spear users to attack in melee range.")
 			            .disableIf(player.hasStatusEffect(StatusEffects.FlyingDisabled), "You're being prevented from taking flight!");
 	            favbd(bd, "Take Flight");
             }
@@ -1270,14 +1270,14 @@ public class Combat extends BaseContent {
 			bd = buttons.add("S.S. to F.", sendSkeletonToFight).hint("Send Skeleton to fight - Order your Skeletons to beat the crap out of your foe.");
 			if (monster.isFlying() && (!player.hasPerk(PerkLib.BoneyBow) && player.perkv1(PerkLib.BoneyBow) == 0) && (!player.hasPerk(PerkLib.BoneyWand) && player.perkv1(PerkLib.BoneyWand) == 0)
 				&& (!player.hasPerk(PerkLib.BoneBallistaSkelies) && player.perkv1(PerkLib.BoneBallistaSkelies) == 0) && (!player.hasPerk(PerkLib.GigachadSkeletalMages) && player.perkv1(PerkLib.GigachadSkeletalMages) == 0)) {
-				bd.disable("None of your skeletons can attack airborn enemies.");
+				bd.disable("None of your skeletons can attack airborne enemies.");
 			}
 			favbd(bd,"Send Skeletons");
 			if (player.perkv2(PerkLib.JobHaruspex) > 5) {
 				bd = buttons.add("S.S.", skeletonSmash).hint("Skeleton Smash - Order your Skeletons to go all out on your foe.");
 				if (monster.isFlying() && (!player.hasPerk(PerkLib.BoneyBow) && player.perkv1(PerkLib.BoneyBow) == 0) && (!player.hasPerk(PerkLib.BoneyWand) && player.perkv1(PerkLib.BoneyWand) == 0)
 					&& (!player.hasPerk(PerkLib.BoneBallistaSkelies) && player.perkv1(PerkLib.BoneBallistaSkelies) == 0) && (!player.hasPerk(PerkLib.GigachadSkeletalMages) && player.perkv1(PerkLib.GigachadSkeletalMages) == 0)) {
-					bd.disable("None of your skeletons can attack airborn enemies.");
+					bd.disable("None of your skeletons can attack airborne enemies.");
 				}
 				favbd(bd,"Skeleton Smash");
 			}
@@ -1313,7 +1313,7 @@ public class Combat extends BaseContent {
 					bd.disable("Your wrath is too low to enter this state!");
 				}
 				if (player.statStore.hasBuff("CrinosShape")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-					bd.disable("You are under transformantion effect incompatibile with Asura Form!");
+					bd.disable("Your current transformation is incompatible with Asura Form!");
 				}
 				favbd(bd,"Asura Form");
 			}
@@ -1408,7 +1408,7 @@ public class Combat extends BaseContent {
 					bd.disable("Your wrath is too low to enter this state!");
 				}
 				if (player.statStore.hasBuff("AsuraForm")) {// && !player.hasPerk(PerkLib.HiddenJobAsura)
-					bd.disable("You are under transformantion effect incompatibile with Crinos Shape!");
+					bd.disable("Your current transformation is incompatible with Crinos Shape!");
 				}
 				favbd(bd,"Crinos Shape");
 			}
@@ -1699,7 +1699,7 @@ public class Combat extends BaseContent {
         var duration:Number = Math.round(power/100)+5;
         //strength then Duration in hours
         player.createStatusEffect(StatusEffects.TeasePotion,power,duration,0,0);
-        outputText("You eat the ginseng and gulp it down. Your breath will now smells like ginseng for a while wich should increase your appeal. "+power+" "+duration+"");
+        outputText("You eat the ginseng and gulp it down. Your breath will now smells like ginseng for a while which should increase your appeal. "+power+" "+duration+"");
     }
     public function Painkiller():void {
         clearOutput();
@@ -6322,7 +6322,7 @@ public class Combat extends BaseContent {
                 case Face.CERBERUS:
                     //Unique attack Cerberus fire breath
                     if (player.hasPerk(PerkLib.Hellfire)) {
-                        outputText("You unleash a tripple blast of fire from your heads, engulfing [themonster] in Hellfire.");
+                        outputText("You unleash a triple blast of fire from your heads, engulfing [themonster] in Hellfire.");
                         ExtraNaturalWeaponAttack(1, "fire");
                         ExtraNaturalWeaponAttack(1, "fire");
                         ExtraNaturalWeaponAttack(1, "fire");
@@ -7895,7 +7895,7 @@ public class Combat extends BaseContent {
                 if (player.hasPerk(PerkLib.GrabbingGrandmaster)){
                     var extraHitStunChance:Number = 20;
                     if (rand(100) < extraHitStunChance){
-                        outputText("The concusion leaves your opponent dazed! ");
+                        outputText("The concussion leaves your opponent dazed! ");
                         if (player.perkv1(IMutationsLib.LivingWeaponIM) >= 4) monster.createStatusEffect(StatusEffects.Stunned,2,0,0,0);
 						else monster.createStatusEffect(StatusEffects.Stunned,1,0,0,0);
                     }
@@ -13632,7 +13632,7 @@ public class Combat extends BaseContent {
             if (player.hasPerk(PerkLib.RacialParagon)) damageBS *= RacialParagonAbilityBoost();
             damageBS = Math.round(damageBS);
             damageBS = fixPercentDamage(damageBS);
-            outputText("The cloud of bat surrounding you bite and scratch at your opponent"+(monster.plural?"s":"")+" viciously harvesting its lifeblood wich you promptly take onto yourself with your fiendish magic. ");
+            outputText("The cloud of bat surrounding you bite and scratch at your opponent"+(monster.plural?"s":"")+" viciously harvesting its lifeblood which you promptly take onto yourself with your fiendish magic. ");
             doPlayerPhysDamage(damageBS, true, true);
             outputText(" damage!");
             if (crit4) outputText(" <b>*Critical Hit!*</b>");
@@ -13793,7 +13793,7 @@ public class Combat extends BaseContent {
 				if (player.hasStatusEffect(StatusEffects.SoulCohesion)) player.loosingSoulCohesion(5);
 				else player.createStatusEffect(StatusEffects.SoulCohesion, 5, 0, 0, 0);
 				if (player.statusEffectv1(StatusEffects.SoulCohesion) >= player.demonificationCorruptionThreshold()) {
-					outputText("Something within you breaks and you willingly submit as you are overwelmed by your rampaging lust.");
+					outputText("Something within you breaks and you willingly submit as you are overwhelmed by your rampaging lust.");
 					player.lust = player.maxOverLust();
 					doNext(endLustLoss);
 					return;
@@ -13899,7 +13899,7 @@ public class Combat extends BaseContent {
                     player.statStore.removeBuffs("Poison");
                     player.removeStatusEffect(StatusEffects.DriderIncubusVenom);
                     CoC.instance.mainViewManager.showStatUp('str');
-                    outputText("The drider incubus’ venom wanes, the effects of the poision weakening as strength returns to your limbs!\n\n");
+                    outputText("The drider incubus’ venom wanes, the effects of the poison weakening as strength returns to your limbs!\n\n");
                 } else {
                     outputText("The demonic drider managed to bite you, infecting you with his strength-draining poison!\n\n");
                 }
@@ -17093,7 +17093,7 @@ public function OrcaJuggle():void {
         outputText(" damage.");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -17173,7 +17173,7 @@ public function OrcaWack():void {
         outputText(" damage. ");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -17207,7 +17207,7 @@ public function OrcaSmash():void {
         outputText(" damage. ");
         //Enemy faints -
         if (monster.HP <= monster.minHP()) {
-            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
+            outputText("\n\nYou can feel your foe's life signs beginning to fade, and before you kill [monster him], you let go, letting [monster him] fall to the floor, unconscious but alive.  In no time, [monster his]'s eyelids begin fluttering, and you've no doubt they'll regain consciousness soon.  ");
             doNext(endHpVictory);
             return;
         }
@@ -17274,7 +17274,7 @@ public function OrcaImpale():void {
         }
         outputText(". ");
         //Enemy faints -
-        outputText("You finish the game by swinging your opponent off your weapon, brutaly tossing [monster him] to the side. ");
+        outputText("You finish the game by swinging your opponent off your weapon, brutally tossing [monster him] to the side. ");
         damage = 0;
         damage += meleeDamageNoLagSingle();
         doPlayerPhysDamage(damage, true, true);
@@ -18133,7 +18133,7 @@ public function randomTeaseSlime(straddleDamage:Number, randomcrit:Boolean):void
     if (monster.hasVagina() && !monster.hasCock()) outputText("Once deep");
     if (monster.hasVagina()) outputText(" inside [monster his] vagina, you begin viciously bumping into as many of [monster his] sensitive spots as you can, coaxing numerous loud moans from your partner.");
     outputText("Eventually, [monster his] forceful contractions force you back out of your opponent. They manage to get back up, but they look like they enjoyed it." +
-            "Thats nice because you intend to to do it again, the first chance you get.");
+            "Thats nice because you intend to do it again, the first chance you get.");
     
     var multiplier:Number = 1;
     if (player.hasPerk(PerkLib.RacialParagon)) multiplier += RacialParagonAbilityBoost() - 1;
@@ -18147,7 +18147,7 @@ public function randomTeaseSlime(straddleDamage:Number, randomcrit:Boolean):void
 public function randomTeaseSlimeInsert(straddleDamage:Number, randomcrit:Boolean):void {
     outputText("Hungry for fluids you forcefully inject yourself into your opponent body, using every available orifice as an entryway. ");
     if (monster.hasCock()) outputText("Within seconds you reach the fresh cum storage of your opponent feeding straight from the tap. Your forceful entry causes [monster him] no short amount of pleasure as you mess [monster him] up inside. ");
-    if (monster.hasBalls()) outputText("Your victims balls double in size the veins pulsing as your slushing presense causes them to easily triple in volume. You get a firm grip on your victim's gonads, ready to milk them for what the are worth. ");
+    if (monster.hasBalls()) outputText("Your victims balls double in size the veins pulsing as your slushing presence causes them to easily triple in volume. You get a firm grip on your victim's gonads, ready to milk them for what the are worth. ");
     if (monster.hasVagina() && monster.hasCock()) outputText("Unsatisfied with your victim's cock alone, you go for the herm's other treasure, invading your victim deep");
     if (monster.hasVagina() && !monster.hasCock()) outputText("Once deep");
     if (monster.hasVagina()) outputText(" inside [monster his] vagina, flooding your gelatinous body all the way past the cervix, into the womb.");

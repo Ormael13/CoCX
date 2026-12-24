@@ -3333,7 +3333,7 @@ import classes.display.SpriteDb;
 		}
 
 		public function numTattoos(name:String):int {
-			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tatoo checks.");
+			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tattoo checks.");
 			var cnt:int = 0;
 			for each (var flag:int in tatooFlags[name])
 				if (flags[flag] != 0)
@@ -3350,7 +3350,7 @@ import classes.display.SpriteDb;
 		}
 
 		public function numTats(name:String, text:String):int {
-			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tatoo checks.");
+			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tattoo checks.");
 			var cnt:int = 0;
 			for each (var flag:int in tatooFlags[name])
 				if (flags[flag] is String && flags[flag].indexOf(text) >= 0)
@@ -3510,7 +3510,7 @@ import classes.display.SpriteDb;
 		public function brandSlotSelect(name:String, selectFun:Function):void {
 			player.gems -= 50;
 			showStats();
-			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tatoo checks.");
+			if (!tatooFlags.hasOwnProperty(name)) throw new Error("Unable to determine correct NPC flags for tattoo checks.");
 			menu();
 			//for (var slot:int = 0; slot < tatooFlags[name].length; ++slot)
 			for (var slot:* in tatooFlags[name])

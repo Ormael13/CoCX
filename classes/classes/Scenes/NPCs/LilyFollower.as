@@ -931,7 +931,7 @@ use namespace CoC;
 					if (player.lust < Math.round(player.maxLust() * 0.7)) player.lust = Math.round(player.maxLust() * 0.7);
 					break;
 				default:
-					outputText("You have encounterd a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
+					outputText("You have encountered a BUG and i not mean drider-bug but just... BUG. Report to Ormale/Aimozg this (not at all drider) BUG.");
 			}
 			advanceMinutes(30);
 			doNext(playerMenu);

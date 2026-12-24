@@ -548,7 +548,7 @@ public function aethertwinsFollowersFeed():void {
 	aethertwinsFollowersFeedSharedPart();
 	menu();
 	addButton(0, "Materials", aethertwinsFollowersFeedMaterials);
-	addButton(2, "Equipments", aethertwinsFollowersFeedEquipments);
+	addButton(2, "Equipment", aethertwinsFollowersFeedEquipments);
 	addButton(4, "Back", aethertwinsFollowers);
 }
 public function aethertwinsFollowersFeedMaterials(page:int = 1):void {

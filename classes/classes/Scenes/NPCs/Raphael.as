@@ -401,14 +401,14 @@ private function RaphaelEncounterIIDressFollowup():void {
 		//({If female player has gotten bigger than 6 feet}
 		if(player.tallness > 72) outputText("Raphael rolls his eyes across your giant body and looks intimidated. \"<i>I can forget about remaining unseen when I take someone of your size somewhere!</i>\"\n\n");
 		//({If female player has gotten smaller than 4 feet}
-		if(player.tallness < 48) outputText("Raphael squints like he has trouble seeing you from there, because of your dimunitive size. \"<i>I've dated goblins once... didn't work out.</i>\"\n\n");
+		if(player.tallness < 48) outputText("Raphael squints like he has trouble seeing you from there, because of your diminutive size. \"<i>I've dated goblins once... didn't work out.</i>\"\n\n");
 		//({If player has grown ANY cock and balls}
 		if(player.hasBalls() || player.cockTotal() > 0) outputText("\"<i>What is that bulge below the tight outfit I gave you?</i>\" The fox inspects your groin. \"<i>No, never mind. I don't want to know.</i>\"\n\n");
 		//(For now:
 		//({If player has lost all gender}
 		if(player.gender == 0) outputText("\"<i>There's... something different about you today. Your smell, it has changed.</i>\"\n\n");
 
-		outputText("The fox looks dissapointed. \"<i>Beauty is in the eye of the beholder, but it certainly isn't gracing mine right now.  señorita... or what remains of you, please clean yourself up. Meanwhile, I just remembered: I have a sick mother to take care of. I hope you'll excuse me!</i>\" he mentions before hopping back of the wall and making a hasty retreat.\n\n");
+		outputText("The fox looks disappointed. \"<i>Beauty is in the eye of the beholder, but it certainly isn't gracing mine right now.  señorita... or what remains of you, please clean yourself up. Meanwhile, I just remembered: I have a sick mother to take care of. I hope you'll excuse me!</i>\" he mentions before hopping back of the wall and making a hasty retreat.\n\n");
 
 		outputText("You clench your jaw as he vanishes, more than a bit offended.");
 

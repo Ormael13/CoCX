@@ -518,7 +518,7 @@ public class DomsDomain extends BaseContent implements SaveableState, TimeAwareI
 
         menu();
         addButton(11, "Leave", camp.returnToCampUseOneHour);
-        addButton(6, "Restaraunt", FoodHall);
+        addButton(6, "Restaurant", FoodHall);
         addButton(12, "D.Dullahan", DaintyDullahanEnter);
     }
 
@@ -3426,7 +3426,7 @@ if (whosincharge == 1) {
         addButton(2, "Eyes",  function():void {  CoC.instance.transformations.EyesHuman.applyEffect(); });
         addButton(3, "Ears",  function():void {  CoC.instance.transformations.EarsHorse.applyEffect();});
         addButton(4, "Biped",  function():void {  CoC.instance.transformations.LowerBodyHoofedBipedal.applyEffect(); });
-        addButton(5, "Quadraped",  function():void {  CoC.instance.transformations.LowerBodyHoofed(4).applyEffect(); });
+        addButton(5, "Quadruped",  function():void {  CoC.instance.transformations.LowerBodyHoofed(4).applyEffect(); });
         addButton(6, "Hair",  function():void {  player.hairColor1 = randomChoice(UnicornRace.UnicornHairColors); });
         addButton(7, "PlainSkin",  function():void {  CoC.instance.transformations.SkinPlain.applyEffect(); });
         addButton(8, "UniHorn",  function():void {  CoC.instance.transformations.HornsUnicorn.applyEffect(); });
@@ -3571,7 +3571,7 @@ doNext(StripClub);
 
     public function MeilaReassuresYou():void {
         clearOutput();
-        outputText("You gag slightly, and Meila raises one eyebrow. “Is there something wrong, [Master]?” Angry, you begin to speak up, raising your voice…and she puts a hand over your mouth. “Come with me, I can show you more, if you’re interested.” Her crop-top choses that moment to slip, revealing pale, smooth skin, and she flicks her eyes over at the demon sitting in the corner. Despite her racy body language, her eyes are wide, and it’s clear that she’s using this as an excuse to get you into the back, and not just for sex.  \n\n");
+        outputText("You gag slightly, and Meila raises one eyebrow. “Is there something wrong, [Master]?” Angry, you begin to speak up, raising your voice…and she puts a hand over your mouth. “Come with me, I can show you more, if you’re interested.” Her crop-top chooses that moment to slip, revealing pale, smooth skin, and she flicks her eyes over at the demon sitting in the corner. Despite her racy body language, her eyes are wide, and it’s clear that she’s using this as an excuse to get you into the back, and not just for sex.  \n\n");
         outputText("You nod, a barely perceptible movement of your head, and she giggles, pulling you into the storeroom and locking the door behind you.  \n\n");
         outputText("“I know”, she whispers, as soon as the door’s closed. “It’s horrible.” Meila lets out a loud moan, throwing off her top, her voice now far louder. “Come on, [Master], don’t you want to see how dainty I am?”  \n\n");
         outputText("You draw near, stripping down as well. Meila nods, stepping in and removing her skirt.“They’re not dead” She whispers, sitting on a barrel, leaning back against the wall and spreading her legs. “We need to make a little noise, so he doesn’t get suspicious.”  \n\n");

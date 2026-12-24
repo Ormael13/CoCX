@@ -327,7 +327,7 @@ public class WorldTree extends BaseContent
 			if (player.ears.type != Ears.LIZARD && player.tailType == Tail.YGGDRASIL && player.lowerBody == LowerBody.YGG_ROOT_CLAWS && changes < changeLimit) {
 				outputText("\n\nAll around you, a omnipresent buzzing is gradually becoming louder and louder.  Suddenly, you realize that it’s become painfully loud, the force of the sound making your eardrums throb painfully.  You attempt to block the sound with your ears, but your hands can’t find any ears to plug!  Suddenly, the buzzing stops, and the ringing in your ears begins to subside.  Probing the side of your head with your hands, you realize that your ears have become ");
 				if (player.isFurCovered() || player.hairLength > 0) outputText("discreet ");
-				outputText("earholes onthe side of your head. <b>You now have lizardlike ears.</b>");
+				outputText("earholes on the side of your head. <b>You now have lizardlike ears.</b>");
 				CoC.instance.transformations.EarsLizard.applyEffect(false);
 				changes++;
 			}

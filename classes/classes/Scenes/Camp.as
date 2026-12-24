@@ -3552,7 +3552,7 @@ public class Camp extends NPCAwareContent{
 			if (player.hasStatusEffect(statusNames[i][0])) outputText("<b>- " + statusNames[i][1] + "</b>\n")
 		}
 		outputText("\n<u><b>Effects of each powers:</b></u>\n");
-		outputText("No Limiter -> <i>Your zombified body is extremely resilient to physical damage and thus grants you +40% damage reduction. Furthermore the absence of a brain limiter allows you to push your limb strength beyond their normal capacity, increasing your total strength by 100% of its value at the cost of your body integrity, resulting in light libido weakening on each attack. This is a togglable ability.</i>\n");
+		outputText("No Limiter -> <i>Your zombified body is extremely resilient to physical damage and thus grants you +40% damage reduction. Furthermore the absence of a brain limiter allows you to push your limb strength beyond their normal capacity, increasing your total strength by 100% of its value at the cost of your body integrity, resulting in light libido weakening on each attack. This is a toggleable ability.</i>\n");
 		outputText("Unliving Leech -> <i>Double the benefits of Life Leech and the power cap on Energy harvested from Energy Dependent.</i>\n");
 		outputText("Undead Resistance -> <i>Gain Immunity to Cold, Poison, and Fatigue damage.</i>\n");
 		outputText("Vital Sense -> <i>You sense and see your opponents strong vital points which grants you increased critical damage. Increase critical strike damage multiplier by 1.</i>\n");
@@ -3690,7 +3690,7 @@ public class Camp extends NPCAwareContent{
 			outputText("A robotic arm pulls your metal cock out of its hole, washing the length of your cable before plugging your tip into a tube for thorough cleansing. Pleasurable suctions are transmitted to your receptors as your pseudo-cum reservoirs are emptied into the tube until nothing remains. The suction stops in the plug, replaced by a flow of churning water ");
 			outputText("as the machinery proceeds to thoroughly cleanse your canal. With this process done, the fluid is again sucked from your metal cock making your cervo glitch in pleasure as you cum the water out of your system. Finally a stream of oil is shot down your canals in order to lubricate the segments allowing you to cum for a third time.\n\n");
 		}
-		else outputText("Your glowing, synthetic pussy folds are parted away as a tube is inserted into your plug. You gasp in delight as water washes down your artificial fuck hole, hitting on your receptors and transmiting pleasure. Once your vagina is properly washed, the tube begins to suck the water back making you cum at once.\n\n");
+		else outputText("Your glowing, synthetic pussy folds are parted away as a tube is inserted into your plug. You gasp in delight as water washes down your artificial fuck hole, hitting on your receptors and transmitting pleasure. Once your vagina is properly washed, the tube begins to suck the water back making you cum at once.\n\n");
 		outputText("With this pleasurable process done begins the next step.\n\n");
 		outputText("<b>“INITIATING COMPONENT SWAPS”</b>\n\n");
 		outputText("Your connection fades with the lost components as your old parts are moved out of the room to be recycled and a set of brand new parts is pulled in. Within a few seconds, you are fully connected again. Finally you step out of the compartment with brand new parts.\n\n");
@@ -4494,7 +4494,7 @@ public class Camp extends NPCAwareContent{
 			//Ayane
 			if (flags[kFLAGS.AYANE_FOLLOWER] >= 2) {
 				if (timeQ != 1) outputText("\nYou tell Ayane you wish to rest for a few hours. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
-				else outputText("\nYou tell Ayane you wish to rest for a hour. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
+				else outputText("\nYou tell Ayane you wish to rest for an hour. The devoted priestess assists your recovery by bandaging your wounds and preparing a meditative tea ceremony.\n");
 			}
 			//Marble withdrawal
 			if (player.hasStatusEffect(StatusEffects.MarbleWithdrawl)) {

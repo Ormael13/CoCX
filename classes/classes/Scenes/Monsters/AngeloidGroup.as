@@ -98,7 +98,7 @@ package classes.Scenes.Monsters
 		
 		override public function get long():String
 		{
-			var str:String = "You're currently fighting group of low to high ranked angeloids. They looks like winged eyeballs with small mouth full of jagged teeth and one to three eyes having two";
+			var str:String = "You're currently fighting group of low to high ranked angeloids. They look like winged eyeballs with small mouth full of jagged teeth and one to three eyes having two";
 			if (hasStatusEffect(StatusEffects.TrueFormAngel)) str += " purple irises. Around their body are two to four circles each with two to four eyes looking the same as the main eye and above their heads are halo.";
 			else str += " irises, one red and the other blue.";
 			if (hasStatusEffect(StatusEffects.TranscendentSoulField))

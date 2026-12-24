@@ -9,7 +9,7 @@ public class WillOfTheWispSkill extends AbstractGeneral {
     public function WillOfTheWispSkill() {
         super(
             "Will Of The Wisp",
-            "Attack the oppenent with your will-o'-the-wisp",
+            "Attack the opponent with your will-o'-the-wisp",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_MAGICAL],

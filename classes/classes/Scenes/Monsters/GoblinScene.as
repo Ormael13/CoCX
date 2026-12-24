@@ -551,9 +551,9 @@ public class GoblinScene extends BaseContent {
             }
         } else if (monster is GoblinWarriors) {
             if (monster.HP < 1) {
-                outputText("The warriors fall to their feet, smashing titties against the confines of their breastplate. But during moment you think what to do to them or maybe.... with them, after some sort of signal of leading larger goblin all of them run into all direction leawving one pressumable weakest of them to face you. She looks up at you and sniffles.");
+                outputText("The warriors fall to their feet, smashing titties against the confines of their breastplates. As you consider what to do to them, or maybe... with them, the larger goblin signals the others. They scatter in all directions, leaving one goblin, presumably the weakest, to face you. She looks up at you and sniffles.");
             } else {
-                outputText("Unable to contain her arousal anymore, the armor-clad goblins drop onto their backs. But during moment you think what to do to them or maybe.... with them, after some sort of signal of leading larger goblin all of them run into all direction leawving one pressumable weakest of them to face you. Her legs spread wide, displaying amazing flexibility as one hand dives into her cunt and the other begins twisting her pierced nipples, one at a time. The display manages to stir your loins.");
+                outputText("Unable to contain their arousal any longer, the armor-clad goblins drop onto their backs. As you consider what to do to them, or maybe... with them, the larger goblin signals the others. They scatter in all directions, leaving one goblin, presumably the weakest, to face you. Her legs spread wide, displaying amazing flexibility as one hand dives into her cunt and the other begins twisting her pierced nipples, one at a time. The display manages to stir your loins.");
                 dynStats("lus", 20, "scale", false);
             }
         } else if (monster is GoblinWarrior) {

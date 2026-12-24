@@ -320,7 +320,7 @@ public class UniqueSexScenes extends BaseContent
                 if (player.keyItemvX("Cum Reservoir", 1) == 4) btnSet.push(false, "Reservoir is already full. You need to use all this stored cum before you harvest new one.");
                 else btnSet.push(gobomechFillTheReservoir, "");
             }
-            else btnSet.push(false, "Req. to be in goblin mech, having Cum Reservoir upgrade instaled on it and enemy with cock.");
+            else btnSet.push(false, "Req. to be in goblin mech, having Cum Reservoir upgrade installed on it and enemy with cock.");
             return btnSet;
         }
         private function USSBrainMlt():Array{
@@ -520,7 +520,7 @@ public class UniqueSexScenes extends BaseContent
 					if (player.cocks[0].cockLength >= 15){
 						outputText(" as your force inches after inches of your bouncy");
 						if ((player.horseCocks() >= 1) || (player.kirinCocks() >= 1)) outputText(" equine");
-						outputText(" dick into your the your victims warm passage, [monster his] belly deforming to the shape of your enormous shaft");
+						outputText(" dick into your victims warm passage, [monster his] belly deforming to the shape of your enormous shaft");
 					}
 						outputText(". Now fully sheathed into your newest plug thrusting with wanton abandon as your charge quickly builds up within you. In a moment, you quickly begin unloading surge after surge of electricity into them." +
 							" The air crackles around you with latent, lustful shocks. You can't help but ");
@@ -808,7 +808,7 @@ public class UniqueSexScenes extends BaseContent
 		public function TentacleRape():void {
 			clearOutput();
 			outputText("As your opponent falls defeated on the ground, it dawns on your prey is in desperate need of some punishment. " +
-					"She wanted to rape you? Well, you're going to open her vocabulary to an entirely new definiton of the term.\n\n" +
+					"She wanted to rape you? Well, you're going to open her vocabulary to an entirely new definition of the term.\n\n" +
 					"You pick up the defeated woman, easily lifting her by the leg with one of your tentacles as she's helplessly held upside down.\n\n" +
 					"She quickly cries out in protest, <i>\"Wait, what are you doing?! Stop!\"</i>\n\n" +
 					"You pull her to you, smiling widely as you begin to return her question with mockery.\n\n" +
@@ -870,7 +870,7 @@ public class UniqueSexScenes extends BaseContent
 			outputText("You jump out of your mech and painfully grab [themonster] by the cock in order to make your next statement clear.\n\n");
 			outputText("\"<i>You don’t move one inch while I work, or I swear you will regret it… understood, shank???</i>\"\n\n");
 			outputText("Having made your intentions obvious, you get under your mech and pull out the reservoir tube, paying no heed to your confused victim, [monster he]'s going to find out soon enough anyway. You run back to [themonster], tube in hand, and plug it on [monster his] [monster cockshort] fastening it in place with straps. Satisfied with the result, you run back to your mech and press the start button activating the vacuum.\n\n");
-			outputText("[Themonster]’s eyes widen as your engine forcely starts milking [monster his] dick. Of course [monster he] struggles for a bit against the pleasure inducing contraption, but the aphrodisiac dripping syringes you added in the fastening make short work of any resistance [monster he] has left, causing [monster him] to jerk up and down on the ground in unwanted, yet forced consecutive orgasms. You watch with keen interest as the tube fills up with a constant flow of freshly harvested cum, smiling at the fluctuation of the volume needle on your motherboard. ");
+			outputText("[Themonster]’s eyes widen as your engine forcibly starts milking [monster his] dick. Of course [monster he] struggles for a bit against the pleasure inducing contraption, but the aphrodisiac dripping syringes you added in the fastening make short work of any resistance [monster he] has left, causing [monster him] to jerk up and down on the ground in unwanted, yet forced consecutive orgasms. You watch with keen interest as the tube fills up with a constant flow of freshly harvested cum, smiling at the fluctuation of the volume needle on your motherboard. ");
 			outputText("Since you have nothing to do but wait, you slowly enjoy a coffee, laid back in your driver’s seat and whistling, as the engine’s cum-o-meter fills up. Soon [themonster] eyes rolls in their socket as [monster he] completely lose control of [monster his] body, [monster his] sexual organ taking over for [monster his] brain. The needle finally reaches ");
 			if (player.keyItemvX("Cum Reservoir", 1) == 1) outputText("1 quarters");
 			if (player.keyItemvX("Cum Reservoir", 1) == 2) outputText("2 quarters");
@@ -882,7 +882,7 @@ public class UniqueSexScenes extends BaseContent
 
 		public function Cooldown():void {
 			clearOutput();
-			outputText("You eye [themonster] with anticipation. Being a [race], your body temperature is constantly burning way above normal and right now your [pussy] is like 40° celcius in summer with high humidity. " +
+			outputText("You eye [themonster] with anticipation. Being a [race], your body temperature is constantly burning way above normal and right now your [pussy] is like 40° celsius in summer with high humidity. " +
 					"A little cooling is in order and this unlucky rift denizen is about to serve as natural refreshment for your burning hot body.\n\n" +
 					"You proceed to force [themonster] on [monster his] back");
 			if (monster.wolfCocks() > 0) outputText(", your warm body slowly forcing his puppy pecker out of its sheath");
@@ -1216,7 +1216,7 @@ public class UniqueSexScenes extends BaseContent
 			outputText("You can already smell how horny you've made your new prey.  You slide one finger into her without warning or resistance, drawing a gasp of shock from her as she reflexively leans into you.  She's sopping wet already - you prod further, deeper, probing for the right reaction.  She lets loose a throaty moan as you find her sweet spot.\n\n");
 			outputText("With a couple more prods around that spot, you've found the whole area - perfect.  You set your finger in the center and let loose a pulse of demonic magic; she squeals in delight and starts trying to hump your hand.  You pull your finger out of her quickly and place it near her nose, wagging it in mock disappointment.\n\n");
 			outputText("\"<i>No no no,</i>\" you reprimand her gently, \"<i>I get to cum first.  To the victor goes the spoils - and the longer it takes for you to cum, the better.</i>\"  She whimpers something in reply, but you stick your finger in her mouth, and she starts to suck it clean like a good slut.  Her eyes turn to yours desperately as you pull your finger back, a wet pop sounding as it leaves.\n\n");
-			outputText("\"<i>To push your motive, you drag your finger slowly across [monster he]'s mouth, letting your toy relish in the feeling of submitting to you as [monster he] looks you in the eyes desperately, salivating over your hand, cleaning it off like a good slut.</i>\"\n\nWith that done, you stroke along her slit, getting a whimper of need before your claw draws a simple seal above her pubes, using your demonic power and her own girlcum to ink it out.  The symbol turns black as you draw before glowing fuschia as you finish, and she squeaks, eyes rolling back in her head as the pleasure you've already given her begins to echo inside her - without letting up.  ");
+			outputText("\"<i>To push your motive, you drag your finger slowly across [monster he]'s mouth, letting your toy relish in the feeling of submitting to you as [monster he] looks you in the eyes desperately, salivating over your hand, cleaning it off like a good slut.</i>\"\n\nWith that done, you stroke along her slit, getting a whimper of need before your claw draws a simple seal above her pubes, using your demonic power and her own girlcum to ink it out.  The symbol turns black as you draw before glowing fuchsia as you finish, and she squeaks, eyes rolling back in her head as the pleasure you've already given her begins to echo inside her - without letting up.  ");
 			outputText("That seal will keep her from orgasming, but let all the pleasure build and stockpile.  It's a lovely little way to drive someone mad with Lust, and she's getting to enjoy it from your hands.\n\n");
 			outputText("\"<i>Can you feel what I've done?</i>\" you coo into her ear.  \"<i>Tell me - how does it feel, to be right on the edge?  To know that if not for my magic, you'd already be cumming?  To know that every orgasm I block...will make the final product that much more?  To know that your next orgasm will be unlike any you've ever dreamed possible?</i>\"\n\n");
 			outputText("With that, you lean in to kiss her, your demonic tongue wrapping around hers as you make out with her.  As she loses your little game of tongue-hockey, you spread your new toy's legs wide and rest your shaft upon her fuckhole.  The tainted crown of your cock rests against her clit and throbs, drawing a desperate whine from her.  You then pull back, press against her folds, and slide in, inch by inch, until she's half-way down your dick.  ");

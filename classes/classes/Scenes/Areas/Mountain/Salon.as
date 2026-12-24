@@ -178,7 +178,7 @@ private function hairDresserRepeatGreeting():void {
 				outputText("\n\nShe taps her chin in thought. \"<i>A real shame you aren't packing any more.  No worries, the glory holes in the back are pretty popular with the demons and monsters, just go back there and catch some spooge, and we'll see about helping with your hair, ok?</i>\"\n\n(There are a number of dicks in the glory hole, which do you want to deal with (if you're willing at all)?");
 			}
 			else {
-				outputText("\n\nShe taps her chin in thought. \"<i>Will you be getting our normal services?  Just one BJ per hair treatment!  Maybe you wanted to be a repeat customer at Lynnette's womb?  No appointment neccessary.  Or would you rather get our fee from the gloryholes in back?</i>\"");
+				outputText("\n\nShe taps her chin in thought. \"<i>Will you be getting our normal services?  Just one BJ per hair treatment!  Maybe you wanted to be a repeat customer at Lynnette's womb?  No appointment necessary.  Or would you rather get our fee from the gloryholes in back?</i>\"");
 			}
 		}
 	}
@@ -506,15 +506,15 @@ private function changeHairStyle():void {
 	addButton(0, "Normal", chooseHairStyleFinalize, 0).hint("The standard straight cut.");
 	addButton(1, "Wild", chooseHairStyleFinalize, 1).hint("Ruffle and shuffle this hair some.");
 	addButton(2, "Ponytail", chooseHairStyleFinalize, 2).hint("The basic ponytail, a classic.");
-	addButton(3, "G.Tress", chooseHairStyleFinalize, 3).hint("A very long tress that reach all the way to ground level, favored by martial artist all around Mareth.");
-	addButton(4, "Twintails", chooseHairStyleFinalize, 4).hint("What's cuter then twintails realy?");
+	addButton(3, "G.Tress", chooseHairStyleFinalize, 3).hint("A long tress that reaches all the way to the ground, favored by martial artists throughout Mareth.");
+	addButton(4, "Twintails", chooseHairStyleFinalize, 4).hint("What's cuter than twintails, really?");
 	addButton(5, "Dwarven", chooseHairStyleFinalize, 5).hint("A traditional dwarven female haircut.");
-	addButton(6, "Snow Lily", chooseHairStyleFinalize, 6).hint("A nowaday rare haircut mostly seen amonst people of the long-lost snow kingdom.");
-	addButton(7, "Wind Braid", chooseHairStyleFinalize, 7).hint("The four wind braid seen almost seldomly amonst student of the now near extinct four wind school.");
-	addButton(8, "Wind Long", chooseHairStyleFinalize, 8).hint("The four wind long hair cut seen almost seldomly amonst student of the now near extinct four wind school.");
-	addButton(9, "Taur Tail", chooseHairStyleFinalize, 9).hint("A haircut favored by centaur maidens. Hairs are tied into a single long ponytail not unlike a horse tail itself");
-	addButton(10, "Twin Ribbon", chooseHairStyleFinalize, 10).hint("An haircut which apparently was very popular amonst less masculine mens from the old kingdom before lethice became the current ruler. It has a feminine touch that works on either a man or a woman.");
-	addButton(11, "Desert Grace", chooseHairStyleFinalize, 11).hint("A common haircut favored by the denisen of the desert. It is well known for its two long straight bangs.");
+	addButton(6, "Snow Lily", chooseHairStyleFinalize, 6).hint("A now-rare haircut once common among the people of the long-lost snow kingdom.");
+	addButton(7, "Wind Braid", chooseHairStyleFinalize, 7).hint("The Four Winds braid, rarely seen even among students of the nearly extinct Four Winds school.");
+	addButton(8, "Wind Long", chooseHairStyleFinalize, 8).hint("The long Four Winds hairstyle, rarely seen even among students of the nearly extinct Four Winds school.");
+	addButton(9, "Taur Tail", chooseHairStyleFinalize, 9).hint("A haircut favored by centaur maidens. The hair is tied into a single long ponytail resembling a horse's tail.");
+	addButton(10, "Twin Ribbon", chooseHairStyleFinalize, 10).hint("A haircut that was apparently popular among less masculine men in the old kingdom before Lethice came to power. It has a feminine touch that works on either a man or a woman.");
+	addButton(11, "Desert Grace", chooseHairStyleFinalize, 11).hint("A common haircut favored by the denizens of the desert. It is well known for its two long straight bangs.");
 
 	addButton(14, "Back", salonPurchaseMenu);
 }

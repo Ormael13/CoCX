@@ -28,7 +28,7 @@ public class PhoenixSquad extends Monster
 			outputText("Suddenly, the shield wall parts, revealing a single member of the platoon, a particularly muscular girl with a raging erection.  Before you can consider what's going on, she rears back and huffs at you.  To your horror, a great gout of fire erupts from her mouth, rolling towards you.  You dive, but are still caught partially in the inferno.");
 			if (player.hasStatusEffect(StatusEffects.Blizzard)) {
 				player.addStatusValue(StatusEffects.Blizzard, 1, -1);
-				outputText("  Luckly blizzard still surrounding you lowering amount of fire that pass throu it.");
+				outputText("  Luckily, the blizzard still surrounds you, reducing the amount of fire that gets through.");
 				damage *= 0.2;
 			}
 			damage = Math.round(damage);

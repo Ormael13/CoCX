@@ -110,7 +110,7 @@ public class Jabala extends TrollVillageAbstractContent {
         function JabalaSelfIntro():void {
             outputText("You tell Jabala that you want to get to know her better, she seems like an interesting person after all. Who is she, what does she do?\n" +
                     "\n" +
-                    "\"<i>About myself... Hmm…</i>\" Jabala pauses for a moment, looking off into the distance, \"<i>Well, I am a farmer by profession and a gardener in my free time. I mostly grow greens, coffe beans and figs… lots of figs… I guess trolls really like their figs, don’t they?</i>\"\n" +
+                    "\"<i>About myself... Hmm…</i>\" Jabala pauses for a moment, looking off into the distance, \"<i>Well, I am a farmer by profession and a gardener in my free time. I mostly grow greens, coffee beans and figs… lots of figs… I guess trolls really like their figs, don’t they?</i>\"\n" +
                     "\n" +
                     "Jabala snickers to herself, \"<i>Yeah, all the farming is what led me to the man of my dreams… My husband, Halakno, Such a big... Strong carpenter…</i>\" She says, blushing slightly, \"<i>It just kind of happened. I lost all control when I was near him and he didn’t resist my advance.</i>\"\n" +
                     "\n" +

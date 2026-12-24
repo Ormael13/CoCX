@@ -1084,7 +1084,7 @@ use namespace CoC;
 				player.breastRows[0].breastRating += 3;
 				if(player.nippleLength < .75) {
 					player.nippleLength += .5;
-					outputText("Your " + nippleDescript(0) + "s grow hard and sensitive, becoming much more noticable inside your [armor].  It appears your nipples have grown larger to match.");
+					outputText("Your " + nippleDescript(0) + "s grow hard and sensitive, becoming much more noticeable inside your [armor].  It appears your nipples have grown larger to match.");
 				}
 			}
 			//Multiple Rows...
@@ -1105,7 +1105,7 @@ use namespace CoC;
 				}
 				if(player.nippleLength < .75) {
 					player.nippleLength += .5;
-					outputText("Your " + nippleDescript(0) + "s grow hard and sensitive, becoming much more noticable inside your [armor].  It appears your nipples have grown larger to match.");
+					outputText("Your " + nippleDescript(0) + "s grow hard and sensitive, becoming much more noticeable inside your [armor].  It appears your nipples have grown larger to match.");
 				}
 			}
 			outputText("\n\n");
@@ -1308,7 +1308,7 @@ use namespace CoC;
 		private function normalLegs():void {
 			spriteSelect(SpriteDb.s_factory_omnibus);
 			clearOutput();
-			if(player.lowerBody == LowerBody.HUMAN) outputText("You feel as if you should slap yourself for stupidy.  Your legs are already normal!  You flush hotly as the corrupt magics wash over you, changing nothing.");
+			if(player.lowerBody == LowerBody.HUMAN) outputText("You feel as if you should slap yourself for stupidity.  Your legs are already normal!  You flush hotly as the corrupt magics wash over you, changing nothing.");
 			else outputText("You collapse as your [legs] are unable to support you.  The sounds of bones breaking and reshaping fills the room, but oddly you feel no pain, only mild arousal.  You blink your eyes and sigh, and when you look down again <b>you have normal human legs</b>!");
 			player.lowerBody = LowerBody.HUMAN;
 			player.legCount = 2;
@@ -1579,7 +1579,7 @@ use namespace CoC;
 				outputText("The slimy tentacles waste no time, massaging you with mechanical precision.  You groan in helpless pleasure, growing to painful hardness within the squirming confines of the creature.  Three protrusions sprout from the creature's core, dripping with slime of their own, and covered on the inside with the same wriggling protrusions that now massage your trapped member.  Two curl around your " + hipDescript() + ", while the last one");
 				if(player.hasBalls()) outputText(" smothers your balls, entrapping them in sticky sensation as it continues across your taint between your butt-cheeks.  ");
 				else outputText(" journeys over your taint before travelling between your butt-cheeks.  ");
-				outputText("The three tendrils join together in the back, forming a seemless tiny purple triangle.  It really rides up high, tickling your " + assholeDescript() + " with constant teasing.  You're wearing an organic purple thong!\n\n");
+				outputText("The three tendrils join together in the back, forming a seamless tiny purple triangle.  It really rides up high, tickling your " + assholeDescript() + " with constant teasing.  You're wearing an organic purple thong!\n\n");
 				outputText("You try to endure, but the humiliation is too much for you to take.  The pleasure and shame push you past your limit.  You let out a squeal of mixed agony and delight as the proof of your pleasure boils out into the creature.  You pant and twitch, helpless to resist the strength of your orgasm as your jism fills the creature, distorting it visibly around your member.  Sighing, you relax as the assault winds down, the squirming tentacles relaxing noticeably as they work to digest their 'meal'.\n\n");
 				outputText("\"<i>Enjoy yourself?  The best part is about to start,</i>\" she says with an evil glint in her eye.  You sit bolt upright as your living thong squirms and shifts, pressing something rigid against the ring of your " + assholeDescript() + ".  You reach down, trying to pull the creature off, but its outer covering is surprisingly hard, and seals almost perfectly against your [skin.type].  You look up with terror in your eyes, a pleading look painted across your face.\n\n");
 				outputText("She cocks her head to the side with an inquisitive look and asks, \"<i>So it's found your back door I take it?</i>\"  You nod sheepishly, squealing as the rigid growth pushes through your sphincter, violating you completely.  She continues with a nonchalant tone, though her eyes seem to be drinking in the scene, \"<i>That thing you feel drilling into your ass?  It's a carefully evolved injection appendage.  Don't worry, once it settles in it won't move much.  It's just going to get nice and cozy with your prostate and a few major blood vessels.  Then it's going to reward you for cumming!</i>\"\n\n");
@@ -1723,7 +1723,7 @@ use namespace CoC;
 					camp.codex.unlockEntry(kFLAGS.CODEX_ENTRY_SUCCUBUS);
 					menu();
 					addButton(1, "Fight", doFightSuccubus);
-					addButtonIfTrue(2, "Go Demon", goDemon, "You already got no soul!!! Or you're pernamently transformed!!!", (!player.hasPerk(PerkLib.Soulless) && !player.blockingBodyTransformations()), "THIS WILL TURN YOU INTO TRUE DEMON!!! ARE YOU SURE ABOUT THAT???");
+					addButtonIfTrue(2, "Go Demon", goDemon, "You already got no soul!!! Or you're permanently transformed!!!", (!player.hasPerk(PerkLib.Soulless) && !player.blockingBodyTransformations()), "THIS WILL TURN YOU INTO TRUE DEMON!!! ARE YOU SURE ABOUT THAT???");
 					addButton(3, "Hook Up", talkSuccubusYes);
 					return;
 				}

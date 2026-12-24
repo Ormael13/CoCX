@@ -396,7 +396,7 @@ public class RiverDungeon extends DungeonAbstractContent
 				var choice:Number = rand(5);
 				if (choice == 0) {
 					//spriteSelect(SpriteDb.s_green_slime);
-					outputText("A soft shuffling sound catches your attention and you turn around, spotting a small cluster of ice sliding towards you!  Realizing it's been spotted, the elemental's body crystalises into a humanoid form, raising crude arms ending with sharp icicle blades, stabbing towards you.");
+					outputText("A soft shuffling sound catches your attention and you turn around, spotting a small cluster of ice sliding towards you!  Realizing it's been spotted, the elemental's body crystallises into a humanoid form, raising crude arms ending with sharp icicle blades, stabbing towards you.");
 					flags[kFLAGS.RIVER_DUNGEON_ELEMENTAL_MIXER] = rand(4);
 					startCombat(new IceElemental(), true);
 				}
@@ -1736,7 +1736,7 @@ public class RiverDungeon extends DungeonAbstractContent
 			if (flags[kFLAGS.RIVER_DUNGEON_FLOORS_PROGRESS] > 7) dungeons.setDungeonButtonsRD(roomC33, roomC31, null, roomC28);
 			else {
 				dungeons.setDungeonButtonsRD(roomC33, null, null, roomC28);
-				addButtonDisabled(11, "South", "There are massive doors with a simple keyhole in the middle of it. Maybe you should look for a key? It should still be somehwere on this floor, right?");
+				addButtonDisabled(11, "South", "There are massive doors with a simple keyhole in the middle of it. Maybe you should look for a key? It should still be somewhere on this floor, right?");
 				if (player.hasKeyItem("Key Of Darkness") >= 0) addButton(0, "Insert Key", insertTheKey).hint("Now you have the key. Do you open the double door?");
 				else addButtonDisabled(0, "Insert Key", "Would you kindly find the key first?");
 			}

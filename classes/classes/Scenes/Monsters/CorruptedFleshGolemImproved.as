@@ -55,7 +55,7 @@ package classes.Scenes.Monsters
 			this.a = "the ";
 			this.short = "corrupted improved flesh golem";
 			this.imageName = "corrupted improved flesh golem";
-			this.long = "You're currently fighting corrupted improved flesh golem. She's eight feet tall with her flesh covered by white armor fragments, which still leaving genitalia, with pretty sizable cock, or breasts exposed. Despite not possesing visible eyes on her elongated head, she's using pair of weapons to attack enemies.";
+			this.long = "You're currently fighting corrupted improved flesh golem. She's eight feet tall with her flesh covered by white armor fragments, which still leaving genitalia, with pretty sizable cock, or breasts exposed. Despite not possessing visible eyes on her elongated head, she's using pair of weapons to attack enemies.";
 			this.flyer = true;
 			this.magicuser = true;
 			this.meleemultiatks = 2;

@@ -932,7 +932,7 @@ private function jizzFromEatingPregdrynOut():void {
 
 	outputText("You tremble as you pull away, licking her lust from your lips and gasping for air as you shift to lick at her clit.");
 	if(player.isTaur()) {
-		outputText("  Your legs twitch weekly on the floor, forgetten about as you focus entirely on your hands, mouth, and pulsating " + Appearance.cockNoun(CockTypesEnum.HUMAN));
+		outputText("  Your legs twitch weekly on the floor, forgotten about as you focus entirely on your hands, mouth, and pulsating " + Appearance.cockNoun(CockTypesEnum.HUMAN));
 		if(player.cockTotal() > 1) outputText("s");
 		outputText(".");
 	}
@@ -984,7 +984,7 @@ private function edrynPregChance():void {
 	else trace("Edryn not knocked up!");
 	if (preg) {
 		pregnancy.knockUpForce(PregnancyStore.PREGNANCY_PLAYER, PregnancyStore.INCUBATION_CENTAUR + 80);
-		if (flags[kFLAGS.SCENEHUNTER_PRINT_CHECKS]) outputText("\n<b>Edryn is pregnant! ~Shhhh, youre not supposed to know yet~</b>");
+		if (flags[kFLAGS.SCENEHUNTER_PRINT_CHECKS]) outputText("\n<b>Edryn is pregnant! ~Shhhh, you're not supposed to know yet~</b>");
 		flags[kFLAGS.EDRYN_PREGNANT_AND_NOT_TOLD_PC_YET] = 0;
 	}
 }

@@ -34,7 +34,7 @@ public class BlizzardSpell extends AbstractWhiteSpell {
 			} else {
 				player.addStatusValue(StatusEffects.Blizzard, 1, -1);
 				if (display) {
-					outputText("<b>The blizzard is noticably thinner than before.</b>\n\n");
+					outputText("<b>The blizzard is noticeably thinner than before.</b>\n\n");
 				}
 			}
 		}

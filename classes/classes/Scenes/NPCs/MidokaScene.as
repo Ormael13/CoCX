@@ -170,7 +170,7 @@ public class MidokaScene extends NPCAwareContent implements TimeAwareInterface, 
 			if (flags[kFLAGS.PLAYER_COMPANION_1] == "") addButton(12, "Team", midokaHenchmanOption).hint("Ask Midoka to join you in adventures outside camp.")
 					.disableIf(MidokaAge < 5, "She is too young and inexperienced to fight as your companion yet");
 			else if (flags[kFLAGS.PLAYER_COMPANION_1] == "Midoka") addButton(12, "Team", midokaHenchmanOption).hint("Ask Midoka to stay in camp.");
-			else addButtonDisabled(12, "Team", "You already have other henchman accompany you. Ask him/her to stay at camp before you talk with Etna about accompaning you.");
+			else addButtonDisabled(12, "Team", "You already have other henchman accompany you. Ask him/her to stay at camp before you talk with Etna about accompanying you.");
 		}*/
 		addButton(14,"Back",camp.campFollowers);
 	}

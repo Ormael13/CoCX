@@ -1,0 +1,40 @@
+name: Check spelling
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  spelling:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: devTools/typos
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1e862dfacbd1d6d858c55d9b792c756523627244 # v7.1.4
+        with:
+          enable-cache: false
+      - run: uv run --locked python -m unittest discover
+      - name: Check new spelling issues or run a manual full scan
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            uv run --locked python check.py
+          else
+            # A new branch has no previous push. Compare with its fork point.
+            if [[ "$BASE" =~ ^0+$ ]] || ! git cat-file -e "$BASE^{commit}"; then
+              BASE=$(git merge-base HEAD "origin/$DEFAULT_BRANCH")
+            fi
+            uv run --locked python check.py --base "$BASE"
+          fi

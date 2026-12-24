@@ -74,7 +74,7 @@ public class Thief extends Monster
 			}
 			if (flags[kFLAGS.INGNAM_ENEMIES] == 2) {
 				this.short = "thief captain";
-				this.long = "The thief standing before you is a human.  His skin is extremly pale and his hair is white.  He's wearing a set of enhanced leather armor and wielding twin daggers in his hands.  He's intent on knocking you out so he can take your gems.";
+				this.long = "The thief standing before you is a human.  His skin is extremely pale and his hair is white.  He's wearing a set of enhanced leather armor and wielding twin daggers in his hands.  He's intent on knocking you out so he can take your gems.";
 				this.bodyColor = "pale";
 				this.hairColor = "white";
 				this.hairLength = 2;

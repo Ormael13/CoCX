@@ -788,7 +788,7 @@ private function approachKelly():void {
 		outputText(".");
 	}
 	if(flags[kFLAGS.KELLY_VAGINALLY_FUCKED_COUNT] > 0 && flags[kFLAGS.KELLY_DISOBEYING_COUNTER] >= 3 && player.hasCock()) {
-		outputText("\n<b>It looks like Kelly has taken to pleasuring herself again in your absense.  Do you want to take care of that?</b>");
+		outputText("\n<b>It looks like Kelly has taken to pleasuring herself again in your absence.  Do you want to take care of that?</b>");
 		addButton(7,"Punish",punishKelly);
 	}
 	if(flags[kFLAGS.TIMES_PUNISHED_KELLY] > 0 && flags[kFLAGS.KELLY_REWARD_COOLDOWN] == 0 && rand(3) == 0) {
@@ -1010,7 +1010,7 @@ private function giveKellyEquinum():void {
 	
 	outputText("\n\n\"<i>Hush pet, I'm just finishing what I started.  Soon you'll have a cunt fit for dumping gallons of jizz into, just like you wanted.</i>\"");
 	
-	outputText("\n\n\"<i>Oh, right,</i>\" Kelly demurely replies, lifting her tail to further expose her prominant, womanly folds, \"<i>Whatever you want, [Master].</i>\"");
+	outputText("\n\n\"<i>Oh, right,</i>\" Kelly demurely replies, lifting her tail to further expose her prominent, womanly folds, \"<i>Whatever you want, [Master].</i>\"");
 	
 	outputText("\n\nSmiling cruelly, you give her bodacious rump a smack followed by a rough squeeze.  Kelly moans, shimmying her hindlegs and juicy bottom closer to you in response.  You immediately uncork the vial, place the flared bottle into that welcome honey-hole, and push it deep inside her.  Your centaur toy whinnies in delight, her wide-spread cunt rippling around the vial as it empties, convulsively milking it as if it was a tiny horse-cock.  You guess that even with a human cunt, some instincts must stay the same.  A trickle of her feminine ooze dripples out from her clenching snatch, mixed with a tiny amount of the potion.  Most of it seems to travel deeper inside her, and you can tell from the clear end of the bottle that it's fully emptied.  There's nothing to do now but pull it out and enjoy the changes as they happen.  You do so with a smile.");
 	

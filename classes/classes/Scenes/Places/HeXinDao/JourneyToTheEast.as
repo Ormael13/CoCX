@@ -96,7 +96,7 @@ public class JourneyToTheEast extends HeXinDaoAbstractContent implements Saveabl
 			addButton(4, "Adv.Guild", SceneLib.adventureGuild.BoardkeeperYangMain);
 			if (WaizAbiFollower.WaizAbiState < 2) addButton(5, "Monkey", SceneLib.waizabi.bimboMonkey).hint("You see a massive-breasted woman sitting at a table on your right. At first, she seems human, but as you look, her monkey tail flicks up, grabbing her drink and bringing it to her lips. Her body is heavily muscled, almost amazonian.");
 			if (workHoursMadam() || workHoursTemptress()) addButton(6, "4/0/0", tableNo4);
-			else addButtonDisabled(6, "4/0/0", "Table No. 4 is curently empty.");
+			else addButtonDisabled(6, "4/0/0", "Table No. 4 is currently empty.");
 			if (flags[kFLAGS.MICHIKO_FOLLOWER] < 1) addButton(8, "???", SceneLib.michikoFollower.firstMeetingMichiko).hint("You see a suspicious looking squirrel in one corner, nursing a drink and small bowl of peanuts.");
 			if (flags[kFLAGS.CURSE_OF_THE_JIANGSHI] < 2 && player.isPureHuman()) {
 				if (flags[kFLAGS.CURSE_OF_THE_JIANGSHI] < 1) addButton(9, "???", firstTimeMeetingNekomataBoy).hint("A strange cat morph with two tails is sitting at one of the tables muttering to himself.");
@@ -158,7 +158,7 @@ public class JourneyToTheEast extends HeXinDaoAbstractContent implements Saveabl
 			clearOutput();//Felix - male beffy bro nekomata twin herald npc
 			if (second) {
 				outputText("You approach the table seeing very peculiar looking being. It almost looks like someone took a cat and dog morph, then stuck them together.\n\n They have two heads, two pairs of arms and even two tails. ");
-				outputText("Left side of body looking clearly canine with dog shaped head. It swivels around, constantly scanning the bar for threats. The right head seems feline, but unlike most cat races you've seen, this person has noticable musculature. Seeing your approach, the cat head turns toward you. Its pupils dilate slightly, and it stares at you with feline interest.\n\n");
+				outputText("Left side of body looking clearly canine with dog shaped head. It swivels around, constantly scanning the bar for threats. The right head seems feline, but unlike most cat races you've seen, this person has noticeable musculature. Seeing your approach, the cat head turns toward you. Its pupils dilate slightly, and it stares at you with feline interest.\n\n");
 			}
 			outputText("\"<i>Welcome to 'Felix's Corner' traveler. Do you wanna buy something?</i>\" asks the cat head ending it with a short purr. \"<i>We have wares if you have the spirit stones.</i>\"\n\n");
 			outputText("After that the other head stops looking around, baring its teeth at you. \"<i>If you not interested in buying anything, then get lost... we don't have all day.</i>\"\n\n");
@@ -276,7 +276,7 @@ public class JourneyToTheEast extends HeXinDaoAbstractContent implements Saveabl
 				outputText("You see a person covered entirely by a loose robe. She looks around until she finally notices you staring at her.\n\n");
 				outputText("A sultry voice, feminine and sizzling, interrupts the silence. \"<i>Hello, customer. I'm Temptress,</i>\" She smiles slightly, beckoning to you with one hand. \"<i>You came to this table seeking my services? I can provide you with 'change'.</i>\"\n\n");
 				outputText("Change? Seeing your puzzle expression she continues, \"<i>I would take a bit of your ability to develop mystical abilities to exchange it for increased grown potential. But...</i>\" she make a gesture with one of her hands showing briefly her hand with five outstretched fingers ending with long, sharp finger claws \"<i>...I would only do this ten times.</i>\"\n\n");
-				outputText("Just like that? Without any strings attatched?\n\n");
+				outputText("Just like that? Without any strings attached?\n\n");
 				outputText("\"<i>Of course there would be additional price for my services. Ten spirit stones.</i>\" She pauses before asking \"<i>So are you here to be mesmerized or not?</i>\"\n\n");
 				EvelynnTavernTalks = true;
 			}
@@ -328,7 +328,7 @@ public class JourneyToTheEast extends HeXinDaoAbstractContent implements Saveabl
 			else addButtonDisabled(5, "Healing", "You're fully healed already.");
 			if ((player.statStore.hasBuff("Weakened") || player.statStore.hasBuff("Drained") || player.statStore.hasBuff("Damaged")) && flags[kFLAGS.DIANA_CURE_COOLDOWN] <= 0) {
 				addButtonIfTrue(6, "C.C.(Base)", dianaAtJttEMainCurses1, "You need to have 150 gems.", player.gems >= 150, "Cure curses that affect stats non-multiplier bonuses.");
-				addButtonIfTrue(7, "C.C.(Mult)", dianaAtJttEMainCurses2, "You need to have 150 gems.", player.gems >= 150, "Cure curses that affect stats multiplier bonsues.");
+				addButtonIfTrue(7, "C.C.(Mult)", dianaAtJttEMainCurses2, "You need to have 150 gems.", player.gems >= 150, "Cure curses that affect stats multiplier bonuses.");
 			}
 			else if (flags[kFLAGS.DIANA_CURE_COOLDOWN] > 0) {
 				addButtonDisabled(6, "C.C.(Base)", "Healer is not yet ready to cure your curses again.");

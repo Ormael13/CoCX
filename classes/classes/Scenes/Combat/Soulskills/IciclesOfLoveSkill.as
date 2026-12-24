@@ -14,7 +14,7 @@ public class IciclesOfLoveSkill extends AbstractSoulSkill implements SaveableSta
     public function IciclesOfLoveSkill() {
         super(
             "Icicles of Love",
-            "Weaponize your lust, crystalizing it into cold, sharp icicles.",
+            "Weaponize your lust, crystallizing it into cold, sharp icicles.",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_ICE, TAG_RECOVERY, TAG_MAGICAL],
@@ -139,7 +139,7 @@ public class IciclesOfLoveSkill extends AbstractSoulSkill implements SaveableSta
 		var damage:Number = calcDamage(monster, lustRestore);
 		if (display) {
 			outputText("You start concentrate on the lust flowing in your body, your veins while imaging a joy of sharing icicles of love with enemy. Shortly after that lust starts to gather around your hands getting colder and colder till it envelop your hands in icicles.\n\n");
-    		outputText("And with almost orgasmic joy, you sends a wave of ice shards toward [themonster] while mumbling about 'sharing the icicles of love'. ");
+			outputText("And with almost orgasmic joy, you send a wave of ice shards toward [themonster] while mumbling about 'sharing the icicles of love'. ");
 		}
 		doPlayerIceDamage(damage, true, display);
 		if (display) outputText("\n\n");

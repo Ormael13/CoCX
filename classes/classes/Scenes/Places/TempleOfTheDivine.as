@@ -135,7 +135,7 @@ public class TempleOfTheDivine extends BaseContent {
 				addButtonDisabled(7, "???", "You not yet restored this altar.");*///magic god
 				//Remove curses
 				if (anyOfAltarsRepaired() && player.gems >= 5000) addButton(13, "Remove Curses", PlayerRemoveCurses).hint("Make a donation to a divinity in order to be freed of all curses or hexes.");
-				else if (!anyOfAltarsRepaired()) addButtonDisabled(13, "Remove Curses", "Without a functionning altar you cannot call upon divine power for deliverence.")
+				else if (!anyOfAltarsRepaired()) addButtonDisabled(13, "Remove Curses", "Without a functioning altar you cannot call upon divine power for deliverence.")
 				else if (!player.statStore.hasBuff("Weakened") && !player.statStore.hasBuff("Drained") && !player.statStore.hasBuff("Damaged")) addButtonDisabled(13, "Remove Curses", "You are not currently under the affliction of a curse or hex.")
 				else if (player.gems < 5000) addButtonDisabled(13, "Remove Curses", "You need at least 5000 gem in order to request deliverance from your maledictions and other status ailments.")
 				addButton(14, "Back", templeMainMenu);
@@ -597,7 +597,7 @@ public class TempleOfTheDivine extends BaseContent {
 				flags[kFLAGS.FOUND_TEMPLE_OF_THE_DIVINE]++;
 			} else {
 				outputText("You wander back into the Temple basement atelier.\n\n");
-				outputText("There is a plinth, surrounded by what looks to be depictions of various gargoyles, of all materials and forms. You're pretty sure that using these as a refernce, you could craft a gargoyle statue of your own, albeit of raw stone.");
+				outputText("There is a plinth, surrounded by what looks to be depictions of various gargoyles, of all materials and forms. You're pretty sure that using these as a reference, you could craft a gargoyle statue of your own, albeit of raw stone.");
 			}
 			menu();
 			addButton(0, "Strange Book", playerBuilder.strangeBookOfGolems).hint("Examine the strange book.");

@@ -268,7 +268,7 @@ public class QuatroElementalBoss extends Monster
 			outputText("The elemental falls once more, unable to resist your assault. The flames die out and the rocky armor crumbles with it as well. Before you can react, a downpour of rain falls upon you. A stream of water pours directly into the elemental as it surges once more with life. A head-like silhouette faces you as the revenant rises from the ground. Looks like your job here isn't done yet.");
 			player.addStatusValue(StatusEffects.RivereDungeonIB, 4, 1);
 			_fightPhase = 3;
-			short = "tripple-fusion elemental";
+			short = "triple-fusion elemental";
 			armorName = "magma skin covered with layer of steam";
 			armorDef += 10;
 			armorMDef += 60;

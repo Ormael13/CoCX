@@ -148,7 +148,7 @@ public class EyesTransformations extends MutationsHelper {
 
 				TransformationUtils.applyTFIfNotPresent(transformations.EyesChangeColor(["bloody red"]), doOutput);
 
-				desc += "You blink and stumble, a wave of vertigo threatening to pull your [feet] from under you. As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized. Your vision has been changed somehow. <b>Your eyes has turned into those of orc.</b>";
+				desc += "You blink and stumble, a wave of vertigo threatening to pull your [feet] from under you. As you steady yourself and open your eyes, you realize something seems different, as if the nerves have been optimized. Your vision has changed somehow. <b>You now have the eyes of an orc.</b>";
 
 				if (doOutput) outputText(desc);
 				player.eyes.type = Eyes.ORC;
@@ -370,7 +370,7 @@ public class EyesTransformations extends MutationsHelper {
 			function (doOutput: Boolean): void {
 				var desc: String = "";
 
-				desc += "You suddenly get the strangest case of tripple vision. Stumbling and blinking around, you clutch at your face, but you draw your hands back when you poke yourself in the eye. Wait, those fingers were on your forehead! You tentatively run your fingertips across your forehead, not quite believing what you felt. <b>There's a two pairs of eyes on your forehead, positioned just above your normal ones!</b> This will take some getting used to!";
+				desc += "You suddenly get the strangest case of triple vision. Stumbling and blinking around, you clutch at your face, but you draw your hands back when you poke yourself in the eye. Wait, those fingers were on your forehead! You tentatively run your fingertips across your forehead, not quite believing what you felt. <b>There's a two pairs of eyes on your forehead, positioned just above your normal ones!</b> This will take some getting used to!";
 
 				player.eyes.type = Eyes.SPIDER;
 				if (doOutput) outputText(desc);

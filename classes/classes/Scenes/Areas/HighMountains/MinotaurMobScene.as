@@ -203,7 +203,7 @@ public function meetMinotaurSons():void {
 				if(player.wetness() >= 5) outputText("You can feel your juices running unimpeded from under your [armor]; a veritable flood of need, fed by your body's primal response to the pheromones in the air.");
 				else if(player.wetness() >= 3) outputText("You can feel your juices dribbling out from under your [armor], fed by your body's primal response to the pheromones in the air.");
 				else outputText("You can feel your [armor] clinging to your sopping nethers, the liquid need only growing from the pheromones in the air.");
-				outputText("Many of the loincloths are likewise stained, practically dripping with the minotaur's copious pre-loads.  You can see the curve and swell of their huge, bloated balls.  It looks like some of these poor guys have saved up quite a big load for you.  You fantazise about being afloat in an ocean of minotaur spooge...Yes!  ");
+				outputText("Many of the loincloths are likewise stained, practically dripping with the minotaur's copious pre-loads.  You can see the curve and swell of their huge, bloated balls.  It looks like some of these poor guys have saved up quite a big load for you.  You fantasize about being afloat in an ocean of minotaur spooge...Yes!  ");
 				if(player.minotaurNeed()) {
 					outputText("This is perfect... you need it so bad!  You drop down on all fours and wiggle your child-bearing hips, hoping they'll hurry and cum inside you.");
 					//SUBMIT!
@@ -566,7 +566,7 @@ private function analSpearSemiPregMinotaurGangbang():void {
 
 	//(nipcunts)
 	if(player.hasFuckableNipples() && (player.biggestLactation() < 1 || rand(2) == 0)) {
-		outputText("Probing hands grasp your " + nippleDescript(0) + "s, exploring their surface.  Thin, feminine fingers slip inside your nippleholes, and a whispered exclaimation reaches your ears from somewhere below your brutally fucked form.\n\n");
+		outputText("Probing hands grasp your " + nippleDescript(0) + "s, exploring their surface.  Thin, feminine fingers slip inside your nippleholes, and a whispered exclamation reaches your ears from somewhere below your brutally fucked form.\n\n");
 		outputText("\"<i>Oh, wow...</i>\" says the voice of the minitaur.  \"<i>I w-wonder if I could use this...</i>\"\n\n");
 		outputText("Sparing a glance downward, you see your smallest minotaur son looking furtively around for his brothers, a sheepishly guilty grin on his face as he touches his throbbing member with the hand not shoved halfway into your nipple.  He kneels down and points his cock upward, trying to guide it into your nipplecunt despite the violent heaving of your body as the two monstrous bull-men above rock you back and forth.  In one brief lull, he seizes his chance and jams his little flare into your " + nippleDescript(0) + ", almost immediately falling back onto his hands as the double-team gathers speed again, and his cockhead is swirled and tweaked in your pendulating chest.\n\n");
 

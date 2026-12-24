@@ -10,7 +10,7 @@ public class MummyAttackSkill extends AbstractGeneral {
     public function MummyAttackSkill() {
         super(
             "Mummy Attack",
-            "Attack the oppenent with your mummies",
+            "Attack the opponent with your mummies",
             TARGET_ENEMY,
             TIMING_INSTANT,
             [TAG_DAMAGING, TAG_PHYSICAL],

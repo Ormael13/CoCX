@@ -642,7 +642,7 @@ public class Arms extends SaveableBodyPart {
 	public static const SLOTHIEN:int = 83;
 	EnumValue.add(Types, SLOTHIEN, "SLOTHIEN", {
 		name:"slothien",
-		appearanceDesc: "Your arms are covered by extremely thick, [chitin color1] exoskeleton, with three long and sharp scythes growing fomr the forearms with first largest extending from the wrists.",
+		appearanceDesc: "Your arms are covered in an extremely thick [chitin color1] exoskeleton. Three long, sharp scythes grow from your forearms, with the largest extending from your wrists.",
 		scythe: true
 	});
 

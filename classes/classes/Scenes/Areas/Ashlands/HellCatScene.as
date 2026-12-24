@@ -120,7 +120,7 @@ public function HellCatKashaIntro():void {
 }
 public function DefeatedHellCatKasha():void {
 	clearOutput();
-	outputText("The kasha falls off from her chariot which keeps rolling away and vanishes in the landscape. Clearly defeated the twintail firecat looks at you with a mix of fear and arousal her still catcock errect. You could fuck her or get the hell out of here what do you do?");
+	outputText("The kasha falls off from her chariot which keeps rolling away and vanishes in the landscape. Clearly defeated the twintail firecat looks at you with a mix of fear and arousal her still catcock erect. You could fuck her or get the hell out of here what do you do?");
 	menu();
 	addButton(0, "Back", cleanupAfterCombat);
 	if (player.hasCock()) addButton(1, "Pussycat", DefeatedHellCatPussycat);
@@ -135,7 +135,7 @@ public function DefeatedByHellCatKasha():void {
 	if (player.isRaceCached(Races.CAT)) {
 		if (!player.hasStatusEffect(StatusEffects.KashaCapture)) {
 			outputText("The Kasha smirks wide as you fall to the ground defeated"+(player.lust >= player.maxOverLust()?" by your uncontrollable lust":"")+".\n\n");
-			outputText("\"<i>You are perfect little kitty.. just what we ned for the ceremony. Come on now right into my cart, people are waiting for you.</i>\"\n\n");
+			outputText("\"<i>You are perfect, little kitty... just what we need for the ceremony. Come on now, right into my cart. People are waiting for you.</i>\"\n\n");
 			outputText("Before you know it her whips wind up around your legs and wrist as she hauls you into her cart.\n\n");
 		}
 		outputText("The Kasha carries you all the way to a cave before handling you to a group of hellcats one of which uses this opportunity to bash on your head with a club and knock you out.\n\n");
@@ -158,7 +158,7 @@ public function DefeatedByHellCatKasha():void {
 			outputText("The Kasha nods at the result but she's far from done.\n\n");
 		}
 		outputText("\"<i>I'm just getting started here comes two more so open wide.</i>\"\n\n");
-		outputText("Unable to resist you are prety much forcefully fed more fruits again. You wait for the changes with apprehentions.\n\n");
+		outputText("Unable to resist, you’re force-fed more fruit. You wait for the changes with apprehension.\n\n");
 		if (player.blockingBodyTransformations()) outputText("However like the first time this has no effect.\n\n");
 		else catTFEffectsCall();
 		outputText("The Kasha is about to feed you more fruits but a voice deeper in the cave calls to her, likely the rest of her crazy cult need her help with something. Frustrated, she leave you be on the ground promising to come back for you later. Using the nearby rocks, you make use of this golden opportunity to unbind yourself before the hellcat come back to finish the job escaping the cave while you still can"+(player.blockingBodyTransformations()?"":" albeith a little more cat-like then before")+".\n\n");

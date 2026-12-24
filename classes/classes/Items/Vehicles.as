@@ -46,7 +46,7 @@ package classes.Items
 			if (game.player.hasPerk(PerkLib.Rigidity) || game.player.isAutomata() || game.player.isGargoyle()) {
 				if (doOutput) {
 					if (game.player.hasPerk(PerkLib.Rigidity)) outputText("You would very much like to enter " + longName + " cockpit, but your body stiffness prevents you from doing so.");
-					else outputText("Due to your metalic body the mech fails to recognise the signature of a living creature within its cockpit and refuse to activate.");
+					else outputText("Due to your metallic body the mech fails to recognise the signature of a living creature within its cockpit and refuse to activate.");
 				}
 				return false;
 			}

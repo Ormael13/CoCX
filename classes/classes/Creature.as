@@ -2565,8 +2565,8 @@ public class Creature extends Utils
 				return ""+i_creature.clitLength+"";
 			}
 			else{
-				CoC_Settings.error("<B>Error: No vagina or cock availlable</b>");
-				return "<B>Error: No vagina or cock availlable for cockVsClitCockLenght</b>";
+				CoC_Settings.error("<B>Error: No vagina or cock available</b>");
+				return "<B>Error: No vagina or cock available for cockVsClitCockLenght</b>";
 			}
 		}
 
@@ -2578,7 +2578,7 @@ public class Creature extends Utils
 				return i_creature.clitLength;
 			}
 			else{
-				CoC_Settings.error("<B>Error: No vagina or cock availlable</b>");
+				CoC_Settings.error("<B>Error: No vagina or cock available</b>");
 				return 1;
 			}
 		}

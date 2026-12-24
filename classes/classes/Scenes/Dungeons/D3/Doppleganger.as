@@ -322,7 +322,7 @@ import classes.VaginaClass;
 					str += " a pair of large, adept fox ears";
 					break;
 				case Ears.RACCOON:
-					str += " a pair of vaugely egg-shaped, furry racoon ears";
+					str += " a pair of vaguely egg-shaped, furry raccoon ears";
 					break;
 				case Ears.MOUSE:
 					str += " a pair of large, dish-shaped mouse ears";

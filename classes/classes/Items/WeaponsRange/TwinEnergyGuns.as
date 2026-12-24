@@ -14,7 +14,7 @@ package classes.Items.WeaponsRange
 		
 		public function TwinEnergyGuns() 
 		{
-			super("TEnergyG", "TEnergyGuns", "Twin Energy Guns", "a Twin Energy Gun", "shot", 25, 2560, "A pair of guns made by the ancient civilisation. Perhaps the original design from wich the goblins created their firearms. Instead of physical projectile they fires tiny blast of energy and does not seem to run off ammunition like other firearms.\n\nGoblin Mech Compatible", "Dual Firearms");
+			super("TEnergyG", "TEnergyGuns", "Twin Energy Guns", "a Twin Energy Gun", "shot", 25, 2560, "A pair of guns made by the ancient civilisation. Perhaps the original design from which the goblins created their firearms. Instead of physical projectile they fires tiny blast of energy and does not seem to run off ammunition like other firearms.\n\nGoblin Mech Compatible", "Dual Firearms");
 		}
 		
 		override public function canEquip(doOutput:Boolean, slot:int):Boolean {
