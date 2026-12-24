@@ -381,7 +381,7 @@ public class Changelog extends BaseContent
 			outputText("Gives racial status of Mori. Enables the use of Hollow special ‘Sonído Pistola’. (Hunger gauge deplete 50% faster, +100%(+700%) Soulforce skills, +100%(+700%) Hollow skills)\n");
 			outputText("-New P. Special: Sonído Pelea. Usable by having Exanimation V perk. Cost 40 fatigue and for 3 round increasing dodge chance by 45% and a guaranteed standard melee attack counter on successful dodge. 5 round cooldown.\n");
 			outputText("-New P. Special: Sonído Pistola. Usable by having Exanimation VI perk. Cost 40 fatigue and for 3 round increasing dodge chance by 45% and a guaranteed standard range attack counter on successful dodge. 5 round cooldown.\n");
-			outputText("-\n");
+			outputText("-New camp structure: Cold Storage. Can be built only during winter season (same time ingame desc meantion snow) from Misc (O) submenu. Currently it not have much use (eventualy it would prevent food spoiling) but hey at least Nieve not need to leave when winter ends ^^\n");
 			outputText("-\n");
 			outputText("-\n");
 			outputText("-\n");

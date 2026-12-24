@@ -2321,7 +2321,7 @@ public static const CAMP_UPGRADES_ARCANE_CIRCLE:int                             
 public static const CAMP_UPGRADES_MAGIC_WARD:int	                             	= 2313;
 public static const CAMP_UPGRADES_DAM:int                             				= 2314;
 public static const CAMP_UPGRADES_FISHERY:int                             			= 2315;
-public static const CAMP_UPGRADES_NUMBER_02316:int                             = 2316;		//Not Yet Used Flag
+public static const CAMP_UPGRADES_COLD_STORAGE:int                             		= 2316;
 public static const CAMP_UPGRADES_NUMBER_02317:int                             = 2317;		//Not Yet Used Flag
 public static const CAMP_UPGRADES_NUMBER_02318:int                             = 2318;		//Not Yet Used Flag
 public static const CAMP_UPGRADES_NUMBER_02319:int                             = 2319;		//Not Yet Used Flag

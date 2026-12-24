@@ -3783,6 +3783,16 @@ public class Holidays extends BaseContent {
         else addButton(2, "Turn Male", nieveToMale)
             .disableIf(!player.hasItem(consumables.P_DRAFT), "Requires a bottle of purified Incubi Draft.");
         addButton(4, "Back", SceneLib.camp.campLoversMenu);
+		if (flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] == 0) addButton(4, "Preserve", preserve);
+
+		function preserve():void {
+			clearOutput();
+			outputText("It occurs to you that Nieve will be in serious trouble come spring when the snow melts. You want to do something about it but without access to an area where cold never fades, protecting Nieve from the heat will be rather difficult. You ask Nieve if " + nieveMF("he", "she") + " may have some ideas.");
+			outputText("\n\n\"<i>Well there may be a way to create an ice cave that persists even through hot weather. I know for a fact that in the glacial rift there can be found shards of ice that never melts. You will also need to dig a cave deep enough that the heat does not reach. I don't think a standard shovel is going to cut it.</i>\"");
+			outputText("\n\nWith this information you more or less know what to do next.");
+			flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] = 1;
+			doNext(SceneLib.camp.campLoversMenu);
+		}
 
         function nieveToFemale():void {
             clearOutput();
@@ -3812,7 +3822,7 @@ public class Holidays extends BaseContent {
             doYesNo(nieveSexMenu, SceneLib.camp.campLoversMenu);
         }
 
-        //Sex Menu
+		//Sex Menu
         function nieveSexMenu():void {
             clearOutput();
             outputText("What will you do with your oh-so-cool lover?");

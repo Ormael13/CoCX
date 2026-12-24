@@ -630,7 +630,21 @@ use namespace CoC;
 				outputText("There's a shield rack set up here, set up to hold up to nine various shields.\n\n");
 				addButton(5, "S.Rack", curry(transferMenu, gearStorage, GEAR_SHIELD_FROM, GEAR_SHIELD_TO, warehouse, "Shield rack", shieldAcceptable));
 			}
+			//Cold Storage
+			if (flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] > 0) {
+				addButton(6, "Cold Storage", enterColdStorage);
+			}
 			addButton(14, "Back", playerMenu);
+		}
+		
+		public function enterColdStorage():void {
+			hideMenus();
+			clearOutput();
+			spriteSelect(null);
+			menu();
+			outputText("You enter your cold storage… well it's more like a cave filled with snow, some cold ice that never melts and perishable foodstuff and ingredients you left there to preserve and use later.");
+			if (flags[kFLAGS.NIEVE_STAGE] == 5) outputText(" Nieve hangs around in the corner most happy to see you visiting.");
+			addButton(14, "Back", warehouse);
 		}
 		/**
 		 * Tries to add 1 item to player. Does not produce any output.

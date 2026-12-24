@@ -4,8 +4,10 @@
  */
 package classes.Scenes.Camp {
 import classes.*;
+import classes.BodyParts.LowerBody;
 import classes.GlobalFlags.kFLAGS;
 import classes.BaseContent;
+import classes.Scenes.Holidays;
 import classes.Scenes.SceneLib;
 
 public class CampUpgrades extends BaseContent {
@@ -22,6 +24,7 @@ public class CampUpgrades extends BaseContent {
 			|| flags[kFLAGS.CAMP_UPGRADES_MAGIC_WARD] >= 2
 			|| flags[kFLAGS.CAMP_UPGRADES_DAM] >= 1
             || flags[kFLAGS.CAMP_UPGRADES_FISHERY] >= 1
+			|| flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] >= 1
 			|| flags[kFLAGS.ANTHILL_EXPANSION] >= 1;
     }
 
@@ -1099,7 +1102,8 @@ public class CampUpgrades extends BaseContent {
         clearOutput();
 		outputText("What you want to construct today?");
 		menu();
-		if (flags[kFLAGS.ANTHILL_EXPANSION] < 2) addButton(5, "Anthill", anthillExpansion).hint("Help your ant colony to expand living chambers. (Req. "+usedFatigue(50, true)+" fatigue)");
+		if (flags[kFLAGS.ANTHILL_EXPANSION] < 2) addButton(5, "Anthill", anthillExpansion).hint("Help your ant colony to expand living chambers. (Req. " + usedFatigue(50, true) + " fatigue)");
+		if (Holidays.nieveHoliday() && flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] < 1) addButton(13, "Cold Storage", addColdStorage).hint("Make storage for easy to spoil food or for cold loving beings. (Req. " + usedFatigue(50, true) + " fatigue)");
         addButton(14, "Back", camp.campBuildingSim);
     }
 	
@@ -1134,6 +1138,31 @@ public class CampUpgrades extends BaseContent {
 		camp.cabinProgress.makingNewAnthilRoom();
     }
 
+    public function addColdStorage():void {
+        outputText("You want to build an ice cave to preserve food and keep other things cold. For this you will need to dig deeply.");
+		if (flags[kFLAGS.ANT_KIDS] > 100) outputText(" Thankfully Phyla and her children can be of some assistance here.");
+		else if (InCollection(player.lowerBody, LowerBody.CANCER, LowerBody.CENTIPEDE, LowerBody.FROSTWYRM, LowerBody.SANDWORM)) outputText(" Thankfully your race is adept at digging tunnels it should be a piece of cake to dig the cave even through solid rock.");
+		outputText(" (Cost: 100 nails, 100 wood, 10 icicles/ice shards.)\n");
+        checkMaterials();
+        if (CampStatsAndResources.NailsResc >= 100 && CampStatsAndResources.WoodResc >= 100 && player.hasItem(consumables.ICICLE_, 10)) {
+            doYesNo(addColdStorage, noThanks);
+        } else {
+            errorNotEnough();
+            doNext(buildmisc1Menu);
+        }
+    }
+
+    private function addColdStorageYes():void {
+        CampStatsAndResources.NailsResc -= 100;
+        CampStatsAndResources.WoodResc -= 100;
+		player.destroyItems(consumables.ICICLE_, 10);
+        clearOutput();
+        outputText("You proceed to"+(flags[kFLAGS.ANT_KIDS] > 100?" have your hand childrens":"")+" dig a hole in the ground until you have a proper space for a cold storage room. This done you unpack the ice shards and shovel snow inside with this done you now have a cold storage room where you can hang perishable food "+(flags[kFLAGS.NIEVE_STAGE] == 5?" and preserve Nieve past the winter":"")+".\n\n");
+		flags[kFLAGS.CAMP_UPGRADES_COLD_STORAGE] += 1;
+		useFatigue(50, 0);
+		camp.cabinProgress.makingNewAnthilRoom();
+    }
+
 // Page 1
 
 // button 0 - material gathering storage upgrade
@@ -1148,7 +1177,7 @@ public class CampUpgrades extends BaseContent {
 // button 10 - living place for Kiha+Sophie?+Vapula?
 // button 11 - using wood making small dam on stream near camp to form small pond/pool/mini lake for camp members users - using later stones to make dam better increasing amount of gathered water
 // button 12 - ...
-// button 13 - ...
+// button 13 - Nieve ice cave
 // button 14 - Back
 
 // Page 2
